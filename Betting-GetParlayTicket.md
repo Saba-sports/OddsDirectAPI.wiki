@@ -1,0 +1,115 @@
+﻿## **Request**
+| HttpGet |
+| ----- | 
+**use form body method to insert request parameter**
+```
+{
+  "parlayTickets": [
+    {
+      "SportType": int,
+      "MarketId": int,
+      "Point": decimal,
+      "Key": string
+    },
+    {
+      "SportType": int,
+      "MarketId": int,
+      "Point": decimal,
+      "Key": string
+    }
+  ]
+}
+```
+
+| Parameter | Format | Mandatory | Description |
+| ------ | ------ | ------ | ------ |
+|ParlayTickets|ParlayTicketInfo Array|Yes|Specifies the information of parlay tickets.|
+
+#### **ParlayTicketInfo**
+| Parameter | Format | Mandatory | Description |
+| ------ | ------ | ------ | ------ |
+|SportType|int|Yes|Specifies the identifier of the sport.|
+|MarketId|int|Yes|Specifies the identifier of the market.|
+|Point|decimal|Yes|Specifies the point spread.|
+|Key|string|Yes|Specifies the key of the selection.|
+
+## **Response**
+```
+{
+    "combos": [
+        {
+            "comboType": string,
+            "price": double,
+            "betCount": int,
+            "minBet": decimal,
+            "maxBet": decimal
+        },
+        {
+            "comboType": string,
+            "price": double,
+            "betCount": int,
+            "minBet": decimal,
+            "maxBet": decimal
+        }
+    ],
+    "priceInfo": [
+        {
+            "stateCode": int,
+            "stateMessage": string,
+            "currentPrice": decimal,
+            "marketId": int,
+            "key": string,
+            "sportType": int,
+            "point": double,
+            "betType": int,
+            "oddsType": int,
+            "status": string,
+            "liveHomeScore": int,
+            "liveAwayScore": int
+        },
+        {
+            "stateCode": int,
+            "stateMessage": string,
+            "currentPrice": decimal,
+            "marketId": int,
+            "key": string,
+            "sportType": int,
+            "point": double,
+            "betType": int,
+            "oddsType": int,
+            "status": string,
+            "liveHomeScore": int,
+            "liveAwayScore": int
+        }
+    ]
+}
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|combos|ComboInfo|Specifies an array of combo information.|
+|priceInfo|PriceInfo|Specifies an array of price information.|
+
+#### **ComboInfo**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|comboType|string|<p>Specifies the information of parlay combo category.</p><p>please refer to **Parlay Combo Enumeration** below. </p>|
+|price|double|Specifies the price.|
+|betCount|int|Specifies the betting stake count. |
+|maxBet|decimal|Specifies the maximum bet amount for the market.|
+|minBet|decimal|Specifies the minimum bet amount for the market.|
+
+#### **PriceInfo**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|stateCode|int|Specifies the stake code of parlay selection.<br>0：OK；12：Odds suspend；18：In play changed；22：Score change；23：Point change|
+|stateMessage|string|Specifies the stake code of parlay selection. |
+|currentPrice|decimal|Specifies the current price of betting.|
+|marketId|int|Specifies the identifier of the market.|
+|key|string|Specifies the key of the selection.|
+|sportType|int|Specifies the identifier of the sport.|
+|point|double|Specifies the point spread.|
+|betType|int|Specifies the type of the betting.|
+|oddsType|int|Specifies the type of the odds.<br>>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+|status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
+|liveHomeScore|int|Specifies the current score of home team.|
+|liveAwayScore|int|Specifies the current score of away team.|

@@ -1,0 +1,60 @@
+﻿```
+{    
+    "outrights": Outright[]   
+} 
+```
+| Name| Format | Description |
+| ------ | ------ | ------ |
+| outrights | array| Specifies the information of outright |
+
+### **Outright**
+```
+{
+	"sportType": int,
+	"sportName": string,
+	"leagueId": int,
+	"leagueName": string,
+	"eventCode": string,
+	"lDisplayMode": int,
+	"eventDate": DateTime,
+	"eventStatus": string,
+	"isTest": bool,
+	"leagueGroup": string,
+	"teams": Team[]
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
+|sportName|string|Specifies the name of the sport.|No|—|
+|leagueId|int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 93816|
+|leagueName|string|Specifies the name of the league.|No|—|
+|eventCode|string|Specifies the order of the event.|No|—|
+|lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All; 1：Olympic; 2：World Cup; 3：Euro </p><p>4：Winter Olympic; 5：COPA America</p>|No|—|
+|eventDate|DateTime|Specifies the date and time of the beginning of the event.|No|—|
+|eventStatus|string|Specifies the status of the event.<br>running/closed|No|—|
+|isTest|bool|Specifies whether the event is test.|No|—|
+|leagueGroup|string|Specifies the group of the league. (EN)|No|—|
+|teams|Teams|Specifies the information of outright teams.|No|—|
+
+#### **Teams**
+```
+{
+	"orid": int,
+	"teamId": int,
+	"teamName": string,
+	"price": decimal,
+	"maxBet": int,
+	"oddsStatus": string,
+	"isUpdate": bool
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|orid|int|Specifies the identifier of the outright.|No|—|
+|teamId|int|Specifies the identifier of the team.|No|—|
+|teamName|string|Specifies the name of the team.|No|—|
+|price|decimal|Specifies the odds price of this team. (DEC)|No|—|
+|maxBet|int|Specifies the maximum bet amount for this team.|No|—|
+|oddsStatus|string|Specifies the status of the odds.<br>running/closed|No|—|
+|isUpdate|bool|Specifies whether the odds be updated.|No|—|

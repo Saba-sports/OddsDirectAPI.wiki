@@ -1,0 +1,45 @@
+﻿## **Request**
+| HttpGet |
+| ----- | 
+
+| Parameter | Format | Mandatory | Description |
+| ------ | ------ | ------ | ------ |
+|SportType|int|Yes|Specifies the identifier of the sport.|
+|MarketId|int|Yes|Specifies the identifier of the market.|
+|key|string|Yes|Specifies the key of the selection.|
+|OddsType|int|--|Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+
+
+## **Response**
+```
+{
+    "sportType": int,
+    "marketId": int,
+    "isDecimalType": bool,
+    "point": decimal,
+    "key": string,
+    "betType": int,
+    "oddsType": int,
+    "price": double,
+    "status": string,
+    "maxBet": decimal,
+    "minBet": decimal,
+    "liveHomeScore": int,
+    "liveAwayScore": int
+}
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|SportType|int|Specifies the identifier of the sport.|
+|MarketId|int|Specifies the identifier of the market.|
+|IsDecimalType|bool|Specifies weather the market is only support decimal odds.|
+|Point|decimal|Specifies the point spread.|
+|Key|string|Specifies the key of the selection.|
+|BetType|int|Specifies the type of the betting|
+|OddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+|Price|double|Specifies the price.|
+|Status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
+|MaxBet|decimal|Specifies the maximum bet amount for the market.|
+|MinBet|decimal|Specifies the minimum bet amount for the market.|
+|LiveHomeScore|int|Specifies the current score of home team.|
+|LiveAwayScore|int|Specifies the current score of away team.|

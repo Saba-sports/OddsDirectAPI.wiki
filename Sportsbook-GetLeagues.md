@@ -1,0 +1,28 @@
+﻿```
+{    
+    "leagues": League[]   
+} 
+```
+| Name| Format | Description |
+| ------ | ------ | ------ |
+| leagues | array| Specifies the information of leagues |
+
+### **League**
+```
+{
+    "leagueId": int,
+    "leagueName": string,
+    "sportType": int,
+    "sportName": string,
+    "gameCount": int,
+    "isParlay": bool
+} 
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|leagueId|int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
+|leagueName|string|Specifies the name of the league.|No|—|
+|sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
+|sportName|string|Specifies the name of the sport.|No|—|
+|gameCount|int|Specifies how many games for this league.|No|—|
+|isParlay|bool|Specifies whether the event is a parlay.|Yes|$filter=isparlay eq true|

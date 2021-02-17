@@ -1,0 +1,180 @@
+﻿```
+{    
+    "events": Event[],
+    "markets": Market[] | null 
+} 
+```
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|events|Event array|Specifies the information of events.|
+|markets|Market array|Specifies the information of markets.|
+
+### **Event**
+```
+{
+	"sportType": int,
+	"sportName": string,
+	"leagueId": int,
+	"leagueName": strin
+	"eventId": int,
+	"eventCode": string,
+	"eventStatus": string,
+	"isMainMarket": bool,
+	"globalShowTime": DateTime,
+	"countryCode": string,
+	"gameSession": int,
+	"parentId": int,
+	"isTest": int,
+	"isParlay": bool,
+	"isVirtualEvent": bool,
+	"hasLiveMarket": bool,
+	"teamInfo": TeamInfo,//Described in a separate table blow.
+	"gameInfo": GameInfo,//Described in a separate table blow.
+	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
+	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
+	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
+	"virtualGameInfo": VirtualGameInfo | null//Described in a separate table blow.
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
+|sportName|string|Specifies the name of the sport.|No|—|
+|leagueId|int |Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
+|leagueName|string|Specifies the name of the league.|No|—|
+|eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
+|eventCode|string|Specifies the order of the event.|No|—|
+|eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/ deleted|No|—|
+|marketType|string|Specifie|Yes|—|
+|isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
+|globalShowTime|DateTime|Specifies the start time for the event. (time zone **GMT+0**)|No|—|
+|countryCode|string|Specifies the identifier of the country.|No|—|
+|gameSession|int|Specifies the total games of the event.|No|—|
+|parentId|int|Specifies the identifier of the parent event.|No|—|
+|isTest|bool|Specifies weather the event is test.|No|—|
+|isParlay|bool|Specifies weather the event is parlay.|Yes|$filter=isparlay eq true|
+|isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
+|hasLiveMarket|bool|Specifies the event has a live market.|No|—|
+|teamInfo|TeamInfo|Specifies the information of the team.|No|—|
+|gameInfo|GameInfo|Specifies the information of the game.|No|—|
+|soccerInfo|SoccerInfo|Specifies the information of the soccer.|No|—|
+|tennisInfo|TennisInfo|Specifies the information of the tennis.|No|—|
+|eSportInfo|ESportInfo|Specifies the information of the E-Sport.|No|—|
+|virtualGameInfo|VirtualGameInfo|Specifies the information of the virtual game.|No|—|
+
+#### **TeamInfo**
+```
+{
+	"homeId": int,
+	"homeName": string,
+	"awayId": int,
+	"awayName": string
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeId|int|Specifies the identifier of the home team.|No|—|
+|homeName|string|Specifies the name of the home team.|No|—|
+|awayId|int|Specifies the identifier of the away team.|No|—|
+|awayName|string|Specifies the name of the away team.|No|—|
+
+#### **GameInfo**
+```
+{
+	"livePeriod": byte,
+	"isNeutral": bool,
+	"isHt": bool,
+	"isBreak": bool,
+	"isClosed": bool,
+	"inJuryTime": int,
+	"delayLive": bool,
+	"gameStatus" byte,
+	"inPlayTime": string,
+	"liveHomeScore": int,
+	"liveAwayScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|livePeriod|byte|Specifies the current part of the game.|No|—|
+|isNeutral|bool|Specifies the game is neither hold in home nor away site.|No|—|
+|isHt|bool|Specifies the event is in the half time interval.|No|—|
+|isBreak|bool|Specifies the game is in break time.|No|—|
+|isClosed|bool|Specifies the event has been closed|No|—|
+|inJuryTime|byte|Specifies the injury time of the game.|No|—|
+|delayLive|bool|Specifies whether the event is delaying.|No|—|
+|gameStatus|byte|Specifies the status for the game.<br>1=PRC; 2=PPen; 3=VAR; 4=Injury; <br>5=Sudden Death |No|—|
+|inPlayTime|string|Specifies the steps of the event is going.|No|—|
+|liveHomeScore|int|Specifies the current score of home team.|No|—|
+|liveAwayScore|int|Specifies the current score of away team.|No|—|
+
+#### **SoccerInfo**
+```
+{
+	"homeRedCard":byte,
+	"awayRedCard":byte,
+	"homeYellowCard":byte,
+	"awayYellowCard":byte
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeRedCard|byte|Specifies the number of red cards of Home’s.|No|—|
+|awayRedCard|byte|Specifies the number of red cards of Away’s.|No|—|
+|homeYellowCard|byte|Specifies the number of yellow cards of Home’s.|No|—|
+|awayYellowCard|byte|Specifies the number of yellow cards of Away’s.|No|—|
+
+#### **TennisInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homePointScore": string,
+	"awayPointScore": string,
+	"currentSet": int,
+	"currentServe": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|No|—|
+|homePointScore|string|Specifies the Home’s point of current game.|No|—|
+|awayPointScore|string|Specifies the Away’s point of current game.|No|—|
+|currentSet|int|Specifies the current set.|No|—|
+|currentServe|int|Specifies who is current server.|No|—|
+
+#### **ESportInfo**
+```
+{
+	"bestOfMap": int,
+	"isStartingSoon": bool,
+	"moveBO3Down": bool,
+	"overTimeSession": int,
+	"leagueGroup": string,
+	"leagueGroupId": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|bestOfMap|int|Specifies how many maps will be use.|No|—|
+|isStartingSoon|bool|Specifies the competition is starting soon.|No|—|
+|moveBO3Down|bool|Specifies to display a flag in web page.|No|—|
+|overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|No|—|
+|leagueGroup|string|Specifies the name of the league group.|No|—|
+|leagueGroupId|int|Specifies the identifier of the league group.|No|—|
+
+#### **VirtualGameInfo**
+```
+{
+	"streamingOption ": int,
+	"channelCode ": string,
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|streamingOption|int|Specifies the identifier of the streaming.|No|—|
+|channelCode|string|Specifies the code of the streaming.|No|—|
+
+### **Market**
+please reference GetMarkets response
