@@ -1,6 +1,6 @@
 [Home](https://github.com/nextfortune-evo/SportsbookClientAPI/wiki)
 
-[General Information](/General-Information)
+[General Information](/General-Information/)
 
 [Setup and Authentication](/Setup-and-Authentication)
 
