@@ -1,4 +1,22 @@
-﻿```
+﻿## Request
+```http request
+GET 
+URI: /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=&language=cs
+Host: --
+Accept: application/json
+Authorization: Bearer {JWT token}
+```
+
+| Parameter | Description |
+| ------ | ------ |
+| query | Specific the query parameters for using odata query format |
+| from | Specific the start date of the data. It can be inputed seperately |
+| until | Specific the end date of the data. It can be inputed seperately |
+| language | Specific the language of the response context  |
+| includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responsed by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
+
+## Response
+```
 {    
     "events": Event[],
     "markets": Market[] | null 
@@ -15,7 +33,7 @@
 	"sportType": int,
 	"sportName": string,
 	"leagueId": int,
-	"leagueName": strin
+	"leagueName": string,
 	"eventId": int,
 	"eventCode": string,
 	"eventStatus": string,

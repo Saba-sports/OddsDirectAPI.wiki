@@ -3,10 +3,11 @@ For example, you make the following call use /events endpoint
 
 ```
 GET /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=&language=cs
-Host: licevo.oneops.net:9000
+Host: --
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
+
 
 The response will provide the current snapshot of the targeted data:
 ```

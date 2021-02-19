@@ -8,4 +8,8 @@ JWT needs to be included in the HTTP headers of every request to the API:
 ```
 Authorization: Bearer JWT_Token
 ```
-(Replace "JWT_Token" with the token value you have received from RefreshToken API or Login API.)
+(Replace "JWT_Token" with the token value you have received from 
+[RefreshToken API](/RefreshToken-API) 
+or 
+[Login API](/Login-API)
+.)

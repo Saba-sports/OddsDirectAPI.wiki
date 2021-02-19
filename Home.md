@@ -6,6 +6,6 @@ The document aims to provide information on the specifics of the Sports Client A
 * How to read the response payload.
 
 ## What's new
-The Sports Client API is currently with the **alpha** version. The **Server-Side Event** feature will release in the version of **beta **in the future.
+The Sports Client API is currently with the **alpha** version. The **Server-Side Event** feature will release in the version of **beta** in the future.
 
  

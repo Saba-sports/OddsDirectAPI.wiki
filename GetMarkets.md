@@ -1,4 +1,14 @@
-﻿```
+﻿## Request
+><font color=#FF0000>GET</font> 
+
+| Parameter | Description |
+| ------ | ------ |
+| query | Specific the query parameters for using odata query format |
+| from | Specific the start date of the data. It can be inputed seperately |
+| until | Specific the end date of the data. It can be inputed seperately |
+| language | Specific the language of the response context  |
+## Response
+```
 {    
     "markets": Market[]   
 } 
