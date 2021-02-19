@@ -1,30 +1,30 @@
 [Home](https://github.com/nextfortune-evo/SportsbookClientAPI/wiki)
 
-[General Information](/General-Information/)
+[General Information](/nextfortune-evo/SportsbookClientAPI/wiki/General-Information/)
 
-[Setup and Authentication](/Setup-and-Authentication)
+[Setup and Authentication](/nextfortune-evo/SportsbookClientAPI/wiki/Setup-and-Authentication)
 
-[API Usage](/API-usage)
+[API Usage](/nextfortune-evo/SportsbookClientAPI/wiki/API-usage)
 
-[Exception](/Exception)
+[Exception](/nextfortune-evo/SportsbookClientAPI/wiki/Exception)
 
 SportsBook
-- [GetSports](/GetSports)
-- [GetLeagues](/GetLeagues)
-- [GetEvents](/GetEvents)
-- [GetMarkets](/GetMarkets)
-- [GetOutrights](/GetOutrights)
+- [GetSports](/nextfortune-evo/SportsbookClientAPI/wiki/GetSports)
+- [GetLeagues](/nextfortune-evo/SportsbookClientAPI/wiki/GetLeagues)
+- [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)
+- [GetMarkets](/nextfortune-evo/SportsbookClientAPI/wiki/GetMarkets)
+- [GetOutrights](/nextfortune-evo/SportsbookClientAPI/wiki/GetOutrights)
 
 Betting
-- [GetSingleTicket](/GetSingleTicket)
-- [GetParlayTickets](/GetParlayTickets)
-- [PlaceBet](/PlaceBet)
-- [PlaceParlayBet](/PlaceParlayBet)
-- [CheckPlaceBet](/CheckPlaceBet)
+- [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI/wiki/GetSingleTicket)
+- [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI/wiki/GetParlayTickets)
+- [PlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceBet)
+- [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceParlayBet)
+- [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)
 
 Statement
-- [GetBetDetails](/GetBetDetail)
+- [GetBetDetails](/nextfortune-evo/SportsbookClientAPI/wiki/GetBetDetail)
 
 Reference 
-- [Currency Table](/CurrencyTable)
-- [Parlay Combo Enumeration](/ParlayComboEnumeration)
+- [Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/CurrencyTable)
+- [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/ParlayComboEnumeration)
