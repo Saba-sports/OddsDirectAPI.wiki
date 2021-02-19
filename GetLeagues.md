@@ -1,12 +1,19 @@
 ﻿## Request
-><font color=#FF0000>GET</font> 
+```http request
+GET 
+URI: /SportsBook/GetLeaguess?from=2021-02-28&language=cs
+Host: --
+Accept: application/json
+Authorization: Bearer {JWT token}
+```
 
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
 | from | Specific the start date of the data. It can be inputed seperately |
 | until | Specific the end date of the data. It can be inputed seperately |
-| language | Specific the language of the response context  |
+| language | Specific the language of the response context |
+
 ## Response
 ```
 {    
