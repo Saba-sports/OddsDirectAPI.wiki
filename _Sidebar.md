@@ -28,5 +28,7 @@ Statement
 - [GetBetDetails](/nextfortune-evo/SportsbookClientAPI/wiki/GetBetDetail)
 
 Reference 
-- [Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/CurrencyTable)
-- [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/ParlayComboEnumeration)
+- [Sport Table](/nextfortune-evo/SportsbookClientAPI/wiki/Sport-Table)
+- [Language Table](/nextfortune-evo/SportsbookClientAPI/wiki/Language-Table)
+- [Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency-Table)
+- [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/Parlay-Combo-Enumeration)
