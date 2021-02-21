@@ -1,6 +1,11 @@
 ﻿## **Request**
-| HttpPost |
-| ----- | 
+```http request
+POST 
+URI: /Betting/PlaceParlayBet
+Host: --
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
 **use form body method to insert request parameter**
 ```
 {

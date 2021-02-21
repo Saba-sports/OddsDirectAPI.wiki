@@ -1,7 +1,12 @@
 ﻿## **Request**
-| HttpGet |
-| ----- | 
-**use form body method to insert request parameter**
+```http request
+GET
+URI: /Betting/GetParlayTickets
+Host: --
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
+**- use form body method to insert request parameter**
 ```
 {
   "parlayTickets": [

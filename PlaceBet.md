@@ -1,6 +1,11 @@
 ﻿## **Request**
-| HttpPost |
-| ----- | 
+```http request
+POST
+URI: /Betting/PlaceBet?VendorTransId=123456&SportType=2&MarketId=312477279&Price=6.25&Point=0.0&Key=h&Stake=10&oddsType=4
+Host: --
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |

@@ -1,6 +1,11 @@
 ﻿## **Request**
-| HttpGet |
-| ----- | 
+```http request
+GET
+URI: /Betting/GetSingleTicket?SportType=1&MarketId=314297898&key=h
+Host: --
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
