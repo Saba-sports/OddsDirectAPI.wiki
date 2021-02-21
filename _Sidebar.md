@@ -6,6 +6,8 @@
 
 [API Usage](/nextfortune-evo/SportsbookClientAPI/wiki/API-usage)
 
+[Odata Query](/nextfortune-evo/SportsbookClientAPI/wiki/Odata-Query)
+
 [Exception](/nextfortune-evo/SportsbookClientAPI/wiki/Exception)
 
 SportsBook

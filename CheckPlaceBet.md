@@ -1,7 +1,11 @@
 ﻿## **Request**
-| HttpGet |
-| ----- | 
-
+```http request
+GET
+URI: /Betting/CheckPlaceBet?VendorTransId=123456
+Host: --
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |VendorTransId|string|Yes|Specifies the transaction number of the vendor.|
