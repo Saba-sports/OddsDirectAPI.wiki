@@ -1,8 +1,8 @@
-﻿## Request
+﻿This API is to get outright information.
+
+## Request
 ```http request
-GET 
-URI: /SportsBook/GetOutrights?language=cs
-Host: --
+GET  /SportsBook/GetOutrights?language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```

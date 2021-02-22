@@ -1,8 +1,8 @@
-﻿## Request
+﻿This API is to get how many event count and parlay count for each sport. 
+
+## Request
 ```http request
-GET 
-URI: /SportsBook/GetSports?until=2021-02-28&language=cs
-Host: --
+GET  /SportsBook/GetSports?until=2021-02-28&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```

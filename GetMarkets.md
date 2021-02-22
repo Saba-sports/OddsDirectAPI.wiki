@@ -1,8 +1,8 @@
-﻿## Request
+﻿This API is to get market information including odds data.
+
+## Request
 ```http request
-GET 
-URI: /SportsBook/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
-Host: --
+GET  /SportsBook/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```

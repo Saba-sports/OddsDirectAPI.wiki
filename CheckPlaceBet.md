@@ -1,8 +1,8 @@
-﻿## **Request**
+﻿This API is to get the transaction information by vendor transaction ID. 
+
+## **Request**
 ```http request
-GET
-URI: /Betting/CheckPlaceBet?VendorTransId=123456
-Host: --
+GET /Betting/CheckPlaceBet?VendorTransId=123456
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

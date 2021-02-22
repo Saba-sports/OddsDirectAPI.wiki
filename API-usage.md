@@ -1,6 +1,17 @@
-﻿Interactions with SportsBook API can pull data and updates.
+﻿###API Endpoint
+- **API Request**  
+  http://domain name/interface name.
+- **URL Description**  
+  - Domain Name：
+    - sandbox：api.test.sb
+    - production：--  
+  - Interface Name：
+- **API Response**  
+The response is in JSON format.
 
+--- 
 ### Http Pull
+Interactions with SportsBook API can pull data and updates.  
 For example, you make the following call use /events endpoint
 
 ```http request

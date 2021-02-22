@@ -1,12 +1,12 @@
-﻿## **Request**
+﻿This API is to get the latest market information for parlay bet.
+
+## **Request**
 ```http request
-GET
-URI: /Betting/GetParlayTickets
-Host: --
+GET /Betting/GetParlayTickets
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
-**- use form body method to insert request parameter**
+#### **use form body method to insert request parameter**
 ```
 {
   "parlayTickets": [

@@ -1,8 +1,8 @@
-﻿## **Request**
+﻿This API is to bet on parlay events.
+
+## **Request**
 ```http request
-POST 
-URI: /Betting/PlaceParlayBet
-Host: --
+POST  /Betting/PlaceParlayBet
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

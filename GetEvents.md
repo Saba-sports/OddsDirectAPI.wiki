@@ -1,8 +1,8 @@
-﻿## Request
+﻿This API is to get event information and including some markets information.
+
+## Request
 ```http request
-GET 
-URI: /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=&language=cs
-Host: --
+GET  /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```

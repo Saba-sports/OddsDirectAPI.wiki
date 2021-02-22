@@ -1,8 +1,8 @@
-﻿## **Request**
+﻿This API is to get the latest market information for single bet.
+
+## **Request**
 ```http request
-GET
-URI: /Betting/GetSingleTicket?SportType=1&MarketId=314297898&key=h
-Host: --
+GET /Betting/GetSingleTicket?SportType=1&MarketId=314297898&key=h
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

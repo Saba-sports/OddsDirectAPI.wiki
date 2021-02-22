@@ -1,8 +1,8 @@
-﻿## Request
+﻿This API is to get how many event count for each league. 
+
+## Request
 ```http request
-GET 
-URI: /SportsBook/GetLeaguess?from=2021-02-28&language=cs
-Host: --
+GET  /SportsBook/GetLeaguess?from=2021-02-28&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
