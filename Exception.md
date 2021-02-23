@@ -10,7 +10,7 @@
 | HTTP Code | Description |
 | ------ | ------ |
 | 200 | Successful HTTP request. The response depends on the requested data.|
-| 400 | The server cannot process the request. The reason might be incorrect syntax, invalid request, etc.|
+| 400 | The server cannot process the request. The reason might be the incorrect syntax, invalid request, etc.|
 | 401 | The authentication has failed. |
 | 403 | The request is valid, but the server refuses the action. The user might not have the necessary permissions for a resource or may need an account of some sort. |
 | 500 | Unexpected condition occurred. |
@@ -19,13 +19,13 @@
 ### Error Codes
 | Error Code| Message | Description | 
 | ------ | ------ | ------ |
-| A001 | token has expired | The token has expired please refresh to get token. |
-| A002 | token is invalid | The token is invalid please refresh to get token. |
+| A001 | token has expired | The token has expired please refresh to get the token. |
+| A002 | token is invalid | The token is invalid please refresh to get the token. |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
-| E002 | Invalid parameter input | The parameter input are invalid or not support. |
+| E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
 | B002 | Customer Not Found | The system can not find the customer information.|
-| B003 | Duplicated Transaction Id | The transaction Id of vendor is duplicated|
+| B003 | Duplicated Transaction Id | The transaction Id is duplicated|
 | B004 | Invalidate Vendor Id | The vendor Id is invalidated. |
 | B005 | Event closed or Invalid market ID | The Invalid market Id or event is been closed.|
 | B006 | E-Sport Status Changed | [**E-Sport Only**] Event Status change between **In-Play** and **Starting Soon**.|
@@ -44,5 +44,5 @@
 | B019 | Transaction Id Not Found | The system can not find the transaction Id. |
 | B020 | SportType is Invalid | The sport type is invalid. |
 | B021 | Under Parlay Count | The parlay game counts are under minimum count. |
-| B022 | Lucky Parlay Error | Some problems in lucky parlay. |
+| B022 | Lucky Parlay Error | Some problems in the lucky parlay. |
 | UM99 | System is under maintenance | System is under maintenance.|
