@@ -45,7 +45,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ |
 |VendorTransId|string|Yes|Specifies the transaction number of the vendor.|
 |PriceOption|byte|--|Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds|
-|Tickets|Tickets Array|Yes|Specifies an array of ticket information.|
+|Tickets|Tickets Array|Yes|Specifies an array of the ticket information.|
 |Combos|Combos Array|Yes|Specifies an array of combo information.|
 
 ##### **Tickets**
@@ -112,7 +112,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 | TransId | long | Transaction ID of this single bet ticket|
 | Price | double | The price of this single bet ticket|
-| Stake | int |	The bet stake of this single bet ticket|
+| Stake | int |	The betting stake of this single bet ticket|
 | MaxBet | decimal | The maximum bet amount for this single bet ticket|
 | MinBet | decimal | The minimum bet amount for this single bet ticket |
 | TicketStatus | string | Initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting|
