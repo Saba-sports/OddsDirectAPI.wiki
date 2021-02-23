@@ -1,4 +1,4 @@
-﻿This API is to bet a single events.
+﻿This API is to bet a single event.
 
 ## **Request**
 ```http request
