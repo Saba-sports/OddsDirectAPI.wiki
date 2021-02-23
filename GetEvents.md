@@ -1,4 +1,4 @@
-﻿This API is to get event information and including some markets information.
+﻿This API is to get event information and including some market information.
 
 ## Request
 ```http request
@@ -10,10 +10,10 @@ Authorization: Bearer {JWT token}
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
-| from | Specific the start date of the data. It can be inputed seperately |
-| until | Specific the end date of the data. It can be inputed seperately |
+| from | Specific the start date of the data. It can be inputted separately |
+| until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response context |
-| includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responsed by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
+| includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responded by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
 
 ## Response
 ```
