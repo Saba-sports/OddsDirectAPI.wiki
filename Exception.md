@@ -15,17 +15,15 @@
 | 403 | The request is valid, but the server refuses the action. The user might not have the necessary permissions for a resource or may need an account of some sort. |
 | 500 | Unexpected condition occurred. |
 
-### SportBook Error Codes
+
+### Error Codes
 | Error Code| Message | Description | 
 | ------ | ------ | ------ |
+| A001 | token has expired | The token has expired please refresh to get token. |
+| A002 | token is invalid | The token is invalid please refresh to get token. |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input are invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
-| UM99 | System is under maintenance | System is under maintenance. |
-
-### Betting Error Codes
-| Error Code| Message | Description | 
-| ------ | ------ | ------ |
 | B001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request.|
 | B002 | Customer Not Found | The system can not find the customer information.|
 | B003 | Duplicated Transaction Id | The transaction Id of vendor is duplicated|

@@ -9,7 +9,7 @@ JWT needs to be included in the HTTP headers of every request to the API:
 Authorization: Bearer JWT_Token
 ```
 (Replace "JWT_Token" with the token value you have received from 
-[RefreshToken API](/nextfortune-evo/SportsbookClientAPI/wiki/RefreshToken-API) 
-or 
 [Login API](/nextfortune-evo/SportsbookClientAPI/wiki/Login-API)
+or 
+[RefreshToken API](/nextfortune-evo/SportsbookClientAPI/wiki/RefreshToken-API) 
 .)
