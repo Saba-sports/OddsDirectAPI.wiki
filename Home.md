@@ -10,6 +10,6 @@ More specifically, we will focus on:
 * How to read the response payload.
 
 ## What's new
-The SportsBook Client API is currently with the **alpha** version. The **Server-Side Event** feature will release in the version of **beta** in the future.
+The SportsBook Client API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
  
