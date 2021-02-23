@@ -1,4 +1,4 @@
-﻿This API is to get how many event count and parlay count for each sport. 
+﻿This API is to get how many events count and parlay count for each sport. 
 
 ## Request
 ```http request
@@ -10,8 +10,8 @@ Authorization: Bearer {JWT token}
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
-| from | Specific the start date of the data. It can be inputed seperately |
-| until | Specific the end date of the data. It can be inputed seperately |
+| from | Specific the start date of the data. It can be inputted separately |
+| until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response context |
 
 ## Response
