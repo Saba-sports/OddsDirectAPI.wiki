@@ -1,22 +1,23 @@
-﻿###API Endpoint
+﻿### API Endpoint
 - **API Request**  
-  http://domain name/interface name.
+  http://{domain name}/{interface name}.
 - **URL Description**  
   - Domain Name：
-    - sandbox：api.test.sb
-    - production：--  
-  - Interface Name：
+    - **testing**：api.test.sb.oneops.com
+    - **production**：--  
+  - Interface Name：  
+  The API method that is going to be used, such as GetEvents.
+    
 - **API Response**  
 The response is in JSON format.
 
 --- 
 ### Http Pull
-Interactions with SportsBook API can pull data and updates.  
-For example, you make the following call use /events endpoint
+Interactions with SportsBook Client API can pull data and updates.  
+For example, you make the following call use **/events** endpoint
 
 ```http request
 GET /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=&language=cs
-Host: --
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
@@ -39,4 +40,4 @@ The response will provide the current snapshot of the targeted data:
 | from | Specific the start date of the data. It can be inputed seperately |
 | until | Specific the end date of the data. It can be inputed seperately |
 | language | Specific the language of the response context  |
-| includeMarkets | This parameter is only used in **/GetEvents** to specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responsed by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned by default |
+| includeMarkets | This parameter is only used in **/GetEvents** to specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responsed by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |

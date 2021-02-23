@@ -1,6 +1,6 @@
 ﻿Almost same as Login API.
 
-#### Request
+### Request
 ```http request
 POST /refreshToken
 ```
@@ -16,7 +16,7 @@ POST /refreshToken
 | VendorID | string | Specifies the identifier of the operator. |
 | MemberID | string | Specifies the identifier of the member. |
 
-#### Response
+### Response
 ```json
 {
     "access_token": "{JWT token}",

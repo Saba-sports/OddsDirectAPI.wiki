@@ -1,8 +1,15 @@
-﻿The API supports these protocols:
+﻿The SportsBook Client API supports these protocols :
 * HTTP (for the pull, to query data)
 * SSE (not support yet).
 
-The Sports Client API is a way for our clients to build great user-experiences. The API provides the following endpoints:
+The SportsBook Client API provide :
+* The most updated Live/Non-Live events and markets related information for sports events.  
+* The most updated and correct odds statistics of each betting line.  
+* The time stamp specifies is all in ISO-8601 format in **GMT+0**.  
+* The request will return 50 data at once only.  
+
+
+The SportsBook Client API is a way for our clients to build great user-experiences. The API provides the following endpoints:
 * [GetSports](/nextfortune-evo/SportsbookClientAPI/wiki/GetSports)      
 * [GetLeagues](/nextfortune-evo/SportsbookClientAPI/wiki/GetLeagues)    
 * [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)      
@@ -15,4 +22,6 @@ The Sports Client API is a way for our clients to build great user-experiences. 
 * [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)       
 * [GetBetDetails](/nextfortune-evo/SportsbookClientAPI/wiki/GetBetDetail)
 
-Objects come with a comprehensive amount of attributes describing all of their significant features and parameter. Based on these, you can build a wide range of presentations and experiences. Some examples of features that can be built using the Sports Client API.
+Objects come with a comprehensive amount of attributes describing all of their significant features and parameter. 
+Based on these, you can build a wide range of presentations and experiences. 
+Some examples of features that can be built using the SportsBook Client API.
