@@ -1,4 +1,4 @@
-﻿This API is to get the latest market information for single bet.
+﻿This API is to get the latest market information for a single bet.
 
 ## **Request**
 ```http request
@@ -37,7 +37,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |SportType|int|Specifies the identifier of the sport.|
 |MarketId|int|Specifies the identifier of the market.|
-|IsDecimalType|bool|Specifies weather the market is only support decimal odds.|
+|IsDecimalType|bool|Specifies whether the market only supports decimal odds.|
 |Point|decimal|Specifies the point spread.|
 |Key|string|Specifies the key of the selection.|
 |BetType|int|Specifies the type of the betting|
@@ -46,5 +46,5 @@ Authorization: Bearer {JWT token}
 |Status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |MaxBet|decimal|Specifies the maximum bet amount for the market.|
 |MinBet|decimal|Specifies the minimum bet amount for the market.|
-|LiveHomeScore|int|Specifies the current score of home team.|
-|LiveAwayScore|int|Specifies the current score of away team.|
+|LiveHomeScore|int|Specifies the current score of the home team.|
+|LiveAwayScore|int|Specifies the current score of the away team.|
