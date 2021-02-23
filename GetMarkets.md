@@ -10,8 +10,8 @@ Authorization: Bearer {JWT token}
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
-| from | Specific the start date of the data. It can be inputed seperately |
-| until | Specific the end date of the data. It can be inputed seperately |
+| from | Specific the start date of the data. It can be inputted separately |
+| until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response context |
 
 ## Response
@@ -98,6 +98,6 @@ Authorization: Bearer {JWT token}
 |parlayPrice|double|Specifies the price of parlay price.|No|—|
 |malayPrice|double|Specifies the price of Marlay odds type|No|—|
 |hongKongPrice|double|Specifies the price of Decimal odds type.|No|—|
-|decimalPrice|double|Specifies the price of HongKong odds type.|No|—|
+|decimalPrice|double|Specifies the price of Hong Kong odds type.|No|—|
 |indoPrice|double|Specifies the price of Indo odds type.|No|—|
 |americanPrice|double|Specifies the price of American odds type.|No|—|
