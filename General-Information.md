@@ -2,10 +2,10 @@
 * HTTP (for the pull, to query data)
 * SSE (not support yet).
 
-The SportsBook Client API provide :
+The SportsBook Client API provides:
 * The most updated Live/Non-Live events and markets related information for sports events.  
 * The most updated and correct odds statistics of each betting line.  
-* The time stamp specifies is all in ISO-8601 format in **GMT+0**.  
+* The timestamp specifies is all in ISO-8601 format in **GMT+0**.  
 * The request will return 50 data at once only.  
 
 
