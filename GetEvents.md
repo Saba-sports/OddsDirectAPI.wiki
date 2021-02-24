@@ -63,7 +63,6 @@ Authorization: Bearer {JWT token}
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |eventCode|string|Specifies the order of the event.|No|—|
 |eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/ deleted|No|—|
-|marketType|string|Specifie|Yes|—|
 |isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
 |globalShowTime|DateTime|Specifies the start time for the event. (time zone **GMT+0**)|No|—|
 |countryCode|string|Specifies the identifier of the country.|No|—|
