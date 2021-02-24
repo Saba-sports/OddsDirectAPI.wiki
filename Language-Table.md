@@ -2,7 +2,7 @@
 | ------ | ------ |
 |en | English |
 |cs | Simple Chinese |
-|ch | Tridonal Chinese |
+|ch | Traditional Chinese |
 |ko | Korean |
 |jp | Japanese |
 |th | Thai |
