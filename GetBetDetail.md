@@ -2,7 +2,6 @@
 ```http request
 GET
 URI: /Betting/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en
-Host: --
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
