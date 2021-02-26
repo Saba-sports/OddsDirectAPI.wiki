@@ -19,7 +19,7 @@
 ### Error Codes
 | Error Code| Message | Description | 
 | ------ | ------ | ------ |
-| A001 | token has expired | The token has expired please refresh to get the token. |
+| A001 | Unauthorized/Member not found | Authentication failed. |
 | A002 | token is invalid | The token is invalid please refresh to get the token. |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
