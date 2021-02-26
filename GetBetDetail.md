@@ -52,8 +52,8 @@ Authorization: Bearer {JWT token}
         "awayPoint": decimal,
         "point": decimal?,
         "eSportGameId": int,
-        "homeScore": int,
-        "awayScore": int,
+        "homeScore": int?,
+        "awayScore": int?,
         "parlayData": ParlayDataInfo[],
         "resettles": ResettlesInfo[]
     }
@@ -97,8 +97,8 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|Specifies the point spread of away team.|
 |point|decmial?|Specifies the point spread.|
 |eSportGameId|int|Specifies the identifier of E-Sport game. |
-|homeScore|int|Specifies the score of the home team. |
-|awayScore|int|Specifies the score of the away team. |
+|homeScore|int?|Specifies the score of the home team. |
+|awayScore|int?|Specifies the score of the away team. |
 |parlayData|ParlayDataInfo|Specifies an array of parlay information.|
 |resettles|ResettlesInfo|Specifies an array of resettle information.|
 
@@ -125,7 +125,9 @@ Authorization: Bearer {JWT token}
 		"homePoint": decimal,
 		"awayPoint": decimal,
 		"point": decimal?,
-		"status": string
+		"status": string,
+		"homeScore": int?,
+		"awayScore": int?
 	}
 ]
 ```
@@ -151,6 +153,8 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|Specifies the point spread of away team.|
 |point|decimal?|Specifies the point spread.|
 |status|string|Specifies the status of the ticket.<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|homeScore|int?|Specifies the score of the home team. |
+|awayScore|int?|Specifies the score of the away team. |
 
 
 #### **ResettlesInfo**
