@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
+GET  /Sports/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
