@@ -3,7 +3,7 @@
   http://{domain name}/{interface name}.
 - **URL Description**  
   - Domain Name：
-    - **testing**：api.test.sb.oneops.com
+    - **staging**：api.test.sb.oneops.com
     - **production**：--  
   - Interface Name：  
   The API method that is going to be used, such as GetEvents.
@@ -17,7 +17,7 @@ Interactions with SportsBook Client API can pull data and updates.
 For example, you make the following call use **/GetEvents** endpoint
 
 ```http request
-GET /SportsBook/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
+GET /Sports/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
