@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /SportsBook/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
+GET  /Sports/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
@@ -10,8 +10,6 @@ Authorization: Bearer {JWT token}
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
-| from | Specific the start date of the data. It can be inputted separately |
-| until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response context |
 
 ## Response
