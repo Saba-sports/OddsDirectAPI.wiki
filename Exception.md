@@ -19,7 +19,7 @@
 ### Error Codes
 | Error Code| Message | Description | 
 | ------ | ------ | ------ |
-| A001 | Unauthorized/Member not found | Authentication failed. |
+| A001 | Unauthorized/Member not found | login or refreshToken failed. |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
