@@ -2,7 +2,7 @@
 
 ## **Request**
 ```http request
-POST  /Betting/PlaceParlayBet
+POST  /Betting/{version}/PlaceParlayBet
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```

@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /Sports/GetSports?until=2021-02-28&language=cs
+GET  /Sports/{version}/GetSports?until=2021-02-28&language=cs
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```

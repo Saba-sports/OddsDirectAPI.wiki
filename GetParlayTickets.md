@@ -2,7 +2,7 @@
 
 ## **Request**
 ```http request
-GET /Betting/GetParlayTickets
+GET /Betting/{version}/GetParlayTickets
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
