@@ -3,7 +3,7 @@
   http://{domain name}/{category}/{version}/{method}.
 - **URL Description**  
   - Domain Name：
-    - **staging**：api.test.sb.oneops.com
+    - **staging**：api.staging.oneops.net
     - **production**：-- 
   - version：
   The API vertsion, such as beta or v1 or more.
