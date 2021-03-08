@@ -43,9 +43,9 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
-|sportName|string|Specifies the name of the sport.|No|—|
+|sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'soccer'|
 |leagueId|int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 93816|
-|leagueName|string|Specifies the name of the league.|No|—|
+|leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA EURO 2020 - WINNER'  or $filter=contains(leaguename,'UEFA')|
 |eventCode|string|Specifies the order of the event.|No|—|
 |lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All; 1：Olympic; 2：World Cup; 3：Euro </p><p>4：Winter Olympic; 5：COPA America</p>|No|—|
 |eventDate|DateTime|Specifies the date and time of the beginning of the event.|No|—|

@@ -57,9 +57,9 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
-|sportName|string|Specifies the name of the sport.|No|—|
+|sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'soccer'|
 |leagueId|int |Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
-|leagueName|string|Specifies the name of the league.|No|—|
+|leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |eventCode|string|Specifies the order of the event.|No|—|
 |eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/ deleted|No|—|
@@ -90,10 +90,10 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|homeId|int|Specifies the identifier of the home team.|No|—|
-|homeName|string|Specifies the name of the home team.|No|—|
-|awayId|int|Specifies the identifier of the away team.|No|—|
-|awayName|string|Specifies the name of the away team.|No|—|
+|homeId|int|Specifies the identifier of the home team.|Yes|$filter=homeId eq 17892|
+|homeName|string|Specifies the name of the home team.|Yes|$filter=contains(homename,'Field')|
+|awayId|int|Specifies the identifier of the away team.|Yes|$filter=awayid eq 714227|
+|awayName|string|Specifies the name of the away team.|Yes|$filter=contains(awayname,'Lakers')|
 
 #### **GameInfo**
 ```

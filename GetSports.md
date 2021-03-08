@@ -36,6 +36,6 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
-|sportName|string|Specifies the name of the sport.|No|—|
+|sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'soccer'|
 |gameCount|int|Specifies the amount of the event.|No|—|
 |parlayGame|int|Specifies the amount of the parlay’s event.|No|—|
