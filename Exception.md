@@ -24,7 +24,7 @@
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
 | B002 | Customer Not Found | The system can not find the customer information.|
-| B003 | Duplicated Transaction Id | The transaction Id is duplicated|
+| B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
 | B004 | Invalidate Vendor Id | The vendor Id is invalidated. |
 | B005 | Event closed or Invalid market ID | The Invalid market Id or event is been closed.|
 | B006 | E-Sport Status Changed | [**E-Sport Only**] Event Status change between **In-Play** and **Starting Soon**.|
@@ -32,7 +32,7 @@
 | B008 | Point Changed | The point has been changed.|
 | B009 | Point Expired | The point is expired. |
 | B010 | Odds Changed | The odds has been changed.|
-| B011 | Odds Suspend | The odds is changing n**ow.|
+| B011 | Odds Suspend | The odds is changing now.|
 | B012 | Odds Error | The odds is wrong. |
 | B013 | Stake Problem | The stake is over maximum bet or under minimum bet.|
 | B014 | Over Max Bet | The total bet for this event exceeds the maximum.|

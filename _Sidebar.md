@@ -32,3 +32,4 @@ Reference
 - [Language Table](/nextfortune-evo/SportsbookClientAPI/wiki/Language-Table)
 - [Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency-Table)
 - [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/Parlay-Combo-Enumeration)
+- [E-Sports Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Enumeration)
