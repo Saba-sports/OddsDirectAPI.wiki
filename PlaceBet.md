@@ -39,7 +39,7 @@ Authorization: Bearer {JWT token}
 |transId|long|Specifies the transaction number of saba system.|
 |currentPrice|decimal|Specifies the current price of betting.|
 |stake|decimal|Specifies the stake amount of the bet.|
-|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknow (need to call **/CheckBetDetail** to confirm the status)|
+|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknow (need to call **[/CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)** to confirm the status)|
 |betAcceptSecond|int|Specifies the waiting time of betting.|
 |ticketStatus|string|Specifies the initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting|
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
