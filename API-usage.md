@@ -1,6 +1,6 @@
 ﻿### API Endpoint
 - **API Request**  
-  http://{domain name}/{category}/{version}/{method}.
+  https://{domain name}/{category}/{version}/{method}.
 - **URL Description**  
   - Domain Name：
     - **staging**：staging.oneops.net
