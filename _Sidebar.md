@@ -3,6 +3,8 @@
 [General Information](/nextfortune-evo/SportsbookClientAPI/wiki/General-Information/)
 
 [Setup and Authentication](/nextfortune-evo/SportsbookClientAPI/wiki/Setup-and-Authentication)
+- [login API](/nextfortune-evo/SportsbookClientAPI/wiki/Login-API)
+- [refreshToken API](/nextfortune-evo/SportsbookClientAPI/wiki/RefreshToken-API)
 
 [API Usage](/nextfortune-evo/SportsbookClientAPI/wiki/API-usage)
 
