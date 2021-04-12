@@ -12,4 +12,9 @@ More specifically, we will focus on:
 ## What's new
 The SportsBook Client API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
- 
+### Version beta.1
+* Added `isLive` query option on `/GetEvents`.
+* Added `placeOutrightBet` API for betting outright.
+* Modified the `/GetMarket` OddsPriceInfo class parameter format to decimal.
+
+

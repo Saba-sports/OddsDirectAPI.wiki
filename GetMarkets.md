@@ -55,7 +55,7 @@ Authorization: Bearer {JWT token}
 |gameMap|short?|Specifies the map of game; Only for E-Sport<br><br>when sport type = 43 and bet type in 9001-9100 |No|—|
 |gameRound|short?|Specifies the round of game; Only for E-Sport<br><br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
 |resourceId|string|Specifies the identifier of resource.|No|—|
-|category|int|Specifies the category of bet choices.<br><br>0: None ; 1: FullTime ; 2: Half ; 3: Corners ; 4: Bookings ; 5: Intervals ; 6: Specials ; 7: Players ; 8: ExtraTime ; 9: FastMarket ; 10: Quarter ; 11~19: E-Sports Map 1~9|No|—|
+|category|int|Specifies the category of bet choices.<br><br>0: None ; 1: FullTime ; 2: Half ; 3: Corners ; 4: Bookings ; 5: Intervals ; 6: Specials ; 7: Players ; 8: ExtraTime ; 9: FastMarket ; 10: Quarter ; 11-19: E-Sports Map 1-9|No|—|
 |sort|int|Specifies the ranking bet type.<br><br>when bet type=1,3,7,8 and have multiple point.|No|—|
 |combo|int|Specifies the minimum selections of the market when placing parlay.|No|—|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
@@ -64,11 +64,11 @@ Authorization: Bearer {JWT token}
 ```
 [
 	{
-	    `"key": string,
-	    `"keyName": string,
-	    `"point": decimal,
-	    `"point2": decimal?,
-	    `"oddsPrice": OddsPriceInfo
+	    "key": string,
+	    "keyName": string,
+	    "point": decimal,
+	    "point2": decimal?,
+	    "oddsPrice": OddsPriceInfo
 	}
 ]
 ```
@@ -83,19 +83,19 @@ Authorization: Bearer {JWT token}
 ##### **OddsPriceInfo**
 ```
 {
-	"parlayPrice": double,
-	"malayPrice": double,
-	"hongKongPrice": double,
-	"decimalPrice": double,
-	"indoPrice": double,
-	"americanPrice": double
+	"parlayPrice": decimal,
+	"malayPrice": decimal,
+	"hongKongPrice": decimal,
+	"decimalPrice": decimal,
+	"indoPrice": decimal,
+	"americanPrice": decimal
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|parlayPrice|double|Specifies the price of parlay price.|No|—|
-|malayPrice|double|Specifies the price of Marlay odds type|No|—|
-|hongKongPrice|double|Specifies the price of Decimal odds type.|No|—|
-|decimalPrice|double|Specifies the price of Hong Kong odds type.|No|—|
-|indoPrice|double|Specifies the price of Indo odds type.|No|—|
-|americanPrice|double|Specifies the price of American odds type.|No|—|
+|parlayPrice|decimal|Specifies the price of parlay price.|No|—|
+|malayPrice|decimal|Specifies the price of Marlay odds type|No|—|
+|hongKongPrice|decimal|Specifies the price of Hong Kong odds type.|No|—|
+|decimalPrice|decimal|Specifies the price of Decimal odds type.|No|—|
+|indoPrice|decimal|Specifies the price of Indo odds type.|No|—|
+|americanPrice|decimal|Specifies the price of American odds type.|No|—|

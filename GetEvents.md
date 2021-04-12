@@ -42,7 +42,8 @@ Authorization: Bearer {JWT token}
 	"countryCode": string,
 	"gameSession": int,
 	"parentId": int,
-	"isTest": int,
+	"isTest": bool,
+	"isLive": bool,
 	"isParlay": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
@@ -69,6 +70,7 @@ Authorization: Bearer {JWT token}
 |gameSession|int|Specifies the total games of the event.|No|—|
 |parentId|int|Specifies the identifier of the parent event.|No|—|
 |isTest|bool|Specifies weather the event is test.|No|—|
+|isLive|bool|Specifies weather the event is live.|Yes|$filter=islive eq true|
 |isParlay|bool|Specifies weather the event is parlay.|Yes|$filter=isparlay eq true|
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|

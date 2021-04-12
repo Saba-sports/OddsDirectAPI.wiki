@@ -24,6 +24,7 @@ Betting
 - [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI/wiki/GetParlayTickets)
 - [PlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceBet)
 - [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceParlayBet)
+- [PlaceOutrightBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceOutrightBet)
 - [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)
 
 Statement
