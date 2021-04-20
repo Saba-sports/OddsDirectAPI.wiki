@@ -1,4 +1,4 @@
-﻿In order to use the SportsBook Client API, you need to pass the authorization method.
+﻿In order to use the Odds Direct API, you need to pass the authorization method.
 
 First, you will need to login to get the JWT token through **/login API**, 
 and then every time when a client sends a request, the token need to be carried with the request. 

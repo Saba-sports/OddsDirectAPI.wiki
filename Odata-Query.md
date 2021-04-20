@@ -1,7 +1,7 @@
 ﻿A query is part of a URL that is used to request specific data.
 We use OData query format (not protocol) with some limitations and enhancements, as described below. 
 The OData query format represents a composition of several standard and custom query options. Usually you will work with: **$filter**, **$orderby**, **$top**, **$skip** query options.
-#### **SportsBook support odata options**
+#### **Odds Direct API support odata options**
 | Parameter | Description | Example |
 | ------ | ------ | ------ |
 |$filter | Allows filtering a collection of resources that are addressed by a request URL | $filter=sporttype eq 1|

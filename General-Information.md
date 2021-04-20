@@ -1,14 +1,14 @@
-﻿The SportsBook Client API supports these protocols :
+﻿The ODds Direct API supports these protocols :
 * HTTP (for the pull, to query data)
 * SSE (not support yet).
 
-The SportsBook Client API provides:
+The Odds Direct API provides:
 * The most updated Live/Non-Live events and markets related information for sports events.  
 * The most updated and correct odds statistics of each betting line.  
 * The timestamp specifies is all in ISO-8601 format in **GMT+0**.   
 
 
-The SportsBook Client API is a way for our clients to build great user-experiences. The API provides the following endpoints:
+The Odds Direct API is a way for our clients to build great user-experiences. The API provides the following endpoints:
 * [GetSports](/nextfortune-evo/SportsbookClientAPI/wiki/GetSports)      
 * [GetLeagues](/nextfortune-evo/SportsbookClientAPI/wiki/GetLeagues)    
 * [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)      
@@ -24,4 +24,4 @@ The SportsBook Client API is a way for our clients to build great user-experienc
 
 Objects come with a comprehensive amount of attributes describing all of their significant features and parameter. 
 Based on these, you can build a wide range of presentations and experiences. 
-Some examples of features that can be built using the SportsBook Client API.
+Some examples of features that can be built using the Odds Direct API.

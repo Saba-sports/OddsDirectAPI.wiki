@@ -17,7 +17,7 @@ The response is in JSON format.
 
 --- 
 ### Http Pull
-Interactions with SportsBook Client API can pull data and updates.  
+Interactions with Odds Direct API can pull data and updates.  
 For example, you make the following call use **/GetEvents** endpoint
 
 ```http request

@@ -2,7 +2,7 @@
 with 100 of thousands of events and markets offered for in-play betting per month. 
 We pay attention to every sporting event and take quick and good actions to help our operators maintain good products and profitable profits for their businesses.
 
-The document aims to provide information on the specifics of the SportsBook Client API. 
+The document aims to provide information on the specifics of the Odds Direct API. 
 Operators and developers could understand how to utilize this API to build nice and customized end-user-facing sports applications. 
 More specifically, we will focus on:
 * How to set up and authenticate to start developing and running applications.
@@ -10,7 +10,7 @@ More specifically, we will focus on:
 * How to read the response payload.
 
 ## What's new
-The SportsBook Client API is currently with the **beta** version. The **Server-Side Event** will release in the future.
+The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
 ### Version beta.1
 * Added `isLive` query option on `/GetEvents`.
