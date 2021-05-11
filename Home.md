@@ -12,9 +12,12 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
+### Version beta.2
+* release new staging domain `apistaging.wx7777.com` and the old one will be invalided in the future.
+* Added `kickOffTime` & `homeIconUrl` & `awayIconUrl` on `/GetEvents`.
+* Added `GetPromotions` API for getting promotions events.
+
 ### Version beta.1
 * Added `isLive` query option on `/GetEvents`.
 * Added `placeOutrightBet` API for betting outright.
 * Modified the `/GetMarket` OddsPriceInfo class parameter format to decimal.
-
-

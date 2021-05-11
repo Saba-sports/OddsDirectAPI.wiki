@@ -38,6 +38,7 @@ Authorization: Bearer {JWT token}
 	"eventCode": string,
 	"eventStatus": string,
 	"isMainMarket": bool,
+	"kickOffTime": DateTime,
 	"globalShowTime": DateTime,
 	"countryCode": string,
 	"gameSession": int,
@@ -65,6 +66,7 @@ Authorization: Bearer {JWT token}
 |eventCode|string|Specifies the order of the event.|No|—|
 |eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/ deleted|No|—|
 |isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
+|kickOffTime|DateTime|Specifies the start time for the event of system. (time zone **GMT+0**)|No|—|
 |globalShowTime|DateTime|Specifies the start time for the event. (time zone **GMT+0**)|No|—|
 |countryCode|string|Specifies the identifier of the country.|No|—|
 |gameSession|int|Specifies the total games of the event.|No|—|
@@ -86,17 +88,20 @@ Authorization: Bearer {JWT token}
 {
 	"homeId": int,
 	"homeName": string,
+	"homeIconUrl": string,
 	"awayId": int,
-	"awayName": string
+	"awayName": string,
+	"awayIconUrl": string,
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |homeId|int|Specifies the identifier of the home team.|Yes|$filter=homeId eq 17892|
 |homeName|string|Specifies the name of the home team.|Yes|$filter=contains(homename,'Field')|
+|homeIconUrl|string|Specifies the URL of the home team image.|No|-|
 |awayId|int|Specifies the identifier of the away team.|Yes|$filter=awayid eq 714227|
 |awayName|string|Specifies the name of the away team.|Yes|$filter=contains(awayname,'Lakers')|
-
+|awayIconUrl|string|Specifies the URL of the away team image.|No|-|
 #### **GameInfo**
 ```
 {

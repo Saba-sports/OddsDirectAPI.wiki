@@ -3,8 +3,8 @@
   https://{domain name}/{category}/{version}/{method}.
 - **URL Description**  
   - Domain Name：
-    - **staging**：staging.oneops.net
-    - **production**：-- 
+    - **staging**：apistaging.wx7777.com
+    - **production**： --
   - version：
   The API vertsion, such as beta or v1 or more.
   - category：  

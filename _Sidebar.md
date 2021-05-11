@@ -18,6 +18,7 @@ SportsBook
 - [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)
 - [GetMarkets](/nextfortune-evo/SportsbookClientAPI/wiki/GetMarkets)
 - [GetOutrights](/nextfortune-evo/SportsbookClientAPI/wiki/GetOutrights)
+- [GetPromotions](/nextfortune-evo/SportsbookClientAPI/wiki/GetPromotions)
 
 Betting
 - [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI/wiki/GetSingleTicket)

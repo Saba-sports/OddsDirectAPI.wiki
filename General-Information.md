@@ -1,4 +1,4 @@
-﻿The ODds Direct API supports these protocols :
+﻿The Odds Direct API supports these protocols :
 * HTTP (for the pull, to query data)
 * SSE (not support yet).
 
@@ -14,6 +14,7 @@ The Odds Direct API is a way for our clients to build great user-experiences. Th
 * [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)      
 * [GetMarkets](/nextfortune-evo/SportsbookClientAPI/wiki/GetMarkets)    
 * [GetOutrights](/nextfortune-evo/SportsbookClientAPI/wiki/GetOutrights)
+* [GetPromotions](/nextfortune-evo/SportsbookClientAPI/wiki/GetPromotions)
 * [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI/wiki/GetSingleTicket)   
 * [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI/wiki/GetParlayTickets) 
 * [PlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceBet)                 
