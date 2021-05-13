@@ -1,39 +1,40 @@
-[Home](https://github.com/nextfortune-evo/SportsbookClientAPI/wiki)
+[Home](https://github.com/Saba-sports/OddsDirectAPI/wiki)
 
-[General Information](/nextfortune-evo/SportsbookClientAPI/wiki/General-Information/)
+[General Information](/Saba-sports/OddsDirectAPI/wiki/General-Information/)
 
-[Setup and Authentication](/nextfortune-evo/SportsbookClientAPI/wiki/Setup-and-Authentication)
-- [login API](/nextfortune-evo/SportsbookClientAPI/wiki/Login-API)
-- [refreshToken API](/nextfortune-evo/SportsbookClientAPI/wiki/RefreshToken-API)
+[Setup and Authentication](/Saba-sports/OddsDirectAPI/wiki/Setup-and-Authentication)
+- [login API](/Saba-sports/OddsDirectAPI/wiki/Login-API)
+- [refreshToken API](/Saba-sports/OddsDirectAPI/wiki/RefreshToken-API)
 
-[API Usage](/nextfortune-evo/SportsbookClientAPI/wiki/API-usage)
+[API Usage](/Saba-sports/OddsDirectAPI/wiki/API-usage)
 
-[Odata Query](/nextfortune-evo/SportsbookClientAPI/wiki/Odata-Query)
+[Odata Query](/Saba-sports/OddsDirectAPI/wiki/Odata-Query)
 
-[Exception](/nextfortune-evo/SportsbookClientAPI/wiki/Exception)
+[Exception](/Saba-sports/OddsDirectAPI/wiki/Exception)
 
 SportsBook
-- [GetSports](/nextfortune-evo/SportsbookClientAPI/wiki/GetSports)
-- [GetLeagues](/nextfortune-evo/SportsbookClientAPI/wiki/GetLeagues)
-- [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)
-- [GetMarkets](/nextfortune-evo/SportsbookClientAPI/wiki/GetMarkets)
-- [GetOutrights](/nextfortune-evo/SportsbookClientAPI/wiki/GetOutrights)
-- [GetPromotions](/nextfortune-evo/SportsbookClientAPI/wiki/GetPromotions)
+- [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)
+- [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)
+- [GetEvents](/Saba-sports/OddsDirectAPI/wiki/GetEvents)
+- [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)
+- [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
+- [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
 
 Betting
-- [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI/wiki/GetSingleTicket)
-- [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI/wiki/GetParlayTickets)
-- [PlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceBet)
-- [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceParlayBet)
-- [PlaceOutrightBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceOutrightBet)
-- [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)
+- [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)
+- [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets)
+- [PlaceBet](/Saba-sports/OddsDirectAPI/wiki/PlaceBet)
+- [PlaceParlayBet](/Saba-sports/OddsDirectAPI/wiki/PlaceParlayBet)
+- [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
+- [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)
 
 Statement
-- [GetBetDetails](/nextfortune-evo/SportsbookClientAPI/wiki/GetBetDetail)
+- [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
 
 Reference 
-- [Sport Table](/nextfortune-evo/SportsbookClientAPI/wiki/Sport-Table)
-- [Language Table](/nextfortune-evo/SportsbookClientAPI/wiki/Language-Table)
-- [Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency-Table)
-- [Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/Parlay-Combo-Enumeration)
-- [E-Sports Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Enumeration)
+- [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)
+- [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table)
+- [Currency Table](/Saba-sports/OddsDirectAPI/wiki/Currency-Table)
+- [Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)
+- [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration)
+- [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)

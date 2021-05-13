@@ -9,19 +9,19 @@ The Odds Direct API provides:
 
 
 The Odds Direct API is a way for our clients to build great user-experiences. The API provides the following endpoints:
-* [GetSports](/nextfortune-evo/SportsbookClientAPI/wiki/GetSports)      
-* [GetLeagues](/nextfortune-evo/SportsbookClientAPI/wiki/GetLeagues)    
-* [GetEvents](/nextfortune-evo/SportsbookClientAPI/wiki/GetEvents)      
-* [GetMarkets](/nextfortune-evo/SportsbookClientAPI/wiki/GetMarkets)    
-* [GetOutrights](/nextfortune-evo/SportsbookClientAPI/wiki/GetOutrights)
-* [GetPromotions](/nextfortune-evo/SportsbookClientAPI/wiki/GetPromotions)
-* [GetSingleTicket](/nextfortune-evo/SportsbookClientAPI/wiki/GetSingleTicket)   
-* [GetParlayTickets](/nextfortune-evo/SportsbookClientAPI/wiki/GetParlayTickets) 
-* [PlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceBet)                 
-* [PlaceParlayBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceParlayBet)
-* [PlaceOutrightBet](/nextfortune-evo/SportsbookClientAPI/wiki/PlaceOutrightBet)
-* [CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)       
-* [GetBetDetails](/nextfortune-evo/SportsbookClientAPI/wiki/GetBetDetail)
+* [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)      
+* [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)    
+* [GetEvents](/Saba-sports/OddsDirectAPI/wiki/GetEvents)      
+* [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)    
+* [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
+* [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
+* [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)   
+* [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets) 
+* [PlaceBet](/Saba-sports/OddsDirectAPI/wiki/PlaceBet)                 
+* [PlaceParlayBet](/Saba-sports/OddsDirectAPI/wiki/PlaceParlayBet)
+* [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
+* [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)       
+* [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
 
 Objects come with a comprehensive amount of attributes describing all of their significant features and parameter. 
 Based on these, you can build a wide range of presentations and experiences. 

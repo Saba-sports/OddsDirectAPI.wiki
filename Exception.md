@@ -25,7 +25,7 @@
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
 | B001 | Failed Execution | The system execution failed. |
-| B002 | Customer Not Found | The system can not find the customer information.|
+| B002 | Customer Not Deposited | The customer has no deposited.|
 | B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
 | B004 | Invalidate Vendor Id | The vendor Id is invalidated. |
 | B005 | Event closed or Invalid market ID | The Invalid market Id or event is been closed.|
