@@ -66,7 +66,7 @@ Authorization: Bearer {JWT token}
 	{
 	    "key": string,
 	    "keyName": string,
-	    "point": decimal,
+	    "point": decimal?,
 	    "point2": decimal?,
 	    "oddsPrice": OddsPriceInfo
 	}
@@ -76,7 +76,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |key|string|Specifies Bet type selections key.|No|—|
 |keyName|string|Specifies the name of the selections key.|No|—|
-|point|decimal|Specifies the point spread.|No|—|
+|point|decimal?|Specifies the point spread.|No|—|
 |point2|decimal?|Specifies the point spread 2. <br>Only for bet type=646;<br> point=HDP, point2=OU|No|—|
 |oddsPrice|OddsPriceInfo|Specifies the information of odds.|No|—|
 

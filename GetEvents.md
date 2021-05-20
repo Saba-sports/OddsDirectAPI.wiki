@@ -59,7 +59,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
-|sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'soccer'|
+|sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'Soccer'|
 |leagueId|int |Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
 |leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
