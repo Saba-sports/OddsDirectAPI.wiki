@@ -31,6 +31,7 @@ Authorization: Bearer {JWT token}
     "leagueName": string,
     "sportType": int,
     "sportName": string,
+    "liveGameCount": int,
     "gameCount": int,
     "isParlay": bool
 } 
