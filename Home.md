@@ -12,10 +12,15 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
+### Version beta.4
+* Added `marketCount` and `marketCategories` at `/GetEvents` API.
+* Trim all leading and trailing white-space characters for all team names.
+* Modified GetEvents API's response that only returns the main market by default.
+
 ### Version beta.3
 * Added `liveGameCount` parameter at `/GetSports` and `/GetLeagues` API for getting live game count in all events.
-* Modified GetMarkets API, return meaningless point as null (parameter `point` format to decimal?)
-* Modified GetMarkets API, will return all markets when querying a single event.
+* Modified `/GetMarkets` API, return meaningless point as null (parameter `point` format to decimal?)
+* Modified `/GetMarkets` API, will return all markets when querying a single event.
 
 ### Version beta.2
 * release new staging domain `apistaging.wx7777.com` and the old one will be invalided in the future.
@@ -25,4 +30,4 @@ The Odds Direct API is currently with the **beta** version. The **Server-Side Ev
 ### Version beta.1
 * Added `isLive` query option on `/GetEvents`.
 * Added `placeOutrightBet` API for betting outright.
-* Modified the `/GetMarket` OddsPriceInfo class parameter format to decimal.
+* Modified the `/GetMarkets` OddsPriceInfo class parameter format to decimal.

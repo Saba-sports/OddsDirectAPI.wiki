@@ -48,6 +48,8 @@ Authorization: Bearer {JWT token}
 	"isParlay": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
+	"marketCount": int,
+	"marketCategories": int[],
 	"teamInfo": TeamInfo,//Described in a separate table blow.
 	"gameInfo": GameInfo,//Described in a separate table blow.
 	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
@@ -76,6 +78,8 @@ Authorization: Bearer {JWT token}
 |isParlay|bool|Specifies weather the event is parlay.|Yes|$filter=isparlay eq true|
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
+|marketCount|int|Specifies the amount of markets for each event.|No|—|
+|marketCategories|int[]|Specifies the categories of all markets for each event.|No|—|
 |teamInfo|TeamInfo|Specifies the information of the team.|No|—|
 |gameInfo|GameInfo|Specifies the information of the game.|No|—|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|No|—|
