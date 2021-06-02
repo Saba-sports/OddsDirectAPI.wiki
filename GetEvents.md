@@ -131,7 +131,7 @@ Authorization: Bearer {JWT token}
 |isClosed|bool|Specifies the event has been closed|No|—|
 |inJuryTime|byte|Specifies the injury time of the game.|No|—|
 |delayLive|bool|Specifies whether the event is delaying.|No|—|
-|gameStatus|byte|Specifies the status for the game.<br>1=PRC; 2=PPen; 3=VAR; 4=Injury; <br>5=Sudden Death |No|—|
+|gameStatus|byte|Specifies the status for the game.<br>1=PRC; 2=PPen; 3=VAR; 4=Penalty; 5=Injury; 6=Sudden Death |No|—|
 |inPlayTime|string|Specifies the steps of the event is going.|No|—|
 |liveHomeScore|int|Specifies the current score of home team.|No|—|
 |liveAwayScore|int|Specifies the current score of away team.|No|—|

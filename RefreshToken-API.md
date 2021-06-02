@@ -7,14 +7,14 @@ POST /refreshToken
 #### **use form body method to insert request parameter**
 ```json
 {
-    "VendorID":"XXXXX",
-    "MemberID":"XXXXX"
+    "vendor_id":"XXXXX",
+    "vendor_member_id":"XXXXX"
 }
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| VendorID | string | Specifies the identifier of the operator. |
-| MemberID | string | Specifies the identifier of the member. |
+| vendor_id | string | Specifies the identifier of the operator. |
+| vendor_member_id | string | Specifies the identifier of the member. |
 
 ### Response
 ```json

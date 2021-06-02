@@ -12,6 +12,9 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
+### Version beta.5
+* Modified `/login` and `/refreshToken` input parameter.
+
 ### Version beta.4
 * Added `marketCount` and `marketCategories` at `/GetEvents` API.
 * Trim all leading and trailing white-space characters for all team names.
