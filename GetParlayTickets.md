@@ -6,7 +6,7 @@ GET /betting/{version}/GetParlayTickets
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
-#### **use form body method to insert request parameter**
+#### **use json request**
 ```
 {
   "parlayTickets": [

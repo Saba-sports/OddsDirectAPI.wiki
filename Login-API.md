@@ -2,8 +2,9 @@
 ### Request
 ```http request
 POST /login
+Content-Type: application/json
 ```
-#### **use form body method to insert request parameter**
+#### **use json request **
 ```json
 {
     "vendor_id":"XXXXX",
