@@ -73,9 +73,10 @@ Authorization: Bearer {JWT token}
 |countryCode|string|Specifies the identifier of the country.|No|—|
 |gameSession|int|Specifies the total games of the event.|No|—|
 |parentId|int|Specifies the identifier of the parent event.|No|—|
-|isTest|bool|Specifies weather the event is test.|No|—|
-|isLive|bool|Specifies weather the event is live.|Yes|$filter=islive eq true|
-|isParlay|bool|Specifies weather the event is parlay.|Yes|$filter=isparlay eq true|
+|isTest|bool|Specifies whether the event is test.|No|—|
+|isLive|bool|Specifies whether the event is live.|Yes|$filter=islive eq true|
+|isParlay|bool|Specifies whether the event is parlay.|Yes|$filter=isparlay eq true|
+|isCashout|bool|Specifies whether the event support cashout.|Yes|$filter=iscashout eq true|
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
 |marketCount|int|Specifies the amount of markets for each event.|No|—|
