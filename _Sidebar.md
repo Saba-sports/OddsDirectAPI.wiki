@@ -28,6 +28,11 @@ Betting
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)
 
+Cashout
+- [GetCashoutInfo](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfo)
+- [SellBack](/Saba-sports/OddsDirectAPI/wiki/SellBack)
+- [CheckSellingStatus](/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus)
+
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
 
