@@ -49,6 +49,6 @@
 | B023 | Cashout Price Not Found | The price of cashout is not found. |
 | B024 | Event Closed | The event is closed. |
 | B025 | Cannot Cashout | The ticket cannot be cashout. |
-| B026 | Selling Ticket Not Found | The cashout tiket not found.  |
+| B026 | Selling Ticket Not Found | The cashout ticket not found.  |
 | B027 | Cashout Account Not Found | The customer can not cashout. |
 | UM99 | System is under maintenance | System is under maintenance.|
