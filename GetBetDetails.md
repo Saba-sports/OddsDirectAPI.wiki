@@ -81,22 +81,22 @@ Authorization: Bearer {JWT token}
 |price|decimal|Specifies the price.|
 |stake|decimal|Specifies the stake amount of the bet.|
 |transTime|datetime|Specifies the transaction time.|
-|status|string|Specifies the status of the ticket.<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |settlementPrice|decimal|Specifies win or loss amount of settlement.|
-|currency|int|Specifies the Currency.<br>please refer to **Currency Table**.|
-|oddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds</p>|
+|currency|int|Specifies the Currency.<br>Please refer to **[Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency_Table)**.|
+|oddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |oddsTypeName|string|Specifies the name of the odds.|
 |oddsInfo|string|Specifies the information of special rule.<br>Only when **betType = 468 / 469**|
 |key|string|Specifies the key of the selection.|
 |keyName|string|Specifies the name of the selections key.|
-|excluding|string|Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType = 413/414/405/644/2707** |
+|excluding|string|Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType =413/414/405/644/2707** |
 |isLucky|bool|Specifies whether the parlay is lucky parlay.|
 |parlayType|string|Specifier the category of the parlay.|
-|comboType|string|Specifies the information of parlay combo category.<br>please refer to **Parlay Combo Enumeration** below. |
+|comboType|string|Specifies the information of parlay combo category.<br>Please refer to **[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/Parlay_Combo_Enumeration)**. |
 |homePoint|decimal|Specifies the point spread of home team.|
 |awayPoint|decimal|Specifies the point spread of away team.|
 |point|decmial?|Specifies the point spread.|
-|eSportGameId|int|Specifies the identifier of E-Sport game. |
+|eSportGameId|int|Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**.|
 |homeScore|int?|Specifies the score of the home team. |
 |awayScore|int?|Specifies the score of the away team. |
 |parlayData|ParlayDataInfo|Specifies an array of parlay information.|
@@ -131,6 +131,7 @@ Authorization: Bearer {JWT token}
 	}
 ]
 ```
+
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |parlayId|long|Specifies the transaction number of Parlay.|
@@ -152,10 +153,9 @@ Authorization: Bearer {JWT token}
 |homePoint|decimal|Specifies the point spread of home team.|
 |awayPoint|decimal|Specifies the point spread of away team.|
 |point|decimal?|Specifies the point spread.|
-|status|string|Specifies the status of the ticket.<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |homeScore|int?|Specifies the score of the home team. |
 |awayScore|int?|Specifies the score of the away team. |
-
 
 #### **ResettlesInfo**
 ```
@@ -172,5 +172,5 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |resettleDate|datetime|Specifies the time of the ticket is resettled.|
 |balanceChange|bool|Specifies whether the balance is changed. |
-|status|string|Specifies the status of the ticket.<br>>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+|status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |reSettlePrice|decimal|Specifies win or loss amount of settlement.|
