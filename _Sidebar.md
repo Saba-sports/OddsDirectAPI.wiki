@@ -34,7 +34,7 @@ Cashout
 - [CheckSellingStatus](/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus)
 
 Statement
-- [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
+- [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetails)
 
 Reference 
 - [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)
