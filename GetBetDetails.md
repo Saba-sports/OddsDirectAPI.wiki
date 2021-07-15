@@ -54,6 +54,8 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
+        "cashoutEnable": bool,
+        "cashouts": CashoutDataInfo[],
         "parlayData": ParlayDataInfo[],
         "resettles": ResettlesInfo[]
     }
@@ -99,8 +101,32 @@ Authorization: Bearer {JWT token}
 |eSportGameId|int|Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**.|
 |homeScore|int?|Specifies the score of the home team. |
 |awayScore|int?|Specifies the score of the away team. |
+|cashoutEnable|bool|Specifies whether the ticket can cashout or not.|
+|cashouts|CashoutDataInfo|Specifies an array of cashout information.|
 |parlayData|ParlayDataInfo|Specifies an array of parlay information.|
 |resettles|ResettlesInfo|Specifies an array of resettle information.|
+
+#### **CashoutDataInfo**
+```
+[
+    {
+        "cashoutId": long,
+        "cashoutTime": DateTime,
+        "cashoutStake":decimal
+        "cashoutAmount":decimal
+        "cashoutStatus":string
+        "cashoutSettlementPrice":decimal
+    }
+]
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|cashoutId|long|Specifies the transaction ID of cashout.|
+|cashoutTime|DateTime|Specifies the time of the selling cashout ticket.|
+|cashoutStake|decimal|Specifies the stake of the selling cashout ticket. |
+|cashoutAmount|decimal|Specifies the paid of the selling cashout ticket.|
+|cashoutStatus|string|Specifies the status of the cashout ticket.|
+|cashoutSettlementPrice|decimal|specifies the win or loss amount of cashout settlement.|
 
 #### **ParlayDataInfo**
 ```
