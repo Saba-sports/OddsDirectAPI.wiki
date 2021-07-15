@@ -6,8 +6,8 @@ The OData query format represents a composition of several standard and custom q
 | ------ | ------ | ------ |
 |$filter | Allows filtering a collection of resources that are addressed by a request URL | $filter=sporttype eq 1|
 |$orderby| Allows requesting resources in either ascending or descending order <br>- ASC： the data from smallest to largest <br>- DESC： the data from largest to smallest | $orderby=sporttype desc|
-|$top | Allows requesting a specific number of top results to be included in the result | $top=100|
-|$skip | Allows requesting a number of items to be skipped and not included in the result | $Skip=50|
+|$top | Allows requesting a specific number of top results to be included in the result <br>**$top can only be less than 50**| $top=50|
+|$skip | Allows requesting a number of items to be skipped and not included in the result | $skip=50|
 |& | Allows combining the options in a query | $filter=sporttype eq 1&$top=50|
 
 #### **support odata options**
