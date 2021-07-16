@@ -16,7 +16,7 @@ The Odds Direct API is currently with the **beta** version. The **Server-Side Ev
 * Added `isCashout` parameter at `/GetEvents` API.
 * Added `outrightGame` parameter at `/GetSports` API.
 * Added `/GetStraming`API for get streaming url.
-* Added 3 new API for Cashout `/GetCashoutInfo`,`/SellBack`,`/CheckSellingStatus`.
+* Added 4 new API for Cashout `/GetCashoutInfo`,`/GetCashoutInfoByCustomer`,`/SellBack`,`/CheckSellingStatus`.
 * Added `cashoutEnabled` & `cashouts`at `/GetBetDetails` for support cashout information.
 * Added `streamingOption` & `channelCode` at `/GetEvents` API, and removed `virtualgameinfo` parameter.
 
