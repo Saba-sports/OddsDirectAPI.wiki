@@ -1,0 +1,41 @@
+﻿This API is to get all cashout information by customer.
+
+## Request
+```http request
+GET  /cashout/{version}/GetCashoutInfoByCustomer
+Accept: application/json
+Authorization: Bearer {JWT token}
+```
+
+## Response
+```
+{    
+    "priceInfo": PriceInfo[] 
+} 
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|priceInfo|PriceInfo array|Specifies the cashout information.|
+
+### **PriceInfo**
+```
+[
+    {
+        "key": string,
+        "transId": long,
+        "cashoutEnabled": bool,
+        "minStake": int,
+        "maxStake": int,
+        "cashoutRate": decimal
+    }
+]
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+| key | string | Specifies the key of the cashout information. |
+| transId | long | Specifies the transaction number of saba system|
+| cashoutEnabled | bool | Specifies whether the cashout is currently enabled or not.|
+| minStake | int | Specifies the minimum stake that might be partially cashed out.|
+| maxStake | int | Specifies the maximum stake that might be partially cashed out.|
+| cashoutRate| decimal | Specifies the rate of cashout. |
+
