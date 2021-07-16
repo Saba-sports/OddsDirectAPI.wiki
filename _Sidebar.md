@@ -31,6 +31,7 @@ Betting
 
 Cashout
 - [GetCashoutInfo](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfo)
+- [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfoByCustomer)
 - [SellBack](/Saba-sports/OddsDirectAPI/wiki/SellBack)
 - [CheckSellingStatus](/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus)
 
