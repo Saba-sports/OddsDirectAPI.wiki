@@ -39,7 +39,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
 |sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'Soccer'|
-|liveGameCount|int|Specifies the amount of the live events.|Yes|$filter=liveGameCount gt 0|
-|gameCount|int|Specifies the amount of the non-live events.|No|—|
-|parlayGame|int|Specifies the amount of the parlay’s events.|No|—|
-|outrightGame|int|Specifies the amount of the outright’s events.|No|—|
+|liveGameCount|int|Specifies the number of the live events.|Yes|$filter=liveGameCount gt 0|
+|gameCount|int|Specifies the number of the non-live events.|No|—|
+|parlayGame|int|Specifies the number of the parlay’s events.|No|—|
+|outrightGame|int|Specifies the number of the outright’s events.|No|—|
