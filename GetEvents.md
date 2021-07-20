@@ -110,10 +110,13 @@ Authorization: Bearer {JWT token}
 |awayId|int|Specifies the identifier of the away team.|Yes|$filter=awayid eq 714227|
 |awayName|string|Specifies the name of the away team.|Yes|$filter=contains(awayname,'Lakers')|
 |awayIconUrl|string|Specifies the URL of the away team image.|No|-|
+
 #### **GameInfo**
 ```
 {
 	"livePeriod": byte,
+	"clockDirection": string,
+	"seconds": int,
 	"isNeutral": bool,
 	"isHt": bool,
 	"isBreak": bool,
@@ -129,6 +132,8 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |livePeriod|byte|Specifies the current part of the game.|No|—|
+|clockDirection|string|Specifies the clock direction. Two values are possible："ins"(counting starts from 0 to end game) and "dec"(counting starts from a specific value and goes down to 0)|No|—|
+|seconds|int|Specifies the current game time in seconds.|No|—|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|No|—|
 |isHt|bool|Specifies the event is in the half time interval.|No|—|
 |isBreak|bool|Specifies the game is in break time.|No|—|
