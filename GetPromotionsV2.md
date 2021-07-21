@@ -17,11 +17,10 @@ Authorization: Bearer {JWT token}
 ```
 {    
     "events": Event[],
-    "markets": Market[]  
+    "markets": Market[] | null 
 } 
 ```
-
-| Parameter | Format | Description |
+| Name| Format | Description |
 | ------ | ------ | ------ |
 |events|Event array|Specifies the information of events.|
 |markets|Market array|Specifies the information of markets.|
@@ -49,12 +48,13 @@ Authorization: Bearer {JWT token}
 	"hasLiveMarket": bool,
 	"marketCount": int,
 	"marketCategories": int[],
+	"streamingOption": int,
+	"channelCode": string,
 	"teamInfo": TeamInfo,//Described in a separate table blow.
 	"gameInfo": GameInfo,//Described in a separate table blow.
 	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
 	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
 	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
-	"virtualGameInfo": VirtualGameInfo | null//Described in a separate table blow.
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -72,13 +72,16 @@ Authorization: Bearer {JWT token}
 |countryCode|string|Specifies the identifier of the country.|No|—|
 |gameSession|int|Specifies the total games of the event.|No|—|
 |parentId|int|Specifies the identifier of the parent event.|No|—|
-|isTest|bool|Specifies weather the event is test.|No|—|
-|isLive|bool|Specifies weather the event is live.|Yes|$filter=islive eq true|
-|isParlay|bool|Specifies weather the event is parlay.|Yes|$filter=isparlay eq true|
+|isTest|bool|Specifies whether the event is test.|No|—|
+|isLive|bool|Specifies whether the event is live.|Yes|$filter=islive eq true|
+|isParlay|bool|Specifies whether the event is parlay.|Yes|$filter=isparlay eq true|
+|isCashout|bool|Specifies whether the event supports cashout.|Yes|$filter=iscashout eq true|
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
 |marketCount|int|Specifies the amount of markets for each event.|No|—|
 |marketCategories|int[]|Specifies the categories of all markets for each event.|No|—|
+|streamingOption|int|Specifies the identifier of the streaming.|No|—|
+|channelCode|string|Specifies the code of the streaming.|No|—|
 |teamInfo|TeamInfo|Specifies the information of the team.|No|—|
 |gameInfo|GameInfo|Specifies the information of the game.|No|—|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|No|—|
@@ -190,18 +193,6 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|No|—|
 |leagueGroup|string|Specifies the name of the league group.|No|—|
 |leagueGroupId|int|Specifies the identifier of the league group.|No|—|
-
-#### **VirtualGameInfo**
-```
-{
-	"streamingOption ": int,
-	"channelCode ": string,
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|streamingOption|int|Specifies the identifier of the streaming.|No|—|
-|channelCode|string|Specifies the code of the streaming.|No|—|
 
 ### **Markets**
 ```
