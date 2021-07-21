@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-GET  /sports/{version}/GetPromotions?OddsType=1&Language=cs
+GET  /sports/{version}/GetPromotionsV2
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
