@@ -15,6 +15,7 @@ The Odds Direct API is a way for our clients to build great user-experiences. Th
 * [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)    
 * [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
 * [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
+* [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
 * [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)   
 * [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets) 
 * [PlaceBet](/Saba-sports/OddsDirectAPI/wiki/PlaceBet)                 
@@ -22,6 +23,10 @@ The Odds Direct API is a way for our clients to build great user-experiences. Th
 * [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
 * [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)       
 * [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
+* [GetCashoutInfo](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfo)
+* [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfoByCustomer)
+* [SellBack](/Saba-sports/OddsDirectAPI/wiki/SellBack)
+* [CheckSellingStatus](/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus)
 
 Objects come with a comprehensive amount of attributes describing all of their significant features and parameter. 
 Based on these, you can build a wide range of presentations and experiences. 
