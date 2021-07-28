@@ -24,6 +24,7 @@
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
+| E005 | Invalid Accept-Encoding | The encoding compression format is invalid. |
 | B001 | Failed Execution | The system execution failed. |
 | B002 | Customer Not Deposited | The customer has no deposited.|
 | B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
