@@ -49,7 +49,7 @@
 | 153 | Game Handicap | h : for home team  <br>a : for away team |
 | 154 | Set x Winner | h : for home team win  <br>a : for away team win |
 | 155 |	Set x Game Handicap |	h : for home team  <br>a : for away team |
-| 156 | Set x Total Game O/U | o : for over  u : for under |
+| 156 | Set x Total Game O/U | o : for over  <br> u : for under |
 | 159 | Exact Total Goals | g0 : 0 goals <br> g1 : 1 goal <br> g2 : 2 goals <br> g3 : 3goals <br> g4 : 4 goals <br> g5 : 5 goals <br> g6 : 6 goals&over |
 | 160 | Next Goal |1 : for home team<br>x : none<br>2 : for away team|
 | 161 |	Exact Home Team Goals | g0 : 0 goals<br> g1 : 1 goal <br> g2 : 2 goals <br> g3 : 3 goals&over|
@@ -66,7 +66,7 @@
 | 172 | Result And First Team To Score | hh : for home/home <br> ha : for home/away <br> dh : for draw/home <br> ah : for away/home <br> aa : for away/away <br> da : for draw/away <br>no : for none |
 | 173 | Extra Time Yes/No |y : yes<br>n : no|
 | 174 | Extra Time And Goal |y : yes <br>n : no|
-| 175 | Match Decided Method |hr : : for home/regular time<br>he: : for home/extra time<br>hp:  for home/penalty<br>ar:  for away/regular time<br>ae:  for away/extra time<br>ap: for away/penalty|
+| 175 | Match Decided Method |hr : for home/regular time<br>he : for home/extra time<br>hp : for home/penalty<br>ar : for away/regular time<br>ae : for away/extra time<br>ap : for away/penalty|
 | 176 | First Ten Minutes 1X2 |1 : for home team<br>X : for draw<br>2 : for away team|
 | 177 | 2H 1X2 | 1 : for 2H home team  <br>X : for 2H draw <br> 2 : for 2H away team |
 | 178 | 2H Over/Under |o : for over<br>u : for under|
@@ -192,7 +192,7 @@
 | 457 | 1H Both Teams To Score/Total Goals | yo : yes & over <br>yu : yes & under <br>no : no & over <br>nu : no & under|
 | 458 | Asian 1X2 | 1 : for home team  <br>x : for draw <br>2 : for away team  |
 | 459 | 1H Asian 1X2 | 1 : for home team  <br>x : for draw <br>2 : for away team |
-| 460 | Which Team Will Win By 5+  Goals |h : for home team  <br>a : for away team |
+| 460 | Which Team Will Win By 5+ Goals |h : for home team  <br>a : for away team |
 | 461 | Home Team Over/Under | o : for over  <br>u : for under |
 | 462 | Away Team Over/Under | o : for over  <br>u : for under |
 | 463 | 1H Home Team Over/Under | o : for over  <br>u : for under |
