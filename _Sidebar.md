@@ -43,5 +43,6 @@ Reference
 - [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table)
 - [Currency Table](/Saba-sports/OddsDirectAPI/wiki/Currency-Table)
 - [Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)
+- [BetType Selection Information](/Saba-sports/OddsDirectAPI/wiki/BetType-Selection-Information)
 - [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration)
 - [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)
