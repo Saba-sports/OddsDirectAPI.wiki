@@ -53,11 +53,12 @@ Authorization: Bearer {JWT token}
 	"marketCategories": int[],
 	"streamingOption": int,
 	"channelCode": string,
-	"teamInfo": TeamInfo,//Described in a separate table blow.
-	"gameInfo": GameInfo,//Described in a separate table blow.
-	"soccerInfo": SoccerInfo | null,//Described in a separate table blow.
-	"tennisInfo": TennisInfo | null,//Described in a separate table blow.
-	"eSportInfo": ESportInfo | null,//Described in a separate table blow.
+	"teamInfo": TeamInfo,
+	"gameInfo": GameInfo,
+	"soccerInfo": SoccerInfo | null,
+	"tennisInfo": TennisInfo | null,
+	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
+	"eSportInfo": ESportInfo | null,
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -89,8 +90,8 @@ Authorization: Bearer {JWT token}
 |gameInfo|GameInfo|Specifies the information of the game.|No|—|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|No|—|
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|No|—|
+|beachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|No|—|
 |eSportInfo|ESportInfo|Specifies the information of the E-Sport.|No|—|
-|virtualGameInfo|VirtualGameInfo|Specifies the information of the virtual game.|No|—|
 
 #### **TeamInfo**
 ```
@@ -111,6 +112,7 @@ Authorization: Bearer {JWT token}
 |awayId|int|Specifies the identifier of the away team.|Yes|$filter=awayid eq 714227|
 |awayName|string|Specifies the name of the away team.|Yes|$filter=contains(awayname,'Lakers')|
 |awayIconUrl|string|Specifies the URL of the away team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_away.png|No|-|
+
 #### **GameInfo**
 ```
 {
@@ -175,7 +177,27 @@ Authorization: Bearer {JWT token}
 |homePointScore|string|Specifies the Home’s point of current game.|No|—|
 |awayPointScore|string|Specifies the Away’s point of current game.|No|—|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies who is current server.|No|—|
+|currentServe|int|Specifies which team is current server.|No|—|
+
+#### **BeachVolleyBallInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"currentSet": int,
+	"currentServe": int,
+	"playerInjury": int,
+	"isRain" bool
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|No|—|
+|currentSet|int|Specifies the current set.|No|—|
+|currentServe|int|Specifies which team is the current server.|No|—|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
+|isRain|bool|Specifies whether the weather is raining. |No|—|
 
 #### **ESportInfo**
 ```
