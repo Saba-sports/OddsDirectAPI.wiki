@@ -26,3 +26,10 @@ Authorization: Bearer {JWT token}
 | soldStake | decimal | Specifies the stake of the selling cashout ticket. |
 | paid | decimal | Specifies the paid of the selling cashout. |
 
+
+## ErrorCode Enumeration
+| Error Code| Message | Description | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
+| E002 | Invalid parameter input | The parameter input is invalid or not support. |
+| B026 | Selling Ticket Not Found | The cashout ticket not found. |

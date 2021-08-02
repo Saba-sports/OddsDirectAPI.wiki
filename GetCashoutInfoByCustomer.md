@@ -39,3 +39,7 @@ Authorization: Bearer {JWT token}
 | maxStake | int | Specifies the maximum stake that might be partially cashed out.|
 | cashoutRate| decimal | Specifies the rate of cashout. |
 
+## ErrorCode Enumeration
+| Error Code| Message | Description | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |

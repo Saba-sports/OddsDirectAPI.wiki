@@ -50,3 +50,14 @@ Authorization: Bearer {JWT token}
 | minStake | int | Specifies the minimum stake that might be partially cashed out.|
 | maxStake | int | Specifies the maximum stake that might be partially cashed out.|
 | cashoutRate| decimal | Specifies the rate of cashout. |
+
+## ErrorCode Enumeration
+| Error Code| Message | Description | 
+| ------ | ------ | ------ |
+| E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
+| E002 | Invalid parameter input | The parameter input is invalid or not support. |
+| B019 | Transaction Id Not Found | The system can not find the transaction Id.|
+| B025 | Cannot Cashout | The ticket cannot be cashout. |
+| B027 | Cashout Account Not Found | The customer can not cashout. |
+
+
