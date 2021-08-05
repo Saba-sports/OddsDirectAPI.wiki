@@ -8,7 +8,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-| transId | string | Yes |Specifies the transaction number of saba system.<br>Split trans by "*,*", ex:1111,2222 |
+| transIds | string | Yes |Specifies the transaction number of saba system.<br>Split trans by "*,*", ex:1111,2222 |
 
 ## Response
 ```
