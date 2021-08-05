@@ -12,6 +12,13 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
 
+### Version beta.7
+* Added `clockDirection`& `seconds` parameter at `/GetEvents`API.
+* Added `clockDirection`& `seconds` parameter at GameInfo class at `/GetEvents`API to support more detail in play time.
+* Added `beachVolleyBallInfo` parameter at `/GetEvents` API to support beach volleyball events
+* Added compress protocols require for using API.
+* Modified `/GetCashoutInfo` API to support multiple transId inputs.
+
 ### Version beta.6
 * Added `isCashout` parameter at `/GetEvents` API.
 * Added `outrightGame` parameter at `/GetSports` API.
