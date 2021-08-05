@@ -43,5 +43,7 @@
 | 42 | Wrestling |
 | 43 | E Sports |
 | 44 | Muay Thai |
+| 45 |BeachVolleyball |
 | 50 | Cricket |
+| 55 | Finance |
 | 99 | Other Sports |
