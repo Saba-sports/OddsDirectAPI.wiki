@@ -8,7 +8,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-| transIds | string | Yes |Specifies the transaction number of saba system.<br>Split trans by "*,*", ex:1111,2222 |
+| transIds | string | Yes |Specifies the transaction number of Saba system.<br>Split trans by "*,*", ex:1111,2222 |
 
 ## Response
 ```
@@ -36,7 +36,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 | key | string | Specifies the key of the cashout information. |
-| transId | long | Specifies the transaction number of saba system|
+| transId | long | Specifies the transaction number of Saba system|
 | cashoutEnabled | bool | Specifies whether the cashout is currently enabled or not.|
 | minStake | int | Specifies the minimum stake that might be partially cashed out.|
 | maxStake | int | Specifies the maximum stake that might be partially cashed out.|
