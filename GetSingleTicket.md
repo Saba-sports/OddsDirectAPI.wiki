@@ -1,4 +1,6 @@
 ﻿This API is to get the latest market information for a single bet.
+* Do not support market_id from the same event.
+* Support minimum selections of the markets when placing parlay which comes from GetMarkets.Combo
 
 ## **Request**
 ```http request

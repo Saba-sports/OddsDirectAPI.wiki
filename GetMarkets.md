@@ -53,12 +53,12 @@ Authorization: Bearer {JWT token}
 |maxBet|decimal|Specifies the maximum bet amount for the market.|No|—|
 |isLive|bool|Specifies whether the game is live.|Yes|$filter=islive eq true|
 |marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|No|—|
-|gameMap|short?|Specifies the map of game; Only for E-Sport<br><br>when sport type = 43 and bet type in 9001-9100 |No|—|
-|gameRound|short?|Specifies the round of game; Only for E-Sport<br><br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
+|gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9100 |No|—|
+|gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
 |resourceId|string|Specifies the identifier of resource.|No|—|
-|category|int|Specifies the category of bet choices.<br><br>0: None ; 1: FullTime ; 2: Half ; 3: Corners ; 4: Bookings ; 5: Intervals ; 6: Specials ; 7: Players ; 8: ExtraTime ; 9: FastMarket ; 10: Quarter ; 11-19: E-Sports Map 1-9|No|—|
-|sort|int|Specifies the ranking bet type.<br><br>when bet type=1,3,7,8 and have multiple point.|No|—|
-|combo|int|Specifies the minimum selections of the market when placing parlay.|No|—|
+|category|int|Specifies the category of bet choices.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|No|—|
+|sort|int|Specifies the ranking bet type.<br>when bet type=1,3,7,8 and have multiple point.|No|—|
+|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlaty |No|—|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
 #### **SelectionInfo**
