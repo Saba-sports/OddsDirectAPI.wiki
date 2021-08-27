@@ -1,4 +1,4 @@
-﻿### The Response Format of The Exception.
+### The Response Format of The Exception.
 ```
 {
   "statusCode": int,  
@@ -53,4 +53,8 @@
 | B025 | Cannot Cashout | The ticket cannot be cashout. |
 | B026 | Selling Ticket Not Found | The cashout ticket not found.  |
 | B027 | Cashout Account Not Found | The customer can not cashout. |
+| B028 | Customer Closed | The customer account is closed. |
+| B029 | Parlay MaxBet Less Than MinBet | Combo has exceeded max payout,please bet on other combinations |
+| B030 | Parlay No Combo Available | Exceed Max Payout. Please reduce some of your parlay tickets to complete the bet. |
+| B031 | Parlay Exceeds MaxMarkets | Exceeds the parlay maximum (selection : 20). |
 | UM99 | System is under maintenance | System is under maintenance.|
