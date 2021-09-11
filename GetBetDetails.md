@@ -1,4 +1,7 @@
-﻿## **Request**
+﻿To get detailed tickets information in specific date and time include settled and unsettled tickets。
+* Only can get past 30 days tickets.
+
+## **Request**
 ```http request
 GET
 URI: /betting/{version}/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en

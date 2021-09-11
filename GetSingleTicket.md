@@ -1,6 +1,4 @@
 ﻿This API is to get the latest market information for a single bet.
-* Do not support market_id from the same event.
-* Support minimum selections of the markets when placing parlay which comes from GetMarkets.Combo
 
 ## **Request**
 ```http request
@@ -9,12 +7,12 @@ Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|SportType|int|Yes|Specifies the identifier of the sport.|
-|MarketId|int|Yes|Specifies the identifier of the market.|
-|key|string|Yes|Specifies the key of the selection.|
-|OddsType|int|--|Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|SportType|int| |Yes|Specifies the identifier of the sport.|
+|MarketId|int| |Yes|Specifies the identifier of the market.|
+|key|string|10|Yes|Specifies the key of the selection.|
+|OddsType|int| |--|Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 
 
 ## **Response**

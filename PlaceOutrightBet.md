@@ -7,13 +7,13 @@ Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|VendorTransId|string|Yes|Specifies the transaction number of the vendor.|
-|SportType|int|Yes|Specifies the identifier of the sport.|
-|Orid|int|Yes|Specifies the identifier of the outright odds.|
-|Price|decimal|Yes|Specifies the price.|
-|Stake|int|Yes|Specifies the stake amount of the bet.|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|VendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
+|SportType|int| |Yes|Specifies the identifier of the sport.|
+|Orid|int| |Yes|Specifies the identifier of the outright odds.|
+|Price|decimal|8.2|Yes|Specifies the price.|
+|Stake|int| |Yes|Specifies the stake amount of the bet.|
 
 ## **Response**
 ```

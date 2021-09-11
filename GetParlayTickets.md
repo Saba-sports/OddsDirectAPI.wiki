@@ -1,4 +1,6 @@
 ﻿This API is to get the latest market information for parlay bet.
+* Do not support market_id from the same event.
+* Support minimum selections of the markets when placing parlay which comes from GetMarkets.Combo
 
 ## **Request**
 ```http request
@@ -31,12 +33,12 @@ Authorization: Bearer {JWT token}
 |ParlayTickets|ParlayTicketInfo Array|Yes|Specifies the information of parlay tickets.|
 
 #### **ParlayTicketInfo**
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|SportType|int|Yes|Specifies the identifier of the sport.|
-|MarketId|int|Yes|Specifies the identifier of the market.|
-|Point|decimal|Yes|Specifies the point spread.|
-|Key|string|Yes|Specifies the key of the selection.|
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|SportType|int| |Yes|Specifies the identifier of the sport.|
+|MarketId|int| |Yes|Specifies the identifier of the market.|
+|Point|decimal|8.2|Yes|Specifies the point spread.|
+|Key|string|Yes|10|Specifies the key of the selection.|
 
 ## **Response**
 ```
