@@ -10,7 +10,11 @@ More specifically, we will focus on:
 * How to read the response payload.
 
 ## What's new
-The Odds Direct API is currently with the **beta** version. The **Server-Side Event** will release in the future.
+The Odds Direct API is currently with the **beta** version. 
+
+### Version beta.8
+* Added `/GetAnnouncement`API for get announcement information.
+* Support **Server-Side Event** at`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets`and `GetOutrights`.  
 
 ### Version beta.7
 * Added `clockDirection`& `seconds` parameter at `/GetEvents`API.

@@ -35,7 +35,7 @@
            currentSet,
            currentServe
        },
-       BeachVolleyBallInfo:{
+       beachVolleyBallInfo:{
            homeGameScore,
            awayGameScore,
            currentSet,
@@ -43,7 +43,7 @@
            playerInjury,
            isRain,
        },
-       ESportInfo:{
+       eSportInfo:{
            isStartingSoon
        }
    }
@@ -61,8 +61,8 @@
 |gameInfo|GameInfo|Specifies the information of the game.|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|
-|BeachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|
-|ESportInfo|ESportInfo|Specifies the information of the E-Sport.|
+|beachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|
+|eSportInfo|ESportInfo|Specifies the information of the E-Sport.|
 
 #### GameInfo
 
