@@ -14,12 +14,18 @@
 
 SportsBook
 - [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)
+- [GetSports_push](/Saba-sports/OddsDirectAPI/wiki/GetSports-push)
 - [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)
+- [GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/GetLeagues_push)
 - [GetEvents](/Saba-sports/OddsDirectAPI/wiki/GetEvents)
+- [GetEvents_push](/Saba-sports/OddsDirectAPI/wiki/GetEvents-push)
 - [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)
+- [GetMarkets_push](/Saba-sports/OddsDirectAPI/wiki/GetMarkets-push)
 - [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
+- [GetOutrights_push](/Saba-sports/OddsDirectAPI/wiki/GetOutrights-push)
 - [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
 - [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
+- [GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/GetAnnouncement)
 
 Betting
 - [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)

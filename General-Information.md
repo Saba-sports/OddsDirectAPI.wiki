@@ -1,6 +1,6 @@
 ﻿The Odds Direct API supports these protocols :
 * HTTP (for the pull, to query data)
-* SSE (not support yet).
+* [SSE](https://en.wikipedia.org/wiki/Server-sent_events) (for push, to subscribe and listen to a stream of updates, it works over HTTP).
 
 The Odds Direct API provides:
 * The most updated Live/Non-Live events and markets related information for sports events.  
@@ -16,6 +16,7 @@ The Odds Direct API is a way for our clients to build great user-experiences. Th
 * [GetOutrights](/Saba-sports/OddsDirectAPI/wiki/GetOutrights)
 * [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
 * [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
+* [GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/GetAnnouncement)
 * [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)   
 * [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets) 
 * [PlaceBet](/Saba-sports/OddsDirectAPI/wiki/PlaceBet)                 

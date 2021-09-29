@@ -11,8 +11,8 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|Start|Datetime|Yes|Specifies the date from when. |
-|End|Datetime|Yes|Specifies the date end to when.|
+|Start|DateTime|Yes|Specifies the date from when. |
+|End|DateTime|Yes|Specifies the date end to when.|
 |IsSettled|bool|Yes|Specifies whether the ticket is settled.|
 |Language|string|Yes|Specifies the language.|
 
@@ -77,7 +77,7 @@ Authorization: Bearer {JWT token}
 |homeTeamName|string|Specifies the name of the home team.|
 |awayTeamId|int|Specifies the identifier of the away team.|
 |awayTeamName|string|Specifies the name of the away team.|
-|kickOffTime|datetime|Specifies the start time for the event.|
+|kickOffTime|dateTime|Specifies the start time for the event.|
 |sportType|int?|Specifies the identifier of the sport.|
 |sportName|string|Specifies the name of the sport.|
 |betType|int|Specifies the type of the betting.|
