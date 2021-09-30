@@ -5,6 +5,7 @@ This API is to get event information and including some market information.
 ```http request
 GET  /sports/stream/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: text/event-stream
+Accept-Encoding: br, gzip, deflate(If Header is available)
 ```
 
 | Parameter | Description |
@@ -14,7 +15,7 @@ Accept: text/event-stream
 | until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response content |
 | includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responded by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
-
+| token | Get the JWT token through /login or /refreshToken |
 ## Response
 ```
 id: string\r\n
@@ -72,7 +73,7 @@ data: {
 | ------ | ------ | ------ |
 |0|Success|Connect success and continue to get the updated data.|
 |1|InitialData|First time to connect and get initial data.|
-|3|Reset|Disconnected and get the reset connection|
+|3|Reset|Reset connection.|
 |97|Invalid Accept-Encoding|Http Status Code = 400<br>The encoding compression format is invalid.|
 |98|Invalid OData query attributes|Http Status Code = 400<br>The Odata query attributes are invalid or not support.|
 |99|System under maintenance|Http Status Code = 503<br>System is under maintenance.|
@@ -80,7 +81,7 @@ data: {
 
 * It will return status=1 when the first time to connect, and the initial data will be in the add class; the updated data with status=0 will continue to be received in add/change/remove classes.
   <br><br>
-* If the user disconnected due to network or other issue:
+* If the user disconnects due to the network or other issue:
     * If using browser native javascript EventSource api, without closing the page, the browser will auto-reconnect and add Last-Event-Id in the header. Server will base on the Last-Event-Id and resend the missing data to client.
     * If using other languages or frameworks, need to create the reconnection mechanism and add Last-Event-Id into the header by themselves.
     * If cannot find the Last-Event-Id, it will reset the connection by status=3, and the data is initial data.
