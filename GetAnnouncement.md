@@ -13,7 +13,7 @@ Authorization: Bearer {JWT token}
 |Start|Datetime|Yes|Specifies the date from when. |
 |End|Datetime|Yes|Specifies the date end to when.<br>The date is up to 7 days.|
 |StickOption|int|--|Specifies which announcements to display. <br> 0 : display all (default)<br>1 : top special announcements <br>2 : normal announcements|
-|Language|string|--|Specifies the language.|
+|Language|string|--|Specifies the language.<br>The default language is EN (English).|
 
 ## Response
 ```
