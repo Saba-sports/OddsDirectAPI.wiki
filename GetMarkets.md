@@ -26,10 +26,10 @@ Authorization: Bearer {JWT token}
 ### **Market**
 ```
 {
+	"sportType": int,
 	"eventId": int,
 	"betType": int,
 	"betTypeName": string,
-	"sportType": int,
 	"marketId": int,
 	"maxBet": decimal,
 	"isLive": bool,

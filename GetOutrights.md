@@ -48,7 +48,7 @@ Authorization: Bearer {JWT token}
 |leagueId|int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 93816|
 |leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA EURO 2020 - WINNER'  or $filter=contains(leaguename,'UEFA')|
 |eventCode|string|Specifies the order of the event.|No|—|
-|lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All; 1：Olympic; 2：World Cup; 3：Euro </p><p>4：Winter Olympic; 5：COPA America</p>|No|—|
+|lDisplayMode|int|<p>Specifies the display mode of league.<br>0：All<br> 1：Olympic<br> 2：World Cup<br> 3：Euro <br>4：Winter Olympic<br> 5：COPA America</p>|No|—|
 |eventDate|DateTime|Specifies the date and time of the beginning of the event.|No|—|
 |eventStatus|string|Specifies the status of the event.<br>running/closed|No|—|
 |isTest|bool|Specifies whether the event is test.|No|—|
