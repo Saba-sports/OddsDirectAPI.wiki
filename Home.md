@@ -13,6 +13,7 @@ More specifically, we will focus on:
 The Odds Direct API is currently with the **beta** version. 
 
 ### Version beta.8
+* Added anonymous login.
 * Added `/GetAnnouncement`API for get announcement information.
 * Support **Server-Side Event** at`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets`and `GetOutrights`.  
 
