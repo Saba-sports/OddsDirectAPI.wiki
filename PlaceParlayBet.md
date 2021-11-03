@@ -32,7 +32,8 @@ Authorization: Bearer {JWT token}
         {
             "combotype": string,
             "stake": int
-        }]
+        }],
+        "Language": string
     }
 }
 ```
@@ -47,6 +48,7 @@ Authorization: Bearer {JWT token}
 |PriceOption|byte|byte|--|Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds|
 |Tickets|Tickets Array| |Yes|Specifies an array of the ticket information.|
 |Combos|Combos Array| |Yes|Specifies an array of combo information.|
+|Language|string| |--|Specific the language of the response context.|
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |

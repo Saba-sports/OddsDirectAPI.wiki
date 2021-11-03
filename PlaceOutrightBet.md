@@ -14,6 +14,7 @@ Authorization: Bearer {JWT token}
 |Orid|int| |Yes|Specifies the identifier of the outright odds.|
 |Price|decimal|8.2|Yes|Specifies the price.|
 |Stake|int| |Yes|Specifies the stake amount of the bet.|
+|Language|string| |--|Specific the language of the response context.|
 
 ## **Response**
 ```
