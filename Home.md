@@ -12,6 +12,11 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. 
 
+### Version beta.9
+* Added `Language` parameter as request for `PlaceBet`,`PlaceParlayBet`,`PlaceOutrightBet` API.
+* Added `StreamingUrl` parameter as response for `/GetStreaming` API.
+* Added `/GetOutrightTicket` API for get maxbet and minbet.
+
 ### Version beta.8
 * Added anonymous login.
 * Added `/GetAnnouncement`API for get announcement information.

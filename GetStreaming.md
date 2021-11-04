@@ -16,6 +16,7 @@ Authorization: Bearer {JWT token}
 ## Response
 ```
 {    
+    "StreamingUrl": string,
     "StreamingUrlH5": string,
     "StreamingUrlCN": string,
     "StreamingUrlNonCN": string, 
@@ -23,6 +24,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
+|StreamingUrl|string|Streaming URL for H5 .m3u8<br>Must use **videojs** to play, how to integrate please refer [here](https://videojs.github.io/videojs-contrib-hls/)|No|—|
 |streamingUrlH5|string|Streaming URL for H5|No|—|
 |streamingUrlCN|string|Streaming URL for .m3u8 format (For China visitor)|No|—|
 |streamingUrlNonCN|string|Streaming URL for .m3u8 format (For non China visitor)|No|—|

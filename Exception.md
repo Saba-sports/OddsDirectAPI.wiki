@@ -26,6 +26,7 @@
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
 | E004 | ClientIP Is Invalid | The customer ip is invalid or not support. |
 | E005 | Invalid Accept-Encoding | The encoding compression format is invalid. |
+| E006 | Unauthorized vendor | The vendor is unauthorized. |
 | B001 | Failed Execution | The system execution failed. |
 | B002 | Customer Not Deposited | The customer has no deposited.|
 | B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
