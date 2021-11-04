@@ -30,6 +30,7 @@ SportsBook
 Betting
 - [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)
 - [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets)
+- [GetOutrightTicket](/Saba-sports/OddsDirectAPI/wiki/GetOutrightTicket)
 - [PlaceBet](/Saba-sports/OddsDirectAPI/wiki/PlaceBet)
 - [PlaceParlayBet](/Saba-sports/OddsDirectAPI/wiki/PlaceParlayBet)
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
