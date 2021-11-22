@@ -238,7 +238,7 @@
 | 608 | 1H Winning Margin 13 Way | h1-5 : home team to win by 1 to 5 points<br>h6-10 : home team to win by 6 to 10 points<br>h11-15 : home team to win by 11 to 15 points<br>h16-20 : home team to win by 16 to 20 points<br>h21-25 : home team to win by 21 to 25 points<br>h26+ : home team to win by 26+ points<br>d : draw<br>a1-5 : away team to win by 1 to 5 points<br>a6-10 : away team to win by 6 to 10 points<br>a11-15 : away team to win by 11 to 15 points<br>a16-20 : away team to win by 16 to 20 points<br>a21-25 : away team to win by 21 to 25 points<br>a26+ : away team to win by 26+ points|
 | 609 | Quarter X Handicap | h : for home team <br>a : for away team|
 | 610 | Quarter X Over Under | o : for over  <br>u : for under |
-| 611 | Quarter X Odd Even | o : for over  <br>u : for under |
+| 611 | Quarter X Odd Even | o : for odd  <br>e : for even|
 | 612 | Quarter X Moneyline | h : for home team <br>a : for away team|
 | 613 | Quarter X Race To Y Points | h : for home team <br>a : for away team|
 | 614 | Quarter X Winning Margin 7 Way | h1-4 : home team to win by 1 to 4 points<br>h5-8 : home team to win by 5 to 8 points<br>h9+ : home team to win by 9+ points<br>d : draw<br>a1-4 : away team to win by 1 to 4 points<br>a5-8 : away team to win by 5 to 8 points<br>a9+ : away team to win by 9+ points|
