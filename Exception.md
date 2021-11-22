@@ -1,4 +1,5 @@
 ### The Response Format of The Exception.
+
 ```
 {
   "statusCode": int,  
@@ -6,7 +7,9 @@
   "message": string, 
 }
 ```
+
 ### Status Codes
+
 | HTTP Code | Description |
 | ------ | ------ |
 | 200 | Successful HTTP request. The response depends on the requested data.|
@@ -15,8 +18,8 @@
 | 403 | The request is valid, but the server refuses the action. The user might not have the necessary permissions for a resource or may need an account of some sort. |
 | 500 | Unexpected condition occurred. |
 
-
 ### Error Codes
+
 | Error Code| Message | Description | 
 | ------ | ------ | ------ |
 | A001 | Unauthorized | login or refreshToken failed. |
@@ -58,4 +61,5 @@
 | B029 | Parlay MaxBet Less Than MinBet | Combo has exceeded max payout,please bet on other combinations |
 | B030 | Parlay No Combo Available | Exceed Max Payout. Please reduce some of your parlay tickets to complete the bet. |
 | B031 | Parlay Exceeds MaxMarkets | Exceeds the parlay maximum (selection : 20). |
+| B032 | Single Wallet Failed| The single wallet system execution failed.  |
 | UM99 | System is under maintenance | System is under maintenance.|
