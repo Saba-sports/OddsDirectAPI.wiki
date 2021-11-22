@@ -4,7 +4,13 @@
 
 ## **Request**
 ```http request
-GET|POST /betting/{version}/GetParlayTickets
+GET /betting/{version}/GetParlayTickets
+Content-Type: application/json
+Authorization: Bearer {JWT token}
+```
+or
+```http request
+POST /betting/{version}/GetParlayTickets
 Content-Type: application/json
 Authorization: Bearer {JWT token}
 ```
