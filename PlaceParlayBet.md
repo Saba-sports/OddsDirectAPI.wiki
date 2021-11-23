@@ -90,7 +90,7 @@ Authorization: Bearer {JWT token}
 |totalStake|int|Specifies the total amount of stake.|
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
 |minBet|decimal|Specifies the minimum bet amount for the market.|
-|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknow (need to call **[/CheckPlaceBet](/nextfortune-evo/SportsbookClientAPI/wiki/CheckPlaceBet)** to confirm the status)|
+|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail |
 |parlayBetAcceptSec|int|Specifies the waiting time of betting parlay.|
 |parlayTicketStatus|string|Specifies the status of parlay ticket.<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|**Lucky Parlay** only.<br>Specifies an array of single ticket information.|
@@ -117,7 +117,7 @@ Authorization: Bearer {JWT token}
 | Stake | int |	The betting stake of this single bet ticket|
 | MaxBet | decimal | The maximum bet amount for this single bet ticket|
 | MinBet | decimal | The minimum bet amount for this single bet ticket |
-| TicketStatus | string | Initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting|
+| TicketStatus | string | Initial status of the ticket<br>running/reject/waiting|
 
 #### **CurrentComboInfo**
 ```

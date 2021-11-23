@@ -27,7 +27,7 @@ SportsBook
 - [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
 - [GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/GetAnnouncement)
 
-Betting
+Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
 - [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)
 - [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets)
 - [GetOutrightTicket](/Saba-sports/OddsDirectAPI/wiki/GetOutrightTicket)
