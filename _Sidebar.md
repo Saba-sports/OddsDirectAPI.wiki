@@ -50,6 +50,7 @@ Betting
 
 Statement
 - [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetails)
+- [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI/wiki/GetSystemParlayDetails)
 
 Reference 
 - [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)
