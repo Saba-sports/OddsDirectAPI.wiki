@@ -12,6 +12,12 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. 
 
+### Version beta.10
+* Added Betting Flow
+* Added `/CheckWaitingTicketStatus ` API for get the latest ticket status.
+* Added `/GetSystemParlayDetails ` API for get System Parlay ticket details.
+* Added `/GetGameDetails ` API for get the game final result.
+
 ### Version beta.9
 * Added `Language` parameter as request for `PlaceBet`,`PlaceParlayBet`,`PlaceOutrightBet` API.
 * Added `StreamingUrl` parameter as response for `/GetStreaming` API.

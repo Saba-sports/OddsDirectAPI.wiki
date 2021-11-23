@@ -1,4 +1,4 @@
-﻿This API is to get the game final result by event id.
+﻿This API is to get System Parlay ticket details.
 
 ## **Request**
 
