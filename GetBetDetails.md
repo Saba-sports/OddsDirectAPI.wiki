@@ -96,8 +96,8 @@ Authorization: Bearer {JWT token}
 |keyName|string|Specifies the name of the selections key.|
 |excluding|string|Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType =413/414/405/644/2707** |
 |isLucky|bool|Specifies whether the parlay is lucky parlay.|
-|parlayType|string|Specifier the category of the parlay.|
-|comboType|string|Specifies the information of parlay combo category.<br>Please refer to **[Parlay Combo Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/Parlay_Combo_Enumeration)**. |
+|parlayType|string|Specifier the category of the parlay.<br>**MixParlay** / **System Parlay**|
+|comboType|string|Specifies the information of parlay combo category.<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold|
 |homePoint|decimal|Specifies the point spread of home team.|
 |awayPoint|decimal|Specifies the point spread of away team.|
 |point|decmial?|Specifies the point spread.|
@@ -203,3 +203,18 @@ Authorization: Bearer {JWT token}
 |balanceChange|bool|Specifies whether the balance is changed. |
 |status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 |reSettlePrice|decimal|Specifies win or loss amount of settlement.|
+
+
+## Ticket Status Description
+| Ticket Status | Description | 
+| ------ | ------ |
+|waiting|The ticket is pending on our side and has not been accepted yet.|
+|running|The ticket has not been settled yet.|
+|void|If our trader has any doubt about the event, the ticket may change from running to void, and the stake will be refunded.|
+|refund|Due to the event has been canceled or other conditions, the ticket may change from running to refund, and the stake will be refunded.|
+|reject|Due to some external reasons, such as disruption in live broadcasting, the ticket may change from waiting to reject, and the stake will be refunded.|
+|lose|The match is finished and the player lose the ticket.|
+|won|The match is finished and the player win the ticket|
+|draw| The match is finished and the player do not win or lose the ticket|
+|half won|The match is finished and the player win half of the stake.|
+|half lose|The match is finished and the player lose half of the stake|
