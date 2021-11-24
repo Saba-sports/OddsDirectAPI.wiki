@@ -14,19 +14,19 @@ The Odds Direct API is currently with the **beta** version.
 
 ### Version beta.10
 * Added Betting Flow
-* Added `/CheckWaitingTicketStatus ` API for get the latest ticket status.
-* Added `/GetSystemParlayDetails ` API for get System Parlay ticket details.
-* Added `/GetGameDetails ` API for get the game final result.
+* Added `/CheckWaitingTicketStatus ` API for getting the latest ticket status.
+* Added `/GetSystemParlayDetails ` API for getting System Parlay ticket details.
+* Added `/GetGameDetails ` API for getting the game final result.
 
 ### Version beta.9
 * Added `Language` parameter as request for `PlaceBet`,`PlaceParlayBet`,`PlaceOutrightBet` API.
 * Added `StreamingUrl` parameter as response for `/GetStreaming` API.
-* Added `/GetOutrightTicket` API for get maxbet and minbet.
+* Added `/GetOutrightTicket` API for getting maxbet and minbet.
 
 ### Version beta.8
 * Added anonymous login.
-* Added `/GetAnnouncement`API for get announcement information.
-* Support **Server-Side Event** at`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets`and `GetOutrights`.  
+* Added `/GetAnnouncement`API for getting announcement information.
+* Support **Server-Send Event** at`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets`and `GetOutrights`.  
 
 ### Version beta.7
 * Added `clockDirection`& `seconds` parameter at `/GetEvents`API.
