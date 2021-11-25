@@ -5,7 +5,7 @@
 | 3 | Over/Under | h : for over  <br> a : for under |
 | 5 | FT.1X2 | 1 : for home team <br> x : for draw <br> 2 : for away team|
 | 6 | Total Goal | 0-1 : for 0-1 <br> 2-3 : for 2-3 <br> 4-6 : for 4-6  <br> 7-over : for 7-over |
-| 7 | 1H Handicap | h : for home team <br> a: for away team |
+| 7 | 1H Handicap | h : for home team <br> a : for away team |
 | 8 | 1H Over/Under | h : for over <br> a : for under |
 | 12 | 1H Odds/Even | h : for odd <br> a : for even |
 | 13 | Clean Sheet | hy : for home yes <br> hn : for home no <br> ay : for away yes <br> an : for away no |
@@ -30,20 +30,20 @@
 | 126 | 1H Total Goal | 0-1: for 0-1 <br> 2-3 : for 2-3 <br> 4-over : for 4&over |
 | 127 | 1H First Goal/Last Goal | 1:1 – for home first goal <br>1:2 – for home last goal <br>2:1 – for away first goal <br>2:2 – for away last goal <br>0:0 – for no goals|
 | 128 | HT/FT Odd/Even | oo : half time odd, full time odd <br>oe : half time odd, full time even <br>eo : half time even, full time odd <br>ee : half time even, full time even |
-| 133 | Home To Win Both Halves | Y : for yes <br>N : for no |
-| 134 | Away To Win Both Halves | Y : for yes <br>N : for no |
+| 133 | Home To Win Both Halves | y : for yes <br>n : for no |
+| 134 | Away To Win Both Halves | y : for yes <br>n : for no |
 | 135 | Penalty Shootout | y : for yes <br>n : for no |
 | 140 | Highest Scoring Half | 1h : for First Half <br> 2h : for Second Half  <br>tie : for Tie |
 | 141 | Highest Scoring Half Home Team | 1h : for First Half <br>2h : for Second Half <br>tie : for Tie |
 | 142 | Highest Scoring Half Away Team | 1h : for First Half <br>2h : for Second Half <br>tie : for Tie |
 | 143 | 1H Result/Total Goals | ho : home/over<br>hu : home/under<br>do : draw/over<br>du : draw/under<br>ao : away/over <br>au : away/under|
-| 144 | Result/Total Goals | ho : home/over <br>hu : home/under <br>do : draw/over <br>du : draw/under <br>ao: away/over <br>au: away/under |
+| 144 | Result/Total Goals | ho : home/over <br>hu : home/under <br>do : draw/over <br>du : draw/under <br>ao : away/over <br>au : away/under |
 | 145 | Both Teams To Score | y : for yes<br>n : for no|
-| 146 | 2H Both Teams To Score | Y : for yes <br> N : for no |
-| 147 | Home To Score In Both Halves |Y : for yes <br>N : for no |
-| 148 | Away To Score In Both Halves |Y : for yes <br>N : for no |
-| 149 | Home To Win Either Half | Y : for yes <br>N : for no |
-| 150 | Away To Win Either Half | Y : for yes <br>N : for no |
+| 146 | 2H Both Teams To Score | y : for yes <br> n : for no |
+| 147 | Home To Score In Both Halves |y : for yes <br>n : for no |
+| 148 | Away To Score In Both Halves |y : for yes <br>n : for no |
+| 149 | Home To Win Either Half | y : for yes <br>n : for no |
+| 150 | Away To Win Either Half | y : for yes <br>n : for no |
 | 151 | 1H Double Chance | 1x : for home or draw <br> 2x : for away or draw <br> 12 : for home or away |
 | 152 | Half Time/Full Time Correct Score |0:0/0:0 – for 0-0/0-0<br>0:0/0:1 – for 0-0/0-1<br>0:0/0:2 – for 0-0/0-2<br>0:0/0:3 – for 0-0/0-3<br>0:0/0:4 – for 0-0/0-4<br>0:0/1:0 – for 0-0/1-0<br>0:0/1:1 – for 0-0/1-1<br>0:0/1:2 – for 0-0/1-2<br>0:0/1:3 – for 0-0/1-3<br>0:0/1:4 – for 0-0/1-4<br>0:0/2:0 – for 0-0/2-0<br>0:0/2:1 – for 0-0/2-1<br>0:0/2:2 – for 0-0/2-2<br>0:0/2:3 – for 0-0/2-3<br>0:0/2:4 – for 0-0/2-4<br>0:0/3:0 – for 0-0/3-0<br>0:0/3:1 – for 0-0/3-1<br>0:0/3:2 – for 0-0/3-2<br>0:0/3:3 – for 0-0/3-3<br>0:0/3:4 – for 0-0/3-4<br>0:0/4:0 – for 0-0/4-0<br>0:0/4:1 – for 0-0/4-1<br>0:0/4:2 – for 0-0/4-2<br>0:0/4:3 – for 0-0/4-3<br>0:0/4:4 – for 0-0/4-4<br>0:0/aos – for0-0/aos <br>0:1/0:1 – for 0-1/0-1<br>0:1/0:2 – for 0-1/0-2<br>0:1/0:3 – for 0-1/0-3<br>0:1/0:4 – for 0-1/0-4<br>0:1/1:1 – for 0-1/1-1<br>0:1/1:2 – for 0-1/1-2<br>0:1/1:3 – for 0-1/1-3<br>0:1/1:4 – for 0-1/1-4<br>0:1/2:1 – for 0-2/2-1<br>0:1/2:2 – for 0-2/2-2<br>0:1/2:3 – for 0-2/2-3<br>0:1/2:4 – for 0-1/2-4<br>0:1/3:1 – for 0-1/3-1<br>0:1/3:2 – for 0-1/3-2<br>0:1/3:3 – for 0-1/3-3<br>0:1/3:4 – for 0-1/3-4<br>0:1/4:1 – for 0-1/4-1<br>0:1/4:2 – for 0-1/4-2<br>0:1/4:3 – for 0-1/4-3<br>0:1/4:4 – for 0-1/4-4<br>0:1/aos –for 0-1/aos<br>0:2/0:2 – for 0-2/0-2<br>0:2/0:3 – for 0-2/0-3<br>0:2/0:4 – for 0-2/0-4<br>0:2/1:2 – for 0-2/1-2<br>0:2/1:3 – for 0-2/1-3<br>0:2/1:4 – for 0-2/1-4<br>0:2/2:2 – for 0-2/2-2<br>0:2/2:3 – for 0-2/2-3<br>0:2/2:4 – for 0-2/2-4<br>0:2/3:2 – for 0-2/3-2<br>0:2/3:3 – for 0-2/3-3<br>0:2/3:4 – for 0-2/3-4<br>0:2/4:2 – for 0-2/4-2<br>0:2/4:3 – for 0-2/4-3<br>0:2/4:4 – for 0-2/4-4<br>0:2/aos – for 0-2/aos<br>0:3/0:3 – for 0-3/0-3<br>0:3/0:4 – for 0-3/0-4<br>0:3/1:3 – for 0-3/1-3<br>0:3/1:4 – for 0-3/1-4<br>0:3/2:3 – for 0-3/2-3<br>0:3/2:4 – for 0-3/2-4<br>0:3/3:3 – for 0-3/3-3<br>0:3/3:4 – for 0-3/3-4<br>0:3/4:3 – for 0-3/4-3<br>0:3/4:4 – for 0-3/4-4<br>0:3/aos – for 0-3/aos<br>1:0/1:0 – for 1-0/1-0<br>1:0/1:1 – for 1-0/1-1<br>1:0/1:2 – for 1-0/1-2<br>1:0/1:3 – for 1-0/1-3<br>1:0/1:4 – for 1-0/1-4<br>1:0/2:0 – for 1-0/2-0<br>1:0/2:1 – for 1-0/2-1<br>1:0/2:2 – for 1-0/2-2<br>1:0/2:3 – for 1-0/2-3<br>1:0/2:4 – for 1-0/2-4<br>1:0/3:0 – for 1-0/3-0<br>1:0/3:1 – for 1-0/3-1<br>1:0/3:2 – for 1-0/3-2<br>1:0/3:3 – for 1-0/3-3<br>1:0/3:4 – for 1-0/3-4<br>1:0/4:0 – for 1-0/4-0<br>1:0/4:1 – for 1-0/4-1<br>1:0/4:2 – for 1-0/4-2<br>1:0/4:3 – for 1-0/4-3<br>1:0/4:4 – for 1-0/4-4<br>1:0/aos – for 1-0/aos<br>1:1/1:1 – for 1-1/1-1<br>1:1/1:2 – for 1-1/1-2<br>1:1/1:3 – for 1-1/1-3<br>1:1/1:4 – for 1-1/1-4<br>1:1/2:1 – for 1-1/2-1<br>1:1/2:2 – for 1-1/2-2<br>1:1/2:3 – for 1-1/2-3<br>1:1/2:4 – for 1-1/2-4<br>1:1/3:1 – for 1-1/3-1<br>1:1/3:2 – for 1-1/3-2<br>1:1/3:3 – for 1-1/3-3<br>1:1/3:4 – for 1-1/3-4<br>1:1/4:1 – for 1-1/4-1<br>1:1/4:2 – for 1-1/4-2<br>1:1/4:3 – for 1-1/4-3<br>1:1/4:4 – for 1-1/4-4<br>1:1/aos – for 1-1/aos<br>1:2/1:2 – for 1-2/1-2<br>1:2/1:3 – for 1-2/1-3<br>1:2/1:4 – for 1-2/1-4<br>1:2/2:2 – for 1-2/1-2<br>1:2/2:3 – for 1-2/2-3<br>1:2/2:4 – for 1-2/2-4<br>1:2/3:2 – for 1-2/3-2<br>1:2/3:3 – for 1-2/3-3<br>1:2/3:4 – for 1-2/3-4<br>1:2/4:2 – for 1-2/4-2<br>1:2/4:3 – for 1-2/4-3<br>1:2/4:4 – for 1-2/4-4<br>1:2/aos – for 1-2/aos<br>1:3/1:3 – for 1-3/1-3<br>1:3/1:4 – for 1-3/1-4<br>1:3/2:3 – for 1-3/2-3<br>1:3/2:4 – for 1-3/2-4<br>1:3/3:3 – for 1-3/3-3<br>1:3/3:4 – for 1-3/3-4<br>1:3/4:3 – for 1-3/4-3<br>1:3/4:4 – for 1-3/4-4<br>1:3/aos – for 1-3/aos<br>2:0/2:0 – for 2-0/2-0<br>2:0/2:1 – for 2-0/2-1<br>2:0/2:2 – for 2-0/2-2<br>2:0/2:3 – for 2-0/2-3<br>2:0/2:4 – for 2-0/2-4<br>2:0/3:0 – for 2-0/3-0<br>2:0/3:1 – for 2-0/3-1<br>2:0/3:2 – for 2-0/3-2<br>2:0/3:3 – for 2-0/3-3<br>2:0/3:4 – for 2-0/3-4<br>2:0/4:0 – for 2-0/4-0<br>2:0/4:1 – for 2-0/4-1<br>2:0/4:2 – for 2-0/4-2<br>2:0/4:3 – for 2-0/4-3<br>2:0/4:4 – for 2-0/4-4<br>2:0/aos – for 2-0/aos<br>2:1/2:1 – for 2-1/2-1<br>2:1/2:2 – for 2-1/2-2<br>2:1/2:3 – for 2-1/2-3<br>2:1/2:4 – for 2-1/2-4<br>2:1/3:1 – for 2-1/3-1<br>2:1/3:2 – for 2-1/3-2<br>2:1/3:3 – for 2-1/3-3<br>2:1/3:4 – for 2-1/3-4<br>2:1/4:1 – for 2-1/4-1<br>2:1/4:2 – for 2-1/4-2<br>2:1/4:3 – for 2-1/4-3<br>2:1/4:4 – for 2-1/4-4<br>2:1/aos – for 2-1/aos<br>2:2/2:2 – for 2-2/2-2<br>2:2/2:3 – for 2-2/2-3<br>2:2/2:4 – for 2-2/2-4<br>2:2/3:2 – for 2-2/3-2<br>2:2/3:3 – for 2-2/3-3<br>2:2/3:4 – for 2-2/3-4<br>2:2/4:2 – for 2-2/4-2<br>2:2/4:3 – for 2-2/4-3<br>2:2/4:4 – for 2-2/4-4<br>2:2/aos – for 2-2/aos<br>2:3/2:3 – for 2-3/2-3<br>2:3/2:4 – for 2-3/2-4<br>2:3/3:3 – for 2-3/3-3<br>2:3/3:4 – for 2-3/3-4<br>2:3/4:3 – for 2-3/4-3<br>2:3/4:4 – for 2-3/4-4<br>2:3/aos – for 2-3/aos<br>3:0/3:0 – for 3-0/3-0<br>3:0/3:1 – for 3-0/3-1<br>3:0/3:2 – for 3-0/3-2<br>3:0/3:3 – for 3-0/3-3<br>3:0/3:4 – for 3-0/3-4<br>3:0/4:0 – for 3-0/4-0<br>3:0/4:1 – for 3-0/4-1<br>3:0/4:2 – for 3-0/4-2<br>3:0/4:3 – for 3-0/4-3<br>3:0/4:4 – for 3-0/4-4<br>3:0/aos – for 3-0/aos<br>3:1/3:1 – for 3-1/3-1<br>3:1/3:2 – for 3-1/3-2<br>3:1/3:3 – for 3-1/3-3<br>3:1/3:4 – for 3-1/3-4<br>3:1/4:1 – for 3-1/4-1<br>3:1/4:2 – for 3-1/4-2<br>3:1/4:3 – for 3-1/4-3<br>3:1/4:4 – for 3-1/4-4<br>3:1/aos – for 3-1/aos<br>3:2/3:2 – for 3-2/3-2<br>3:2/3:3 – for 3-2/3-3<br>3:2/3:4 – for 3-2/3-4<br>3:2/4:2 – for 3-2/4-2<br>3:2/4:3 – for 3-2/4-3<br>3:2/4:4 – for 3-2/4-4<br>3:2/aos – for 3-2/aos<br>3:3/3:3 – for 3-3/3-3<br>3:3/3:4 – for 3-3/3-4<br>3:3/4:3 – for 3-3/4-3<br>3:3/4:4 – for 3-3/4-4<br>3:3/aos – for 3-3/aos|
 | 153 | Game Handicap | h : for home team  <br>a : for away team |
@@ -54,42 +54,42 @@
 | 160 | Next Goal |1 : for home team<br>x : none<br>2 : for away team|
 | 161 |	Exact Home Team Goals | g0 : 0 goals<br> g1 : 1 goal <br> g2 : 2 goals <br> g3 : 3 goals&over|
 | 162 |	Exact Away Team Goals |g0 : 0 goals <br> g1 : 1 goal <br>g2 : 2 goals <br> g3 : 3 goals&over |
-| 163 | Result/Total Goals | ho : home/over <br>hu : home/under <br>do : draw/over <br>du : draw/under <br>ao: away/over <br>au: away/under |
+| 163 | Result/Total Goals | ho : home/over <br>hu : home/under <br>do : draw/over <br>du : draw/under <br>ao : away/over <br>au : away/under |
 | 164 | Extra Time Next Goal|1 : for home team<br>x : none<br>2 : for away team|
 | 165 | Extra Time 1H Correct Score |0:0 – for 0-0<br>1:0 – for 1-0<br>2:0 – for 2-0<br>0:1 – for 0-1<br>1:1 – for 1-1<br>0:2 – for 0-2|
 | 166 | Extra Time Correct Score |0:0 – for 0-0<br>1:0 – for 1-0<br>2:0 – for 2-0<br>3:0 – for 3-0<br>0:1 – for 0-1<br>1:1 – for 1-1<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2<br>0:3 – for 0-3|
 | 167 | Extra Time 1H 1X2 |1 : for home team<br>x : for draw<br>2 : for away team|
 | 168 | Who Advances To Next Round |h : for home team<br>a : for away team|
-| 169 | Next Goal Time |1-15 : for 1–15 mins<br>16-30 : for 16–30 mins<br>31-45 : for 31–45 mins<br>46-60 : for 46-60 mins<br>61-75 : for 61–75 mins<br>76-90 : for 76–90 mins<br>none: for none|
+| 169 | Next Goal Time |1-15 : for 1–15 mins<br>16-30 : for 16–30 mins<br>31-45 : for 31–45 mins<br>46-60 : for 46-60 mins<br>61-75 : for 61–75 mins<br>76-90 : for 76–90 mins<br>none : for none|
 | 170 | Teams To Score |h : for home team<br>a : for away team<br>b: for both<br>n : none|
 | 171 | Winning Margin | h1 : for home to win by 1 goal<br> h2 : for home to win by 2 goals <br> h3 : for home to win by 3+ goals <br> d : for draw<br> a1 : for away to win by 1 goal <br> a2 : for away to win by 2 goals <br> a3 : for away to win by 3+ goals <br> ng : for no goal |
 | 172 | Result And First Team To Score | hh : for home/home <br> ha : for home/away <br> dh : for draw/home <br> ah : for away/home <br> aa : for away/away <br> da : for draw/away <br>no : for none |
 | 173 | Extra Time Yes/No |y : yes<br>n : no|
 | 174 | Extra Time And Goal |y : yes <br>n : no|
 | 175 | Match Decided Method |hr : for home/regular time<br>he : for home/extra time<br>hp : for home/penalty<br>ar : for away/regular time<br>ae : for away/extra time<br>ap : for away/penalty|
-| 176 | First Ten Minutes 1X2 |1 : for home team<br>X : for draw<br>2 : for away team|
-| 177 | 2H 1X2 | 1 : for 2H home team  <br>X : for 2H draw <br> 2 : for 2H away team |
+| 176 | First Ten Minutes 1X2 |1 : for home team<br>x : for draw<br>2 : for away team|
+| 177 | 2H 1X2 | 1 : for 2H home team  <br>x : for 2H draw <br> 2 : for 2H away team |
 | 178 | 2H Over/Under |o : for over<br>u : for under|
 | 179 | Exact 1H Goals |g0 : 0 goal<br>g1 : 1 goal<br>g2 : 2 goal<br>g3 : 3 goal<br>g4 : 4 goal&over|
 | 180 | 1H Next Goal |1 : for home team<br>x : none<br>2 : for away team|
 | 181 | 1H Exact Home Team Goals|g0 : 0 goal <br>g1 : 1 goal <br>g2 : 2 goal <br>g3 : 3 goal&over|
 | 182 | 1H Exact Away Team Goals|g0 : 0 goal <br>g1 : 1 goal <br>g2 : 2 goal <br>g3 : 3 goal&over|
-| 184 | 2H Odd/Even | O : for odd <br> E : for even |
+| 184 | 2H Odd/Even | o : for odd <br> e : for even |
 | 185 | 2H Draw No Bet | h : for home team <br>a : for away team|
-| 186 | 2H Double Chance | HD : for Home/Draw <br> HA : for Home/Away <br> DA : for Draw/Away |
+| 186 | 2H Double Chance | hd : for Home/Draw <br> ha : for Home/Away <br> da : for Draw/Away |
 | 187 | Exact 2H Goals |g0 : 0 goal<br>g1 : 1 goal<br>g2 : 2 goal&over|
-| 188 | 1H Both Teams To Score | Y : for yes <br> N : for no |
-| 189 | Both Halves Over 1.5 Yes/No | Y : for yes <br>N : for no |
-| 190 | Both Halves	Under 1.5 Yes/No |Y : for yes <br>N : for no |
+| 188 | 1H Both Teams To Score | y : for yes <br> n : for no |
+| 189 | Both Halves Over 1.5 Yes/No | y : for yes <br>n : for no |
+| 190 | Both Halves	Under 1.5 Yes/No |y : for yes <br>n : for no |
 | 191 | 1H Draw No Bet |h : for home team<br>a : for away team|
 | 192 | First Goal Specific Time (10 min) |1-10 : for 1-10 mins<br>11-20 : for 11-20 mins<br>21-30 : for 21-30 mins<br>31-40 : for 31-40 mins<br>41-50 : for 41-50 mins<br>51-60 : for 51-60 mins<br>61-70 : for 61-70 mins<br>71-80 : for 71-80 mins<br>81-90 : for 81-90 mins<br>none : none|
 | 193 | First Goal Specific Time (15 min) |1-15 : for 1-15 mins<br>16-30 : for 16-30 mins<br>31-45 : for 31-45 mins<br>46-60 : for 46-60 mins<br>61-75 : for 61-75 mins<br>76-90 : for 76-90 mins<br>none : none|
 | 194 | Corners Odd/Even |o : for odd<br>e : for even|
 | 195 | Home Team Exact Corners |0-2 : for 0–2 corners<br>3-4 : for 3–4 corners<br>5-6 : for 5–6 corners<br>7-over : for 7 corners&over|
 | 196 | Away Team Exact Corners|0-2 : for 0–2 corners<br>3-4 : for 3–4 corners<br>5-6 : for 5–6 corners<br>7-over : for 7 corners&over|
-| 197 | Home Team Total Corners Over/Under |o: for over<br>u: for under|
-| 198 | Away Team Total Corners Over/Under |o: for over<br>u: for under|
-| 199 | Total Corners |0-8 : for 0-8 corners<br>9-11 : : for 9-11 corners<br>12-over : for corners&over|
+| 197 | Home Team Total Corners Over/Under |o : for over<br>u : for under|
+| 198 | Away Team Total Corners Over/Under |o : for over<br>u : for under|
+| 199 | Total Corners |0-8 : for 0-8 corners<br>9-11 : for 9-11 corners<br>12-over : for corners&over|
 | 200 | 1H Home Team Exact Corners|0:1 : for 0-1 corner<br> 2 : for 2 corners<br> 3 : for 3 corners<br>4-over :  for 4 corners&over|
 | 201 | 1H Away Team Exact Corners |0:1 : for 0-1 corner<br> 2 : for 2 corners<br> 3 : for 3 corners<br>4-over :  for 4 corners&over|
 | 202 | 1H Total Corners|0-4 : for 0-4 corners<br>5-6 : for 5-6 corners<br>7-over : for 7 corners&over|
@@ -108,7 +108,7 @@
 | 215 | 1H Away Team Player Sent Off |y : for yes<br>n : for no|
 | 221 |	Next 1 minute | 2 : goal yes <br> -2 : goal no <br>4 : corner yes  <br>-4 corner no  <br>8 : free-kick yes <br>-8 : free-kick no <br>16 : goal-kick yes <br>-16 : goal-kick no <br>32 : throw-in yes <br>-32 : throw-in no |
 | 222 | Next 5 minute | 2 : goal yes <br>-2 : goal no <br>4 : corner yes <br>-4 corner no <br>8 : free-kick yes <br>-8 : free-kick no <br>16 : goal-kick yes <br>-16 : goal-kick no <br>32 : throw-in yes <br>-32 : throw-in no <br>128 : penalty-yes |
-| 223 |	What will happen first in next 1 minute |1 : none <br>2 : goal yes <br>5: corner yes <br>8 : free-kick <br>16 : goal-kick <br>32 : throw-in |
+| 223 |	What will happen first in next 1 minute |1 : none <br>2 : goal yes <br>5 : corner yes <br>8 : free-kick <br>16 : goal-kick <br>32 : throw-in |
 | 224 | What will happen first in next 5 minute |1 : none <br>2 : goal yes  <br>5 : corner yes <br>64 : booking <br>128 : penalty |
 | 225 |	Next 1 minute set piece	|1 : no<br> 44 : yes |
 | 226 | Which combination will happen first in next 1 min | 26 : goal / free kick / goal kick <br>36 : corner / throw in <br>1 : none |
@@ -160,21 +160,21 @@
 | 424 | First Goal Method | s : shot <br> h : header <br> p : penalty <br> fk : free kick <br> og : own goal <br> ng : no goal |
 | 425 | To Win From Behind | h : for home team <br> a : for away team |
 | 426 | 1h Winning Margin | h1 : home to win by 1 goal <br> h2+ : home to win by 2up goals <br> d : score draw <br> a1 : away to win by 1 goal <br> a2+ : away to win by 2up goals  <br>ng : no goal |
-| 427 | 1H Both Teams To Score | Y : for yes <br> N : for no |
+| 427 | 1H Both Teams To Score | y : for yes <br> n : for no |
 | 428 | 2H Odd/Even | O : for odd <br> E : for even |
 | 429 | Exact 2nd Half Goals |0 : No Goal <br>1 : 1 Goal <br>2 : 2 Goals<br>3-over : 3 Goals&over |
 | 430 | 2H 1X2 | 1 : for 2H home team  <br>X : for 2H draw <br> 2 : for 2H away team |
 | 431 | 2H Double Chance | HD : for Home/Draw <br> HA : for Home/Away <br> DA : for Draw/Away |
 | 432 | 2H Draw No Bet | h : for home team <br>a : for away team|
-| 433 | 2H Both Teams To Score | Y : for yes <br> N : for no |
-| 434 | Both Halves Over 1.5 Yes/No | Y : for yes <br>N : for no |
-| 435 | Both Halves	Under 1.5 Yes/No |Y : for yes <br>N : for no |
-| 436 | Home To Score In Both Halves |Y : for yes <br>N : for no |
-| 437 | Away To Score In Both Halves |Y : for yes <br>N : for no |
-| 438 | Home To Win Both Halves | Y : for yes <br>N : for no |
-| 439 | Away To Win Both Halves | Y : for yes <br>N : for no |
-| 440 | Home To Win Either Half | Y : for yes <br>N : for no |
-| 441 | Away To Win Either Half | Y : for yes <br>N : for no |
+| 433 | 2H Both Teams To Score | y : for yes <br> n : for no |
+| 434 | Both Halves Over 1.5 Yes/No | y : for yes <br>n : for no |
+| 435 | Both Halves	Under 1.5 Yes/No |y : for yes <br>n : for no |
+| 436 | Home To Score In Both Halves |y : for yes <br>n : for no |
+| 437 | Away To Score In Both Halves |y : for yes <br>n : for no |
+| 438 | Home To Win Both Halves | y : for yes <br>n : for no |
+| 439 | Away To Win Both Halves | y : for yes <br>n : for no |
+| 440 | Home To Win Either Half | y : for yes <br>n : for no |
+| 441 | Away To Win Either Half | y : for yes <br>n : for no |
 | 442 | Highest Scoring Half | 1h : for First Half <br> 2h : for Second Half  <br>tie : for Tie |
 | 443 | Highest Scoring Half Home Team | 1h : for First Half <br>2h : for Second Half <br>tie : for Tie |
 | 444 | Highest Scoring Half Away Team | 1h : for First Half <br>2h : for Second Half <br>tie : for Tie |
@@ -211,13 +211,13 @@
 | 478 | 1H Corner 3-Way Handicap | 1 : for home team <br>x : for draw  <br>2 : for away team |
 | 479 | Time Of First Corner | y : for yes <br>n : for no |
 | 481 | Time Of 2H First Corner | y : for yes <br>n : for no |
-| 482 | Home Team Corners Over/Under | o : for over <br> u: for under |
-| 483 | Away Team Corners Over/Under | o : for over <br> u: for under |
+| 482 | Home Team Corners Over/Under | o : for over <br> u : for under |
+| 483 | Away Team Corners Over/Under | o : for over <br> u : for under |
 | 484 | 1H Home Team Corners Over/Under | o : for over <br> u : for under |
 | 485 | 1H Away Team Corners Over/Under | o : for over <br> u : for under |
 | 486 | Corners Race | h : for home team <br>a : for away team <br>n : for neither |
 | 487 | 1H Corners Race | h : for home team <br>a : for away team <br>n : for neither |
-| 488 | First Corner | h: for home team <br>a: for away team|
+| 488 | First Corner | h : for home team <br>a : for away team|
 | 489 | 1H First Corner | h : for home team <br>a : for away team|
 | 490 | 2H First Corner | h : for home team <br>a : for away team|
 | 491 | Last Corner | h : for home team <br>a : for away team|
@@ -257,7 +257,7 @@
 | 627 | Quarter X Last Digit Score | 0-9 <br>Last digit of both of teams in Quarter X Score.|
 | 628 | Quarter X Home Team Last Digit Score |  0-9 <br>Last digit of home team in Quarter X Score.|
 | 629 | Quarter X Away Team Last Digit Score |  0-9 <br>Last digit of away team in Quarter X Score.|
-| 630 | Quarter X 1X2 | 1 : for home team <br>X : for draw <br>2 : for away team|
+| 630 | Quarter X 1X2 | 1 : for home team <br>x : for draw <br>2 : for away team|
 | 631 | Quarter X Double Chance | hd : Home or Draw <br>da : Draw or Away <br>ha :  Home or Away|
 | 632 | Correct Quarter Odd/Even | oooo : Odd/Odd/Odd/Odd <br>oooe : Odd/Odd/Odd/Even <br>ooeo : Odd/Odd/Even/Odd <br>oeoo : Odd/Even/Odd/Odd  <br>eooo : Even/Odd/Odd/Odd <br>eeee : Even/Even/Even/Even <br>eeeo : Even/Even/Even/Odd <br>eeoe : Even/Even/Odd/Even <br>eoee : Even/Odd/Even/Even <br>oeee : Odd/Even/Even/Even <br>ooee : Odd/Odd/Even/Even <br>oeoe : Odd/Even/Odd/Even <br>eoeo : Even/Odd/Even/Odd <br>eeoo : Even/Even/Odd/Odd <br>eooe : Even/Odd/Odd/Even <br>oeeo : Odd/Even/Even/Odd |
 | 633 | Quarter 1/Quarter 2 Result | hh : Home/Home <br>hd : Home/Draw <br>ha : Home/Away <br>dh : Draw/Home <br>dd : Draw/Draw <br>da : Draw/Away <br>ah : Away/Home <br>ad : Away/Draw <br>aa : Away/Away |
@@ -302,9 +302,9 @@
 | 1324 | Set x Game y Winner |h : for home team <br>a : for away team |
 | 9001 | Map X Moneyline | h : for home team <br>a : for away team |
 | 9002 | Map X Total Kills Handicap |h : for home team <br>a : for away team|
-| 9003 | Map X Total Kills Over/Under |o: for over  <br>u: for under |
+| 9003 | Map X Total Kills Over/Under |o : for over  <br>u : for under |
 | 9004 | Map X Total Kills Moneyline |h : for home team <br>a : for away team|
-| 9005 | Map X Total Kills Odd/Even |o : for odd  <br>e : for even (双)|
+| 9005 | Map X Total Kills Odd/Even |o : for odd  <br>e : for even|
 | 9006 | Map X First Blood | h : for home team <br>a : for away team |
 | 9007 | Map X First to Y Kills | h : for home team <br>a : for away team |
 | 9008 | Map X Total Towers Handicap |h : for home team <br>a : for away team |
