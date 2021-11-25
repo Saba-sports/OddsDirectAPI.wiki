@@ -161,7 +161,7 @@
 | 425 | To Win From Behind | h : for home team <br> a : for away team |
 | 426 | 1h Winning Margin | h1 : home to win by 1 goal <br> h2+ : home to win by 2up goals <br> d : score draw <br> a1 : away to win by 1 goal <br> a2+ : away to win by 2up goals  <br>ng : no goal |
 | 427 | 1H Both Teams To Score | y : for yes <br> n : for no |
-| 428 | 2H Odd/Even | O : for odd <br> E : for even |
+| 428 | 2H Odd/Even | o : for odd <br> e : for even |
 | 429 | Exact 2nd Half Goals |0 : No Goal <br>1 : 1 Goal <br>2 : 2 Goals<br>3-over : 3 Goals&over |
 | 430 | 2H 1X2 | 1 : for 2H home team  <br>X : for 2H draw <br> 2 : for 2H away team |
 | 431 | 2H Double Chance | HD : for Home/Draw <br> HA : for Home/Away <br> DA : for Draw/Away |
