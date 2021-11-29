@@ -21,13 +21,13 @@ Authorization: Bearer {JWT token}
     {
       "SportType": int,
       "MarketId": int,
-      "Point": decimal,
+      "Point": decimal?,
       "Key": string
     },
     {
       "SportType": int,
       "MarketId": int,
-      "Point": decimal,
+      "Point": decimal?,
       "Key": string
     }
   ]
@@ -43,7 +43,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |SportType|int| |Yes|Specifies the identifier of the sport.|
 |MarketId|int| |Yes|Specifies the identifier of the market.|
-|Point|decimal|8.2|Yes|Specifies the point spread.|
+|Point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
 |Key|string|Yes|10|Specifies the key of the selection.|
 
 ## **Response**
@@ -73,7 +73,7 @@ Authorization: Bearer {JWT token}
             "marketId": int,
             "key": string,
             "sportType": int,
-            "point": double,
+            "point": double?,
             "betType": int,
             "oddsType": int,
             "status": string,
@@ -87,7 +87,7 @@ Authorization: Bearer {JWT token}
             "marketId": int,
             "key": string,
             "sportType": int,
-            "point": double,
+            "point": double?,
             "betType": int,
             "oddsType": int,
             "status": string,
@@ -120,7 +120,7 @@ Authorization: Bearer {JWT token}
 |marketId|int|Specifies the identifier of the market.|
 |key|string|Specifies the key of the selection.|
 |sportType|int|Specifies the identifier of the sport.|
-|point|double|Specifies the point spread.|
+|point|double?|Specifies the point spread.|
 |betType|int|Specifies the type of the betting.|
 |oddsType|int|Specifies the type of the odds.<br>>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |

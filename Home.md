@@ -12,6 +12,9 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. 
 
+### Version beta.11
+* Modified `/GetSingleTicket` & `/GetParlayTickets` point parameter, will return null when point is meaningless
+
 ### Version beta.10
 * Added Betting Flow
 * Added `/CheckWaitingTicketStatus ` API for getting the latest ticket status.

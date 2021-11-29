@@ -21,7 +21,7 @@ Authorization: Bearer {JWT token}
     "sportType": int,
     "marketId": int,
     "isDecimalType": bool,
-    "point": decimal,
+    "point": decimal?,
     "key": string,
     "betType": int,
     "oddsType": int,
@@ -38,7 +38,7 @@ Authorization: Bearer {JWT token}
 |SportType|int|Specifies the identifier of the sport.|
 |MarketId|int|Specifies the identifier of the market.|
 |IsDecimalType|bool|Specifies whether the market only supports decimal odds.|
-|Point|decimal|Specifies the point spread.|
+|Point|decimal?|Specifies the point spread.|
 |Key|string|Specifies the key of the selection.|
 |BetType|int|Specifies the type of the betting|
 |OddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
