@@ -4,7 +4,6 @@
 ```http request
 GET /login/GetMaintenanceTime
 Content-Type: application/json
-Authorization: Bearer {JWT token}
 ```
 
 ## **Response**
