@@ -70,7 +70,7 @@ Authorization: Bearer {JWT token}
 |leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |eventCode|string|Specifies the order of the event.|No|—|
-|eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/ deleted|No|—|
+|eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/deleted|Yse|$filter=eventStatus eq 'running'|
 |isMainMarket|bool|Specifies the event is in the main market.|Yes|$filter=ismainmarket eq true |
 |kickOffTime|DateTime|Specifies the start time for the event of system. (time zone **GMT+0**)|No|—|
 |globalShowTime|DateTime|Specifies the start time for the event. (time zone **GMT+0**)|No|—|
@@ -84,9 +84,9 @@ Authorization: Bearer {JWT token}
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
 |marketCount|int|Specifies the amount of markets for each event.|No|—|
-|marketCategories|int[]|Specifies the categories of all markets for each event.|No|—|
-|streamingOption|int|Specifies the identifier of the streaming.|No|—|
-|channelCode|string|Specifies the code of the streaming.|No|—|
+|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|No|—|
+|streamingOption|int|Specifies the identifier of the streaming.|Yes|$filter=streamingOption eq 131072|
+|channelCode|string|Specifies the code of the streaming.|Yes|$filter=channelCode ne null|
 |teamInfo|TeamInfo|Specifies the information of the team.|No|—|
 |gameInfo|GameInfo|Specifies the information of the game.|No|—|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|No|—|

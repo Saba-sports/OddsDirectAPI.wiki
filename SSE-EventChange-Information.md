@@ -57,7 +57,7 @@
 |globalShowTime|DateTime|Specifies the start time for the event. (time zone GMT+0)|
 |hasLiveMarket|bool|Specifies the event has a live market.|
 |marketCount|int|Specifies the amount of markets for each event.|
-|marketCategories|int[]|Specifies the categories of all markets for each event.|
+|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|
 |gameInfo|GameInfo|Specifies the information of the game.|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|
