@@ -14,6 +14,7 @@ The Odds Direct API is currently with the **beta** version.
 
 ### Version beta.12
 * Added `/CheckUserBalance` for getting user balance.
+* Added `/GetMAintenanceTime` for getting the system under maintenance time.
 
 ### Version beta.11
 * Modified `/GetSingleTicket` & `/GetParlayTickets` point parameter, will return null when point is meaningless
