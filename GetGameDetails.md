@@ -10,6 +10,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 | EventIds | string | 5100 | Yes |Specifies the event id<br>Split trans by "*,*", ex:1111,2222 |
+| Language | string |  | |Specific the language of the response context, default is "**en**".<br>Please refer to [Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## **Response**
 ```
