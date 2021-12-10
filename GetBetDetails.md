@@ -6,6 +6,7 @@
 GET
 URI: /betting/{version}/GetBetDetails?start=2021-02-01&end=2021-02-05&isSettled=true&Language=en
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

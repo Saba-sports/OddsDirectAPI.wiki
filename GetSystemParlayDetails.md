@@ -5,6 +5,7 @@
 ```http request
 GET /betting/{version}/GetSystemParlayDetails?parlayTicketNo =12345
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

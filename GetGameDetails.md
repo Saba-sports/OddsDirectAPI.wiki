@@ -4,6 +4,7 @@
 ```http request
 GET /betting/{version}/GetGameDetails?eventids=12345,6789
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

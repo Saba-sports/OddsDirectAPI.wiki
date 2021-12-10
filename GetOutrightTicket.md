@@ -3,6 +3,7 @@
 ```http request
 GET /betting/{version}/GetOutrightTicket?SportType=1&Orid=7436287
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

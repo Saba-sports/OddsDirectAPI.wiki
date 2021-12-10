@@ -5,6 +5,7 @@
 GET  /sports/{version}/GetMarkets?query=$filter=eventId eq 38255274 and bettype eq 127&language=cs
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

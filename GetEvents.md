@@ -5,6 +5,7 @@ This API is to get event information and including some market information.
 GET  /sports/{version}/GetEvents?query=$filter=sporttype eq 1&includeMarkets=$filter=bettype eq 128&language=cs
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

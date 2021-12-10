@@ -6,6 +6,7 @@
 ```http request
 GET /betting/{version}/GetParlayTickets
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 or

@@ -4,6 +4,7 @@
 ```http request
 GET  /betting/{version}/CheckWaitingTicketStatus?transId=123456
 Accept: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
