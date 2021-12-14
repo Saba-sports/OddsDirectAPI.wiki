@@ -4,6 +4,7 @@
 ```http request
 GET /betting/{version}/GetSingleTicket?SportType=1&MarketId=314297898&key=h
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 

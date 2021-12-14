@@ -4,6 +4,7 @@
 ```http request
 POST /refreshToken
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 ```
 #### **use json request**
 ```json

@@ -4,6 +4,7 @@
 ```http request
 GET /betting/{version}/CheckPlaceBet?VendorTransId=123456
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Length | Mandatory | Description |

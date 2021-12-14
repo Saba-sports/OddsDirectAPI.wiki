@@ -4,6 +4,7 @@
 ```http request
 POST  /betting/{version}/PlaceParlayBet
 Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 **use json request**

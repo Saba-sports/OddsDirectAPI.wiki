@@ -5,6 +5,7 @@
 GET  /sports/{version}/GetLeagues?from=2021-02-28&language=cs
 Accept: application/json
 Accept-Encoding: br, gzip, deflate
+X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 
