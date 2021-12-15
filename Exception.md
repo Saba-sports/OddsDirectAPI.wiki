@@ -62,4 +62,5 @@
 | B030 | Parlay No Combo Available | Exceed Max Payout. Please reduce some of your parlay tickets to complete the bet. |
 | B031 | Parlay Exceeds MaxMarkets | Exceeds the parlay maximum (selection : 20). |
 | B032 | Single Wallet Failed| The single wallet system execution failed.  |
+| B033 | Parlay Same Event| Parlay use same event.|
 | UM99 | System is under maintenance | System is under maintenance.|
