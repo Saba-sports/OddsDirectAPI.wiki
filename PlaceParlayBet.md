@@ -12,9 +12,9 @@ Authorization: Bearer {JWT token}
 {
     "betInfo": 
     {
-        "VendorTransId": string,
-        "PriceOption": int,
-        "Tickets": [
+        "vendorTransId": string,
+        "priceOption": int,
+        "tickets": [
         {
             "sporttype": int,
             "marketid": int,
@@ -29,42 +29,42 @@ Authorization: Bearer {JWT token}
             "key": string,
             "price": decimal
         }],
-        "Combos": [
+        "combos": [
         {
             "combotype": string,
             "stake": int
         }],
-        "Language": string
+        "language": string
     }
 }
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|BetInfo|BetInfo|Yes|Specifies an array of bet information.|
+|betInfo|BetInfo|Yes|Specifies an array of bet information.|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|VendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
-|PriceOption|byte|byte|--|Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds|
-|Tickets|Tickets Array| |Yes|Specifies an array of the ticket information.|
-|Combos|Combos Array| |Yes|Specifies an array of combo information.|
-|Language|string| |--|Specific the language of the response context.|
+|vendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
+|priceOption|byte|byte|--|Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds|
+|tickets|Tickets Array| |Yes|Specifies an array of the ticket information.|
+|combos|Combos Array| |Yes|Specifies an array of combo information.|
+|language|string| |--|Specific the language of the response context.|
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|SportType|int| |Yes|Specifies the identifier of the sport.|
-|MarketId|int| |Yes|Specifies the identifier of the market.|
-|Point|decimal|8.2|Yes|Specifies the point spread.|
-|Key|string|10|Yes|Specifies the key of the selection.|
-|Price|decimal|8.2|Yes|Specifies the price.|
+|sportType|int| |Yes|Specifies the identifier of the sport.|
+|marketId|int| |Yes|Specifies the identifier of the market.|
+|point|decimal|8.2|Yes|Specifies the point spread.|
+|key|string|10|Yes|Specifies the key of the selection.|
+|price|decimal|8.2|Yes|Specifies the price.|
 
 ##### **Combos**
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|ComboType|string| |Yes|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
-|Stake|int| |Yes|Specifies the stake amount of the bet.|
+|comboType|string| |Yes|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
+|stake|int| |Yes|Specifies the stake amount of the bet.|
 
 ## **Response**
 ```

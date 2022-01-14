@@ -57,9 +57,9 @@ Authorization: Bearer {JWT token}
 |gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9100 |No|—|
 |gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
 |resourceId|string|Specifies the identifier of resource.|No|—|
-|category|int|Specifies the category of bet choices.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|Yes|$filter=category eq 0|
+|category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |Yes|$filter=category eq 0|
 |sort|int|Specifies the ranking bet type.<br>when bet type=1,3,7,8 and have multiple point.|Yes|$filter=sort eq 1|
-|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlaty |Yes|$filter=combo ge 2|
+|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay |Yes|$filter=combo ge 2|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
 #### **SelectionInfo**
@@ -96,7 +96,7 @@ Authorization: Bearer {JWT token}
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |parlayPrice|decimal|Specifies the price of parlay price.|No|—|
-|malayPrice|decimal|Specifies the price of Marlay odds type|No|—|
+|malayPrice|decimal|Specifies the price of Malay odds type|No|—|
 |hongKongPrice|decimal|Specifies the price of Hong Kong odds type.|No|—|
 |decimalPrice|decimal|Specifies the price of Decimal odds type.|No|—|
 |indoPrice|decimal|Specifies the price of Indo odds type.|No|—|

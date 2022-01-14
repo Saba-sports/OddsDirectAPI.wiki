@@ -12,10 +12,10 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|Start|DateTime|Yes|Specifies the date from when. |
-|End|DateTime|Yes|Specifies the date end to when.|
-|IsSettled|bool|Yes|Specifies whether the ticket is settled.|
-|Language|string|Yes|Specifies the language.|
+|start|DateTime|Yes|Specifies the date from when. |
+|end|DateTime|Yes|Specifies the date end to when.|
+|isSettled|bool|Yes|Specifies whether the ticket is settled.|
+|language|string|Yes|Specifies the language.|
 
 ## **Response**
 ```

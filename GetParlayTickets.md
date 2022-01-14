@@ -20,16 +20,16 @@ Authorization: Bearer {JWT token}
 {
   "parlayTickets": [
     {
-      "SportType": int,
-      "MarketId": int,
-      "Point": decimal?,
-      "Key": string
+      "sportType": int,
+      "marketId": int,
+      "point": decimal?,
+      "key": string
     },
     {
-      "SportType": int,
-      "MarketId": int,
-      "Point": decimal?,
-      "Key": string
+      "sportType": int,
+      "marketId": int,
+      "point": decimal?,
+      "key": string
     }
   ]
 }
@@ -37,15 +37,15 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|ParlayTickets|ParlayTicketInfo Array|Yes|Specifies the information of parlay tickets.|
+|parlayTickets|ParlayTicketInfo Array|Yes|Specifies the information of parlay tickets.|
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-|SportType|int| |Yes|Specifies the identifier of the sport.|
-|MarketId|int| |Yes|Specifies the identifier of the market.|
-|Point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
-|Key|string|Yes|10|Specifies the key of the selection.|
+|sportType|int| |Yes|Specifies the identifier of the sport.|
+|marketId|int| |Yes|Specifies the identifier of the market.|
+|point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
+|key|string|Yes|10|Specifies the key of the selection.|
 
 ## **Response**
 ```

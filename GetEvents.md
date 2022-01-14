@@ -85,7 +85,7 @@ Authorization: Bearer {JWT token}
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
 |marketCount|int|Specifies the amount of markets for each event.|No|—|
-|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|No|—|
+|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |No|—|
 |streamingOption|int|Specifies the identifier of the streaming.|Yes|$filter=streamingOption eq 131072|
 |channelCode|string|Specifies the code of the streaming.|Yes|$filter=channelCode ne null|
 |teamInfo|TeamInfo|Specifies the information of the team.|No|—|
@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|livePeriod|byte|Specifies the current part of the game.|No|—|
+|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed. It means the game is at a special time.|No|—|
 |clockDirection|string|Specifies the clock direction. Two values are possible："inc"(counting starts from 0 to end game) and "dec"(counting starts from a specific value and goes down to 0)|No|—|
 |seconds|int|Specifies the current game time in seconds.|No|—|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|No|—|

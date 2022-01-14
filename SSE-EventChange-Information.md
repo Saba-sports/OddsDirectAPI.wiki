@@ -57,7 +57,7 @@
 |globalShowTime|DateTime|Specifies the start time for the event. (time zone GMT+0)|
 |hasLiveMarket|bool|Specifies the event has a live market.|
 |marketCount|int|Specifies the amount of markets for each event.|
-|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0 : None <br> 1 : FullTime <br> 2 : Half<br> 3 : Corners <br> 4 : Bookings <br> 5 : Intervals <br> 6 : Specials <br> 7 : Players <br> 8 : ExtraTime <br> 9 : FastMarket <br> 10 : Quarter <br> 11-19 : E-Sports Map 1-9|
+|marketCategories|int[]|Specifies the categories of all markets for each event.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |
 |gameInfo|GameInfo|Specifies the information of the game.|
 |soccerInfo|SoccerInfo|Specifies the information of the soccer.|
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|
@@ -68,7 +68,7 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|livePeriod|byte|Specifies the current part of the game.|
+|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed. <br>It means the game is at a special time. |
 |seconds|int|Specifies the current game time in seconds.|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|
 |isHt|bool|Specifies the event is in the half time interval.|

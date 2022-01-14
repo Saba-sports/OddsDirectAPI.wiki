@@ -1,6 +1,7 @@
 ﻿| GroupID | GroupName |
 | ------ | ------ |
-| 0 |	None |
+| 0 | None|
+| 6 | Others |
 | 16 | Arena of Valor |
 | 17 | Artifact |
 | 18 | Call of Duty |
@@ -27,3 +28,10 @@
 | 39 | Fortnite |
 | 40 | Game For Peace |
 | 76 | Valorant |
+| 109 | CrossFire |
+| 111 | League of Legends: Wild Rift |
+| 112 | League of Legends – streamer |
+| 114 | CrossFire Mobile |
+| 115 | Call of Duty: Mobile |
+| 116 | PUBG Mobile |
+| 121 | Free Fire |

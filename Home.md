@@ -12,6 +12,12 @@ More specifically, we will focus on:
 ## What's new
 The Odds Direct API is currently with the **beta** version. 
 
+### Version beta.13
+* Added [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
+* Modified the market categories description.
+* Modified all the API input parameters to camelcase.
+* Added `/GetEvents` `livePeriod`parameter description.
+
 ### Version beta.12
 * Added `/CheckUserBalance` for getting user balance.
 * Added `/GetMaintenanceTime` for getting the system under maintenance time.

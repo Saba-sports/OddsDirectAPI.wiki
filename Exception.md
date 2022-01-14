@@ -17,6 +17,7 @@
 | 401 | The authentication has failed. |
 | 403 | The request is valid, but the server refuses the action. The user might not have the necessary permissions for a resource or may need an account of some sort. |
 | 500 | Unexpected condition occurred. |
+| 503 | Server Unavailable. |
 
 ### Error Codes
 
