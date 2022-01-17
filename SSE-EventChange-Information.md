@@ -68,7 +68,7 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed. <br>It means the game is at a special time. |
+|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed the time. <br>It means the game is at a special time. |
 |seconds|int|Specifies the current game time in seconds.|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|
 |isHt|bool|Specifies the event is in the half time interval.|

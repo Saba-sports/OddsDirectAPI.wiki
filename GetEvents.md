@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed. It means the game is at a special time.|No|—|
+|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed the time. It means the game is at a special time.|No|—|
 |clockDirection|string|Specifies the clock direction. Two values are possible："inc"(counting starts from 0 to end game) and "dec"(counting starts from a specific value and goes down to 0)|No|—|
 |seconds|int|Specifies the current game time in seconds.|No|—|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|No|—|
