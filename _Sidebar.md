@@ -19,6 +19,9 @@ System
 - [GetMaintenanceTime](/Saba-sports/OddsDirectAPI/wiki/GetMaintenanceTime)
 
 SportsBook
+
+<details open><summary>v1</summary>
+
 - [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)
 - [GetSports_push](/Saba-sports/OddsDirectAPI/wiki/GetSports-push)
 - [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)
@@ -32,8 +35,29 @@ SportsBook
 - [GetPromotions](/Saba-sports/OddsDirectAPI/wiki/GetPromotions)
 - [GetStreaming](/Saba-sports/OddsDirectAPI/wiki/GetStreaming)
 - [GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/GetAnnouncement)
+</details>
+
+<details><summary>beta</summary>
+
+- [(beta) GetSports](/Saba-sports/OddsDirectAPI/wiki/beta-GetSports)
+- [(beta) GetSports_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetSports-push)
+- [(beta) GetLeagues](/Saba-sports/OddsDirectAPI/wiki/beta-GetLeagues)
+- [(beta) GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetLeagues_push)
+- [(beta) GetEvents](/Saba-sports/OddsDirectAPI/wiki/beta-GetEvents)
+- [(beta) GetEvents_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetEvents-push)
+- [(beta) GetMarkets](/Saba-sports/OddsDirectAPI/wiki/beta-GetMarkets)
+- [(beta) GetMarkets_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetMarkets-push)
+- [(beta) GetOutrights](/Saba-sports/OddsDirectAPI/wiki/beta-GetOutrights)
+- [(beta) GetOutrights_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetOutrights-push)
+- [(beta) GetPromotions](/Saba-sports/OddsDirectAPI/wiki/beta-GetPromotions)
+- [(beta) GetStreaming](/Saba-sports/OddsDirectAPI/wiki/beta-GetStreaming)
+- [(beta) GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/beta-GetAnnouncement)
+</details>
 
 Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
+
+<details open><summary>v1</summary>
+
 - [GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/GetSingleTicket)
 - [GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/GetParlayTickets)
 - [GetOutrightTicket](/Saba-sports/OddsDirectAPI/wiki/GetOutrightTicket)
@@ -42,6 +66,20 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
 - [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
 - [CheckWaitingTicketStatus](/Saba-sports/OddsDirectAPI/wiki/CheckWaitingTicketStatus)
 - [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)
+</details>
+
+<details><summary>beta</summary>
+
+- [(beta) GetSingleTicket](/Saba-sports/OddsDirectAPI/wiki/beta-GetSingleTicket)
+- [(beta) GetParlayTickets](/Saba-sports/OddsDirectAPI/wiki/beta-GetParlayTickets)
+- [(beta) GetOutrightTicket](/Saba-sports/OddsDirectAPI/wiki/beta-GetOutrightTicket)
+- [(beta) PlaceBet](/Saba-sports/OddsDirectAPI/wiki/beta-PlaceBet)
+- [(beta) PlaceParlayBet](/Saba-sports/OddsDirectAPI/wiki/beta-PlaceParlayBet)
+- [(beta) PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/beta-PlaceOutrightBet)
+- [(beta) CheckWaitingTicketStatus](/Saba-sports/OddsDirectAPI/wiki/beta-CheckWaitingTicketStatus)
+- [(beta) CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/beta-CheckPlaceBet)
+</details>
+
 
 [comment]: <> (Cashout)
 
@@ -54,13 +92,34 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
 [comment]: <> (- [CheckSellingStatus]&#40;/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus&#41;)
 
 Statement
+<details open><summary>v1</summary>
+
 - [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetails)
 - [GetSystemParlayDetails](/Saba-sports/OddsDirectAPI/wiki/GetSystemParlayDetails)
 - [GetGameDetails](/Saba-sports/OddsDirectAPI/wiki/GetGameDetails)
+</details>
+
+<details><summary>beta</summary>
+
+- [(beta) GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/beta-GetBetDetails)
+- [(beta) GetSystemParlayDetails](/Saba-sports/OddsDirectAPI/wiki/beta-GetSystemParlayDetails)
+- [(beta) GetGameDetails](/Saba-sports/OddsDirectAPI/wiki/beta-GetGameDetails)
+</details>
+
+
+
 
 UserInfo
-- [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/CheckUserBalance)
 
+<details open><summary>v1</summary>
+
+- [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/CheckUserBalance)
+</details>
+
+<details><summary>beta</summary>
+
+- [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/beta-CheckUserBalance)
+</details>
 
 Reference 
 - [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)

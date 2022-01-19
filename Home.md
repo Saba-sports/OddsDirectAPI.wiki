@@ -10,7 +10,16 @@ More specifically, we will focus on:
 * How to read the response payload.
 
 ## What's new
-The Odds Direct API is currently with the **beta** version. 
+The Odds Direct API is currently with the **v1** version. 
+
+<details open><summary>Version v1</summary>
+
+### Version v1.1
+* Releasd version v1.
+</details>
+
+
+<details><summary>Version beta</summary>
 
 ### Version beta.13
 * Added [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
@@ -79,3 +88,5 @@ The Odds Direct API is currently with the **beta** version.
 * Added `isLive` query option on `/GetEvents`.
 * Added `placeOutrightBet` API for betting outright.
 * Modified the `/GetMarkets` OddsPriceInfo class parameter format to decimal.
+
+</details>
