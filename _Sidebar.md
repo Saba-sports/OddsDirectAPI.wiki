@@ -15,10 +15,10 @@
 
 [Exception](/Saba-sports/OddsDirectAPI/wiki/Exception)
 
-System
+### System
 - [GetMaintenanceTime](/Saba-sports/OddsDirectAPI/wiki/GetMaintenanceTime)
 
-SportsBook
+### SportsBook
 
 <details open><summary>v1</summary>
 
@@ -54,7 +54,7 @@ SportsBook
 - [(beta) GetAnnouncement](/Saba-sports/OddsDirectAPI/wiki/beta-GetAnnouncement)
 </details>
 
-Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
+### Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
 
 <details open><summary>v1</summary>
 
@@ -91,7 +91,7 @@ Betting [ _Flow](/Saba-sports/OddsDirectAPI/wiki/Betting)
 
 [comment]: <> (- [CheckSellingStatus]&#40;/Saba-sports/OddsDirectAPI/wiki/CheckSellingStatus&#41;)
 
-Statement
+### Statement
 <details open><summary>v1</summary>
 
 - [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetails)
@@ -106,10 +106,7 @@ Statement
 - [(beta) GetGameDetails](/Saba-sports/OddsDirectAPI/wiki/beta-GetGameDetails)
 </details>
 
-
-
-
-UserInfo
+### UserInfo
 
 <details open><summary>v1</summary>
 
@@ -121,7 +118,7 @@ UserInfo
 - [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/beta-CheckUserBalance)
 </details>
 
-Reference 
+### Reference 
 - [Sport Table](/Saba-sports/OddsDirectAPI/wiki/Sport-Table)
 - [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table)
 - [Country Table](/Saba-sports/OddsDirectAPI/wiki/Country-Table)
