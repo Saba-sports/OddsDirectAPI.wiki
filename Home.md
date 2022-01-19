@@ -14,51 +14,52 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
-### Version v1.1
+### v1.1
 * Releasd version v1.
+* Modify the `PlaceParlayBet` process, for the original **B006, B007, B008, B009, B010, B011, B012** exception, adjust to reply `betStatus=1` (bet failed), and will return the latest `priceInfo`.
 </details>
 
 
 <details><summary>Version beta</summary>
 
-### Version beta.13
+### beta.13
 * Added [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
 * Modified the market categories description.
 * Modified all the API input parameters to camelcase.
 * Added `/GetEvents` `livePeriod`parameter description.
 
-### Version beta.12
+### beta.12
 * Added `/CheckUserBalance` for getting user balance.
 * Added `/GetMaintenanceTime` for getting the system under maintenance time.
 * Modified `/GetGameDetails` to support multiple language content.
 
-### Version beta.11
+### beta.11
 * Modified `/GetSingleTicket` & `/GetParlayTickets` point parameter, will return null when point is meaningless
 
-### Version beta.10
+### beta.10
 * Added Betting Flow
 * Added `/CheckWaitingTicketStatus ` API for getting the latest ticket status.
 * Added `/GetSystemParlayDetails ` API for getting System Parlay ticket details.
 * Added `/GetGameDetails ` API for getting the game final result.
 
-### Version beta.9
+### beta.9
 * Added `Language` parameter as request for `PlaceBet`,`PlaceParlayBet`,`PlaceOutrightBet` API.
 * Added `StreamingUrl` parameter as response for `/GetStreaming` API.
 * Added `/GetOutrightTicket` API for getting maxbet and minbet.
 
-### Version beta.8
+### beta.8
 * Added anonymous login.
 * Added `/GetAnnouncement`API for getting announcement information.
 * Support **Server-Send Event** at`GetSports`,`GetLeagues`,`GetEvents`,`GetMarkets`and `GetOutrights`.  
 
-### Version beta.7
+### beta.7
 * Added `clockDirection`& `seconds` parameter at `/GetEvents`API.
 * Added `clockDirection`& `seconds` parameter at GameInfo class at `/GetEvents`API to support more detail in play time.
 * Added `beachVolleyBallInfo` parameter at `/GetEvents` API to support beach volleyball events
 * Added compress protocols require for using API.
 * Modified `/GetCashoutInfo` API to support multiple transId inputs.
 
-### Version beta.6
+### beta.6
 * Added `isCashout` parameter at `/GetEvents` API.
 * Added `outrightGame` parameter at `/GetSports` API.
 * Added `/GetStraming`API for get streaming url.
@@ -66,25 +67,25 @@ The Odds Direct API is currently with the **v1** version.
 * Added `cashoutEnabled` & `cashouts`at `/GetBetDetails` for support cashout information.
 * Added `streamingOption` & `channelCode` at `/GetEvents` API, and removed `virtualgameinfo` parameter.
 
-### Version beta.5
+### beta.5
 * Modified `/login` and `/refreshToken` input parameter.
 
-### Version beta.4
+### beta.4
 * Added `marketCount` and `marketCategories` at `/GetEvents` API.
 * Trim all leading and trailing white-space characters for all team names.
 * Modified GetEvents API's response that only returns the main market by default.
 
-### Version beta.3
+### beta.3
 * Added `liveGameCount` parameter at `/GetSports` and `/GetLeagues` API for getting live game count in all events.
 * Modified `/GetMarkets` API, return meaningless point as null (parameter `point` format to decimal?)
 * Modified `/GetMarkets` API, will return all markets when querying a single event.
 
-### Version beta.2
+### beta.2
 * release new staging domain `apistaging.wx7777.com` and the old one will be invalided in the future.
 * Added `kickOffTime` & `homeIconUrl` & `awayIconUrl` on `/GetEvents`.
 * Added `GetPromotions` API for getting promotions events.
 
-### Version beta.1
+### beta.1
 * Added `isLive` query option on `/GetEvents`.
 * Added `placeOutrightBet` API for betting outright.
 * Modified the `/GetMarkets` OddsPriceInfo class parameter format to decimal.

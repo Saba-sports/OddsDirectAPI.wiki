@@ -115,7 +115,7 @@
 
 <details><summary>beta</summary>
 
-- [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/beta-CheckUserBalance)
+- [(beta) CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/beta-CheckUserBalance)
 </details>
 
 ### Reference 

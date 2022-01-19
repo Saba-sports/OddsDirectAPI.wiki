@@ -161,7 +161,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|stateCode|int|Specifies the stake code of parlay selection.<br>0：OK；12：Odds suspend；18：In play changed；22：Score change；23：Point change|
+|stateCode|int|Specifies the stake code of parlay selection.<br>0：OK<br>6：Point is expired<br>8：Odds change<br>12：Odds suspend<br>17：Odds error<br>18：In play changed<br>22：Score change<br>23：Point change|
 |stateMessage|string|Specifies the stake code of parlay selection. |
 |currentPrice|decimal|Specifies the current price of betting.|
 |marketId|int|Specifies the identifier of the market.|
