@@ -21,8 +21,8 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| transId | long | Specifies the key of the cashout information. |
-| sellingStatus | int | Specifies the status of the selling cashout ticket.<br>0：Waiting, 1：Accept, 2：Reject, 3：Void|
+| transId | long | Specifies the transaction number of Saba system. |
+| sellingStatus | int | Specifies the status of the selling cashout ticket.<br>1：Waiting<br>2：Accept<br>3：Reject|
 | soldStake | decimal | Specifies the stake of the selling cashout ticket. |
 | paid | decimal | Specifies the paid of the selling cashout. |
 
@@ -32,4 +32,6 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
-| B026 | Selling Ticket Not Found | The cashout ticket not found. |
+| B019 | Transaction Id Not Found | The system can not find the transaction Id.|
+
+[comment]: <> (| B026 | Selling Ticket Not Found | The cashout ticket not found. |)
