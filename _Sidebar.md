@@ -4,6 +4,7 @@
 
 [comment]: <> (- [Integration Flow Chat]&#40;&#41;)
 - [Betting Flow Chat](/Saba-sports/OddsDirectAPI/wiki/Betting)
+- [Cashout Flow Chat](/Saba-sports/OddsDirectAPI/wiki/Cashout)
 
 [Setup and Authentication](/Saba-sports/OddsDirectAPI/wiki/Setup-and-Authentication)
 - [login API](/Saba-sports/OddsDirectAPI/wiki/Login-API)
@@ -81,7 +82,7 @@
 </details>
 
 
-### Cashout
+### Cashout [_Flow](/Saba-sports/OddsDirectAPI/wiki/Cashout)
 
 <details open><summary>v1</summary>
 
