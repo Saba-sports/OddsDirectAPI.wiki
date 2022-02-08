@@ -1,4 +1,4 @@
-﻿This API is to get the game final result by event id.
+﻿This API is to get the game's final result by event id.
 
 ## **Request**
 ```http request
@@ -10,8 +10,8 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
-| eventIds | string | 5100 | Yes |Specifies the event id<br>Split trans by "*,*", ex:1111,2222 |
-| language | string |  | |Specific the language of the response context, default is "**en**".<br>Please refer to [Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
+| eventIds | string | 5100 | Yes |Specifies the event id<br>Split event by "*,*", ex:1111,2222 |
+| language | string |  | |Specific the language of the response context, default is "**en**".<br>Please refer to [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table) |
 
 ## **Response**
 ```
