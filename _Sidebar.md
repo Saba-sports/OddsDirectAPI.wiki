@@ -109,6 +109,14 @@
 - [(beta) GetGameDetails](/Saba-sports/OddsDirectAPI/wiki/beta-GetGameDetails)
 </details>
 
+### Result
+<details open><summary>v1</summary>
+
+- [GetSportResults](/Saba-sports/OddsDirectAPI/wiki/GetSportResults)
+- [GetEventResults](/Saba-sports/OddsDirectAPI/wiki/GetEventResults)
+- [GetOutrightResults](/Saba-sports/OddsDirectAPI/wiki/GetOutrightResults)
+</details>
+
 ### UserInfo
 
 <details open><summary>v1</summary>
