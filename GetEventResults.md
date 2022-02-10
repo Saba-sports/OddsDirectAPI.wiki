@@ -170,8 +170,9 @@ Authorization: Bearer {JWT token}
 |cornerSequence|string|Specifies the corner sequence. |No| — |
 |penaltySequence|string|Specifies the penalty sequence. |No| — |
 |firstGoalMethod|string|Specifies the method of the first goal.<br>Shot, Header, Penalty, Free Kick, Own Goal, No Goal |No| — |
-|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |
 |specialData|Object Array|Specifies the special information of the soccer event. |No| — |
+
+[comment]: <> (|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |)
 #### SpecialData  
 | Parameter | Format | Description | Queryable |  Query Example |
 | ------ | ------ | ------ | ------ | ------ |  
@@ -186,7 +187,7 @@ Authorization: Bearer {JWT token}
 |homeScore|string|Specifies the score of the home team. |No| — |
 |awayScore|string|Specifies the score of the away team. |No| — |
 |sort|int|Specifies the order of the special data.|No| — |
-|status|string|Specifies the status of the special data. |No| — |
+|status|string|Specifies the status of the special data. <br>Running,Completed,Refund FT,Refund HT,Refund,Pending,Abandoned 1H,Abandoned 2H,Under Settlement,Result Pending |No| — |
 
 ### ESportDetail 
 | Parameter | Format | Description | Queryable |  Query Example | 
