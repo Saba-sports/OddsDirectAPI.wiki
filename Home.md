@@ -17,6 +17,7 @@ The Odds Direct API is currently with the **v1** version.
 ### v1.2
 * Added 4 new API for Cashout`/GetCashoutPrice`、`/SellBack`、`/CheckSellingStatus` & `/ConfirmSellingResult`.
 * Added 3 new API for Result `/GetSportResults`、`/GetEventResults` & `/GetOutrightResults`.
+* Modified `/GetBetDetails`API for support cashout, Add 2 parameter `alreadyCashout` & `cashoutPrice`, and remove 1 parameter `cashouts`。
 
 ### v1.1
 * Releasd version v1.
