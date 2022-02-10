@@ -106,31 +106,10 @@ Authorization: Bearer {JWT token}
 |homeScore|int?|Specifies the score of the home team. |
 |awayScore|int?|Specifies the score of the away team. |
 |cashoutEnable|bool|Specifies whether the ticket can be cashed out or not.|
-|cashouts|CashoutDataInfo|Specifies an array of cashout information.|
+|alreadyCashout|bool|Specifies whether the ticket is cashed out or not.|
+|cashoutPrice|decimal|Specifies the cashed out price. When the alreadyCashout is true.|
 |parlayData|ParlayDataInfo|Specifies an array of parlay information.|
 |resettles|ResettlesInfo|Specifies an array of resettle information.|
-
-#### **CashoutDataInfo**
-```
-[
-    {
-        "cashoutId": long,
-        "cashoutTime": DateTime,
-        "cashoutStake":decimal
-        "cashoutAmount":decimal
-        "cashoutStatus":string
-        "cashoutSettlementPrice":decimal
-    }
-]
-```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|cashoutId|long|Specifies the transaction ID of cashout.|
-|cashoutTime|DateTime|Specifies the time of the selling cashout ticket.|
-|cashoutStake|decimal|Specifies the stake of the selling cashout ticket. |
-|cashoutAmount|decimal|Specifies the paid of the selling cashout ticket.|
-|cashoutStatus|string|Specifies the status of the cashout ticket.|
-|cashoutSettlementPrice|decimal|specifies the win or loss amount of cashout settlement.|
 
 #### **ParlayDataInfo**
 ```

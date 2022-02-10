@@ -2,7 +2,7 @@
 
 ## Request
 ```http request
-POST  /cashout/{version}/SellBack?transId=123456&sellStake=10&cashoutRate=0.7&key=xxxxx
+POST  /cashout/{version}/SellBack?transId=123456&cashoutPrice=10
 Accept: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
@@ -10,9 +10,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 | transId | long | Yes | Specifies the transaction number of saba system. |
-| sellStake | int | Yes | Specifies the stake which wants to sell. |
-| cashoutRate | decimal | Yes | Specifies the rate of cashout which from `/GetCashoutInfo`. |
-| key | string | Yes | Specifies the key of the cashout information which from `/GetCashoutInfo` |
+| cashoutPrice | decimal | Yes | Specifies the price of cashout which from `/GetCashoutPrice`. |
 
 ## Response
 ```
@@ -21,36 +19,32 @@ Authorization: Bearer {JWT token}
     "sellingStatus":  int,
     "soldStake": decimal,
     "paid":decimal,
-    "cashoutInfomation":PriceInfo
+    "newPriceInfo":PriceInfo
 } 
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| transId | long | Specifies the key of the cashout information. |
-| sellingStatus | int | Specifies the status of the selling cashout ticket.<br>0:Waiting, 1：Accept, 2：Reject, 3：Void, 4：New Offer|
+| transId | long | Specifies the transaction number of Saba system. |
+| sellingStatus | int | Specifies the status of the selling cashout ticket.<br>1：Waiting<br>2：Accept<br>3：Reject<br>5：New Offer|
 | soldStake | decimal | Specifies the stake of the selling cashout ticket. |
 | paid | decimal | Specifies the paid of the selling cashout. |
-| cashoutInfomation | PriceInfo | Specifies the new cashout information.<br>Only return when sellingStatus is 4 (New Offer). |
+| newPriceInfo | PriceInfo | Specifies the new cashout information.<br>Only return when sellingStatus is 5 (New Offer). |
 
 ### **PriceInfo**
 ```
 {
-    "key": string,
     "transId": long,
-    "cashoutEnabled": bool,
-    "minStake": int,
-    "maxStake": int,
-    "cashoutRate": decimal
+    "cashoutStatus": int,
+    "cashoutStake": decimal,
+    "cashoutPrice": decimal
 }
 ```
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-| key | string | Specifies the key of the cashout information. |
-| transId | long | Specifies the transaction number of saba system|
-| cashoutEnabled | bool | Specifies whether the cashout is currently enabled or not.|
-| minStake | int | Specifies the minimum stake that might be partially cashed out.|
-| maxStake | int | Specifies the maximum stake that might be partially cashed out.|
-| cashoutRate| decimal | Specifies the rate of cashout. |
+| transId | long | Specifies the transaction number of Saba system|
+| cashoutStatus | int | Specifies the cashout status.<br>1：CanCashout<br>2：CannotCashout (Currently not support cashout)<br>3：NoCashoutTicket (This ticket not support cashout)<br>4：TicketNotFound|
+| cashoutStake | decimal | Specifies the stake of cashout. |
+| cashoutPrice | decimal | Specifies the price of cashout. |
 
 ## ErrorCode Enumeration
 | Error Code| Message | Description | 
@@ -59,6 +53,7 @@ Authorization: Bearer {JWT token}
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | B019 | Transaction Id Not Found | The system can not find the transaction Id.|
 | B025 | Cannot Cashout | The ticket cannot be cashout. |
-| B027 | Cashout Account Not Found | The customer can not cashout. |
+
+[comment]: <> (| B027 | Cashout Account Not Found | The customer can not cashout. |)
 
 

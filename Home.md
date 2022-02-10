@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.2
+* Added 4 new API for Cashout`/GetCashoutPrice`、`/SellBack`、`/CheckSellingStatus` & `/ConfirmSellingResult`.
+
 ### v1.1
 * Releasd version v1.
 * Modify the `PlaceParlayBet` process, for the original **B006, B007, B008, B009, B010, B011, B012** exception, adjust to reply `betStatus=1` (bet failed), and will return the latest `priceInfo`.
