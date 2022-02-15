@@ -114,8 +114,8 @@
 | 226 | Which combination will happen first in next 1 min | 26 : goal / free kick / goal kick <br>36 : corner / throw in <br>1 : none |
 | 227 |	Which combination will happen first in next 5 mins | 194 : goal / booking / penalty <br>4 : corner <br>1 : none |
 | 376 | Penalty Shootout Combo (First 10) | hg : for home goal<br>hm : for  home miss<br>ag : for away goal <br>am : for  away miss|
-| 381 | Away Penalty Shootout – Round X |s : for gaol <br>m : for miss |
-| 382 | Home Penalty Shootout – Round X |s : for gaol <br>m : for miss|
+| 381 | Away Penalty Shootout – Round X |s : for goal <br>m : for miss |
+| 382 | Home Penalty Shootout – Round X |s : for goal <br>m : for miss|
 | 383 | Penalty Shootout Woodwork – Round X |h : for home team <br>a : for away team |
 | 384 | Penalty Shootout Both/One/Neither – Round X | b : both <br>o : one <br>n : no goal|
 | 385 | Penalty Shootout 1X2 – Round X |1 : for home team <br>2 : for away team <br>x : for draw |
