@@ -372,8 +372,8 @@
 | 9070 | Map X Round Y Total Kills  Over/Under | o : for over  <br>u : for under |
 | 9071 | Map X Round Y Total Kills Odd/Even |o : for odd  <br>e : for even |
 | 9072 | Map X Round Y First Kill | h : for home team <br>a : for away team |
-| 9073 | Map X Round Y Bomb Plant | h : for home team <br>a : for away team |
-| 9075 | Map X Final Round Bomb Plant |h : for home team <br>a : for away team |
+| 9073 | Map X Round Y Bomb Plant | y : for yes  <br>n : for no |
+| 9075 | Map X Final Round Bomb Plant |y : for yes  <br>n : for no |
 | 9076 | Map X Clutches Handicap | h : for home team <br>a : for away team |
 | 9077 | Map X Round Y Total Kills Handicap |h : for home team <br>a : for away team |
 | 9078 | Map X Total Towers Odd/Even |o : for odd <br>e : for even |
