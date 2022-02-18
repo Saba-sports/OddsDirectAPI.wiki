@@ -11,8 +11,8 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |sportType|int|Yes|Specifies the identifier of the sport.|
-|streamingOption|int|Yes|Specifies the identifier of the streaming.|
-|channelCode|string|Yes|Specifies the code of the streaming.|
+|streamingOption|int|Yes|Specifies the identifier of the streaming.(Get from `/GetEvents`API)|
+|channelCode|string|Yes|Specifies the code of the streaming.(Get from `/GetEvents`API)<br>* Need to take **url encode** first.|
 
 ## Response
 ```
