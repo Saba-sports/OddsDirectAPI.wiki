@@ -65,4 +65,5 @@
 | B031 | Parlay Exceeds MaxMarkets | Exceeds the parlay maximum (selection : 20). |
 | B032 | Single Wallet Failed| The single wallet system execution failed.  |
 | B033 | Parlay Same Event| Parlay use same event.|
+| B034 | Single Wallet Cannot Accept Worse Odds| Single wallet is incapable of accepting worse odds.|
 | UM99 | System is under maintenance | System is under maintenance.|
