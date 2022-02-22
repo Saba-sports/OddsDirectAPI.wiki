@@ -19,7 +19,7 @@ Authorization: Bearer {JWT token}
     "sellingStatus":  int,
     "soldStake": decimal,
     "paid":decimal,
-    "newPriceInfo":PriceInfo
+    "newCashoutPriceInfo":PriceInfo
 } 
 ```
 | Parameter | Format | Description |
@@ -28,7 +28,7 @@ Authorization: Bearer {JWT token}
 | sellingStatus | int | Specifies the status of the selling cashout ticket.<br>1：Waiting<br>2：Accept<br>3：Reject<br>5：New Offer|
 | soldStake | decimal | Specifies the stake of the selling cashout ticket. |
 | paid | decimal | Specifies the paid of the selling cashout. |
-| newPriceInfo | PriceInfo | Specifies the new cashout information.<br>Only return when sellingStatus is 5 (New Offer). |
+| newCashoutPriceInfo | PriceInfo | Specifies the new cashout price information.<br>Only return when sellingStatus is 5 (New Offer). |
 
 ### **PriceInfo**
 ```
