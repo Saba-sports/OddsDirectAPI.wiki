@@ -18,6 +18,7 @@ Authorization: Bearer {JWT token}
 #### **use json request**
 ```
 {
+  "language": string,
   "parlayTickets": [
     {
       "sportType": int,
@@ -35,9 +36,10 @@ Authorization: Bearer {JWT token}
 }
 ```
 
-| Parameter | Format | Mandatory | Description |
-| ------ | ------ | ------ | ------ |
-|parlayTickets|ParlayTicketInfo Array|Yes|Specifies the information of parlay tickets.|
+| Parameter | Format | Mandatory | Description                                     |
+| ------ | ------ | ------ |-------------------------------------------------|
+| language      | string                 | --        | Specifies the language of the response context. |
+|parlayTickets|ParlayTicketInfo Array|Yes| Specifies the information of parlay tickets.    |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
@@ -53,6 +55,7 @@ Authorization: Bearer {JWT token}
     "combos": [
         {
             "comboType": string,
+            "comboTypeName": string,
             "price": double,
             "betCount": int,
             "minBet": decimal,
@@ -104,13 +107,14 @@ Authorization: Bearer {JWT token}
 |priceInfo|PriceInfo|Specifies an array of price information.|
 
 #### **ComboInfo**
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|comboType|string|<p>Specifies the information of parlay combo category.</p><p>please refer to **Parlay Combo Enumeration** below. </p>|
-|price|double|Specifies the price.|
-|betCount|int|Specifies the betting stake count. |
-|maxBet|decimal|Specifies the maximum bet amount for the market.|
-|minBet|decimal|Specifies the minimum bet amount for the market.|
+| Parameter     | Format | Description                                                                                            |
+|---------------| ------ |--------------------------------------------------------------------------------------------------------|
+| comboType     |string| Specifies the information of parlay combo category.please refer to **Parlay Combo Enumeration** below. |
+| comboTypeName |string| Specifies the name of parlay combo category.                                                           |
+| price         |double| Specifies the price.                                                                                   |
+| betCount      |int| Specifies the betting stake count.                                                                     |
+| maxBet        |decimal| Specifies the maximum bet amount for the market.                                                       |
+| minBet        |decimal| Specifies the minimum bet amount for the market.                                                       |
 
 #### **PriceInfo**
 | Parameter | Format | Description |

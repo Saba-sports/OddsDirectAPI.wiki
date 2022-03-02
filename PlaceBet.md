@@ -9,17 +9,17 @@ Authorization: Bearer {JWT token}
 ```
 
 | Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ | ------ |
-|vendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
-|sportType|int| |Yes|Specifies the identifier of the sport.|
-|marketId|int| |Yes|Specifies the identifier of the market.|
-|price|decimal|8.2|Yes|Specifies the price.|
-|point|decimal|8.2|Yes|Specifies the point spread.|
-|key|string|10|Yes|Specifies the key of the selection.|
-|stake|int| |Yes|Specifies the stake amount of the bet.|
-|oddsOption|int| |--|<p>Specifies the option of the betting when odds change.</p><p>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds </p>|
-|oddsType|int| |--|<p>Specifies the type of the odds.</p><p>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds</p>|
-|language|string| |--|Specific the language of the response context.|
+| ------ | ------ | ------ | ------ |------|
+|vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.|
+|sportType|int| |Yes| Specifies the identifier of the sport.|
+|marketId|int| |Yes| Specifies the identifier of the market.|
+|price|decimal|8.2|Yes| Specifies the price.|
+|point|decimal|8.2|Yes| Specifies the point spread.|
+|key|string|10|Yes| Specifies the key of the selection.|
+|stake|int| |Yes| Specifies the stake amount of the bet.|
+|oddsOption|int| |--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds|
+|oddsType|int| |--| Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
+|language|string| |--| Specifies the language of the response context.|
 
 ## **Response**
 ```
