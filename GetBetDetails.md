@@ -32,6 +32,7 @@ Authorization: Bearer {JWT token}
         "awayTeamId": int,
         "awayTeamName": string,
         "kickOffTime": DateTime,
+        "globalShowTime": DateTime,
         "sportType": int,
         "sportName": string,
         "betType": int,
@@ -67,50 +68,51 @@ Authorization: Bearer {JWT token}
 ]
 
 ```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|transId|long|Specifies the transaction number of saba system.|
-|memberId|string|The customer member Id.|
-|operatorId|string|Specifies the identifier of the operator.|
-|leagueId|int?|Specifies the identifier of the league.|
-|leagueName|string|Specifies the name of the league.|
-|eventId|int|Specifies the identifier of the event.|
-|homeTeamId|int|Specifies the identifier of the home team.|
-|homeTeamName|string|Specifies the name of the home team.|
-|awayTeamId|int|Specifies the identifier of the away team.|
-|awayTeamName|string|Specifies the name of the away team.|
-|kickOffTime|dateTime|Specifies the start time for the event.|
-|sportType|int?|Specifies the identifier of the sport.|
-|sportName|string|Specifies the name of the sport.|
-|betType|int|Specifies the type of the betting.|
-|betTypeName|string|Specifies the name of the betting.|
-|parlayTicketNo|long|Specifies the number of Parlay.|
-|price|decimal|Specifies the price.|
-|stake|decimal|Specifies the stake amount of the bet.|
-|transTime|datetime|Specifies the transaction time.|
-|status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|settlementPrice|decimal|Specifies win or loss amount of settlement.|
-|currency|int|Specifies the Currency.<br>Please refer to **[Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency_Table)**.|
-|oddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
-|oddsTypeName|string|Specifies the name of the odds.|
-|oddsInfo|string|Specifies the information of special rule.<br>Only when **betType = 468 / 469**|
-|key|string|Specifies the key of the selection.|
-|keyName|string|Specifies the name of the selections key.|
-|excluding|string|Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType =413/414/405/644/2707** |
-|isLucky|bool|Specifies whether the parlay is lucky parlay.|
-|parlayType|string|Specifier the category of the parlay.<br>**MixParlay** / **System Parlay**|
-|comboType|string|Specifies the information of parlay combo category.<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold|
-|homePoint|decimal|Specifies the point spread of home team.|
-|awayPoint|decimal|Specifies the point spread of away team.|
-|point|decmial?|Specifies the point spread.|
-|eSportGameId|int|Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**.|
-|homeScore|int?|Specifies the score of the home team. |
-|awayScore|int?|Specifies the score of the away team. |
-|cashoutEnable|bool|Specifies whether the ticket can be cashed out or not.|
-|alreadyCashout|bool|Specifies whether the ticket is cashed out or not.|
-|cashoutPrice|decimal|Specifies the cashed out price. When the alreadyCashout is true.|
-|parlayData|ParlayDataInfo|Specifies an array of parlay information.|
-|resettles|ResettlesInfo|Specifies an array of resettle information.|
+| Parameter       | Format | Description                                                                                                                                                   |
+|-----------------| ------ |---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| transId         |long| Specifies the transaction number of saba system.                                                                                                              |
+| memberId        |string| The customer member Id.                                                                                                                                       |
+| operatorId      |string| Specifies the identifier of the operator.                                                                                                                     |
+| leagueId        |int?| Specifies the identifier of the league.                                                                                                                       |
+| leagueName      |string| Specifies the name of the league.                                                                                                                             |
+| eventId         |int| Specifies the identifier of the event.                                                                                                                        |
+| homeTeamId      |int| Specifies the identifier of the home team.                                                                                                                    |
+| homeTeamName    |string| Specifies the name of the home team.                                                                                                                          |
+| awayTeamId      |int| Specifies the identifier of the away team.                                                                                                                    |
+| awayTeamName    |string| Specifies the name of the away team.                                                                                                                          |
+| kickOffTime     |dateTime| Specifies the start time for the event of system. (time zone **GMT+0**)                                                                                       |
+| globalShowTime  |dateTime| Specifies the start time for the event. (time zone **GMT+0**)                                                                                                                      |
+| sportType       |int?| Specifies the identifier of the sport.                                                                                                                        |
+| sportName       |string| Specifies the name of the sport.                                                                                                                              |
+| betType         |int| Specifies the type of the betting.                                                                                                                            |
+| betTypeName     |string| Specifies the name of the betting.                                                                                                                            |
+| parlayTicketNo  |long| Specifies the number of Parlay.                                                                                                                               |
+| price           |decimal| Specifies the price.                                                                                                                                          |
+| stake           |decimal| Specifies the stake amount of the bet.                                                                                                                        |
+| transTime       |datetime| Specifies the transaction time.                                                                                                                               |
+| status          |string| Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting                                  |
+| settlementPrice |decimal| Specifies win or loss amount of settlement.                                                                                                                   |
+| currency        |int| Specifies the Currency.<br>Please refer to **[Currency Table](/nextfortune-evo/SportsbookClientAPI/wiki/Currency_Table)**.                                    |
+| oddsType        |int| Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds                                 |
+| oddsTypeName    |string| Specifies the name of the odds.                                                                                                                               |
+| oddsInfo        |string| Specifies the information of special rule.<br>Only when **betType = 468 / 469**                                                                               |
+| key             |string| Specifies the key of the selection.                                                                                                                           |
+| keyName         |string| Specifies the name of the selections key.                                                                                                                     |
+| excluding       |string| Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType =413/414/405/644/2707**                                                 |
+| isLucky         |bool| Specifies whether the parlay is lucky parlay.                                                                                                                 |
+| parlayType      |string| Specifier the category of the parlay.<br>**MixParlay** / **System Parlay**                                                                                    |
+| comboType       |string| Specifies the information of parlay combo category.<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold                 |
+| homePoint       |decimal| Specifies the point spread of home team.                                                                                                                      |
+| awayPoint       |decimal| Specifies the point spread of away team.                                                                                                                      |
+| point           |decmial?| Specifies the point spread.                                                                                                                                   |
+| eSportGameId    |int| Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**. |
+| homeScore       |int?| Specifies the score of the home team.                                                                                                                         |
+| awayScore       |int?| Specifies the score of the away team.                                                                                                                         |
+| cashoutEnable   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
+| alreadyCashout  |bool| Specifies whether the ticket is cashed out or not.                                                                                                            |
+| cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
+| parlayData      |ParlayDataInfo| Specifies an array of parlay information.                                                                                                                     |
+| resettles       |ResettlesInfo| Specifies an array of resettle information.                                                                                                                   |
 
 #### **ParlayDataInfo**
 ```
@@ -125,6 +127,7 @@ Authorization: Bearer {JWT token}
 		"awayTeamId": int,
 		"awayTeamName": string,
 		"kickOffTime": DateTime,
+		"globalShowTime": DateTime,
 		"price": decimal,
 		"betType": int,
 		"betTypeName": string,
@@ -142,30 +145,31 @@ Authorization: Bearer {JWT token}
 ]
 ```
 
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|parlayId|long|Specifies the transaction number of Parlay.|
-|leagueId|int|Specifies the identifier of the league.|
-|leagueName|string|Specifies the name of the league.|
-|eventId|int|Specifies the identifier of the event.|
-|homeTeamId|int|Specifies the identifier of the home team.|
-|homeTeamName|string|Specifies the name of the home team.|
-|awayTeamId|int|Specifies the identifier of the away team.|
-|awayTeamName|string|Specifies the name of the away team.|
-|kickOffTime|datetime|Specifies the start time for the event.|
-|price|decimal|Specifies the price.|
-|betType|int|Specifies the type of the betting.|
-|betTypeName|string|Specifies the name of the betting.|
-|key|string|Specifies the key of the selection.|
-|keyName|string|Specifies the name of the selections key.|
-|sportType|int|Specifies the identifier of the sport.|
-|sportName|string|Specifies the name of the sport.|
-|homePoint|decimal|Specifies the point spread of home team.|
-|awayPoint|decimal|Specifies the point spread of away team.|
-|point|decimal?|Specifies the point spread.|
-|status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|Specifies the score of the home team. |
-|awayScore|int?|Specifies the score of the away team. |
+| Parameter      | Format | Description |
+|----------------| ------ | ------ |
+| parlayId       |long|Specifies the transaction number of Parlay.|
+| leagueId       |int|Specifies the identifier of the league.|
+| leagueName     |string|Specifies the name of the league.|
+| eventId        |int|Specifies the identifier of the event.|
+| homeTeamId     |int|Specifies the identifier of the home team.|
+| homeTeamName   |string|Specifies the name of the home team.|
+| awayTeamId     |int|Specifies the identifier of the away team.|
+| awayTeamName   |string|Specifies the name of the away team.|
+| kickOffTime    |datetime|Specifies the start time for the event.|
+| globalShowTime |datetime|Specifies the start time for the event.|
+| price          |decimal|Specifies the price.|
+| betType        |int|Specifies the type of the betting.|
+| betTypeName    |string|Specifies the name of the betting.|
+| key            |string|Specifies the key of the selection.|
+| keyName        |string|Specifies the name of the selections key.|
+| sportType      |int|Specifies the identifier of the sport.|
+| sportName      |string|Specifies the name of the sport.|
+| homePoint      |decimal|Specifies the point spread of home team.|
+| awayPoint      |decimal|Specifies the point spread of away team.|
+| point          |decimal?|Specifies the point spread.|
+| status         |string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
+| homeScore      |int?|Specifies the score of the home team. |
+| awayScore      |int?|Specifies the score of the away team. |
 
 #### **ResettlesInfo**
 ```
