@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.3
-* Added `/GetParlayTickets` input parmeter `language`,and added the response`comboTypeName` for display the parlay combo type name. 
+* Added `/GetParlayTickets` input parameter `language`,and added the response`comboTypeName` for displaying the parlay combo type name. 
 * Added `/GetBetDetails` response parameter `globalShowTime` for showing event time.
 
 ### v1.2
