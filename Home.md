@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.3
+* Added `/GetParlayTickets` input parmeter `language`,and added the response`comboTypeName` for display the parlay combo type name. 
+
 ### v1.2
 * Added 3 new API for Cashout`/GetCashoutPrice`、`/SellBack` & `/CheckSellingStatus`.
 * Added 3 new API for Result `/GetSportResults`、`/GetEventResults` & `/GetOutrightResults`.
@@ -26,6 +29,9 @@ The Odds Direct API is currently with the **v1** version.
 
 
 <details><summary>Version beta</summary>
+
+### beta.14
+* Added `/GetParlayTickets` input parmeter `language`,and added the response`comboTypeName` for display the parlay combo type name.
 
 ### beta.13
 * Added [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
