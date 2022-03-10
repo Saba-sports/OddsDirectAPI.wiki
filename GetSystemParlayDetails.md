@@ -1,4 +1,5 @@
 ﻿This API is to get System Parlay ticket details.
+* Only support query settlement parlay ticket.
 
 ## **Request**
 

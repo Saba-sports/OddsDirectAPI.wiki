@@ -8,14 +8,14 @@ X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ | ------ |
-|vendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
-|sportType|int| |Yes|Specifies the identifier of the sport.|
-|orid|int| |Yes|Specifies the identifier of the outright odds.|
-|price|decimal|8.2|Yes|Specifies the price.|
-|stake|int| |Yes|Specifies the stake amount of the bet.|
-|language|string| |--|Specific the language of the response context.|
+| Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                 |
+| ------ | ------ | ------ | ------ |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.<br> When connection timeout, please use this ID to use [/CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet) to confirm the status of the bet. Recommended to use a unique value. |
+|sportType|int| |Yes| Specifies the identifier of the sport.                                                                                                                                                                                                      |
+|orid|int| |Yes| Specifies the identifier of the outright odds.                                                                                                                                                                                              |
+|price|decimal|8.2|Yes| Specifies the price.                                                                                                                                                                                                                        |
+|stake|int| |Yes| Specifies the stake amount of the bet.                                                                                                                                                                                                      |
+|language|string| |--| Specific the language of the response context.                                                                                                                                                                                              |
 
 ## **Response**
 ```

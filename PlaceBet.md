@@ -8,18 +8,18 @@ X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ |------|
-|vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.|
-|sportType|int| |Yes| Specifies the identifier of the sport.|
-|marketId|int| |Yes| Specifies the identifier of the market.|
-|price|decimal|8.2|Yes| Specifies the price.|
-|point|decimal|8.2|Yes| Specifies the point spread.|
-|key|string|10|Yes| Specifies the key of the selection.|
-|stake|int| |Yes| Specifies the stake amount of the bet.|
-|oddsOption|int| |--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds|
-|oddsType|int| |--| Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds |
-|language|string| |--| Specifies the language of the response context.|
+| Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                 |
+| ------ | ------ | ------ | ------ |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.<br> When connection timeout, please use this ID to use [/CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet) to confirm the status of the bet. Recommended to use a unique value. |
+|sportType|int| |Yes| Specifies the identifier of the sport.                                                                                                                                                                                                      |
+|marketId|int| |Yes| Specifies the identifier of the market.                                                                                                                                                                                                     |
+|price|decimal|8.2|Yes| Specifies the price.                                                                                                                                                                                                                        |
+|point|decimal|8.2|Yes| Specifies the point spread.                                                                                                                                                                                                                 |
+|key|string|10|Yes| Specifies the key of the selection.                                                                                                                                                                                                         |
+|stake|int| |Yes| Specifies the stake amount of the bet.                                                                                                                                                                                                      |
+|oddsOption|int| |--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds                                                                                              |
+|oddsType|int| |--| Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds                                                                             |
+|language|string| |--| Specifies the language of the response context.                                                                                                                                                                                             |
 
 ## **Response**
 ```

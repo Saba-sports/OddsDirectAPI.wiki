@@ -43,13 +43,13 @@ Authorization: Bearer {JWT token}
 |betInfo|BetInfo|Yes|Specifies an array of bet information.|
 
 #### **BetInfo**
-| Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ | ------ |
-|vendorTransId|string|50|Yes|Specifies the transaction number of the vendor.|
-|priceOption|byte|byte|--|Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds|
-|tickets|Tickets Array| |Yes|Specifies an array of the ticket information.|
-|combos|Combos Array| |Yes|Specifies an array of combo information.|
-|language|string| |--|Specific the language of the response context.|
+| Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                  |
+| ------ | ------ | ------ | ------ |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.<br> When connection timeout, please use this ID to use [/CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet) to confirm the status of the bet. Recommended to use a unique value . |
+|priceOption|byte|byte|--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept any change odds                                                                                                                           |
+|tickets|Tickets Array| |Yes| Specifies an array of the ticket information.                                                                                                                                                                                                |
+|combos|Combos Array| |Yes| Specifies an array of combo information.                                                                                                                                                                                                     |
+|language|string| |--| Specific the language of the response context.                                                                                                                                                                                               |
 
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
