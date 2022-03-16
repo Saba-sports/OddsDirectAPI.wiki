@@ -22,9 +22,9 @@ Authorization: Bearer {JWT token}
     {
         "stake": decimal,
         "price": decimal,
-        "winPrice": decimal,
+        "settlementPrice": decimal,
         "settlementTime": DateTime, 
-        "settlementPrice": decimal
+        "SettlementAmount": decimal,
         "systemParlayDetails":[
         {
             "leagueId": int,
