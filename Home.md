@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.4
+* Added `/GetStreaming ` response parameter `StreamingUrlStreamer` for showing Streamer url.
+
 ### v1.3
 * Added `/GetParlayTickets` input parameter `language`,and added the response`comboTypeName` for displaying the parlay combo type name. 
 * Added `/GetBetDetails` response parameter `globalShowTime` for showing event time.
