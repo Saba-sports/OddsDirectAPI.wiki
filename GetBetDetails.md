@@ -63,7 +63,8 @@ Authorization: Bearer {JWT token}
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
         "parlayData": ParlayDataInfo[],
-        "resettles": ResettlesInfo[]
+        "resettles": ResettlesInfo[],
+        "resourceId": string
     }
 ]
 
@@ -113,7 +114,7 @@ Authorization: Bearer {JWT token}
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
 | parlayData      |ParlayDataInfo| Specifies an array of parlay information.                                                                                                                     |
 | resettles       |ResettlesInfo| Specifies an array of resettle information.                                                                                                                   |
-
+| resourceId       |string| Specifies the identifier of resource.                                                                                                                  |
 #### **ParlayDataInfo**
 ```
 [
@@ -140,7 +141,8 @@ Authorization: Bearer {JWT token}
 		"point": decimal?,
 		"status": string,
 		"homeScore": int?,
-		"awayScore": int?
+		"awayScore": int?,
+                "resourceId": string
 	}
 ]
 ```
@@ -170,6 +172,7 @@ Authorization: Bearer {JWT token}
 | status         |string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 | homeScore      |int?|Specifies the score of the home team. |
 | awayScore      |int?|Specifies the score of the away team. |
+| resourceId       |string| Specifies the identifier of resource. |                                                                                                               
 
 #### **ResettlesInfo**
 ```
