@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.5
+* Added `resourceId` parameter as response for `/GetBetDetails` API.
+
 ### v1.4
 * Added `/GetStreaming ` response parameter `StreamingUrlStreamer` for showing Streamer url.
 
