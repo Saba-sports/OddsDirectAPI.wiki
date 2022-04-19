@@ -25,6 +25,7 @@
 | ------ | ------ | ------ |
 | A001 | Unauthorized | login or refreshToken failed. |
 | A002 | Member not found | The system can not find the member information. |
+| A003 | Prohibited Visit | User can not visit. |
 | E001 | Internal Server Error | The server encountered an unexpected condition that prevented it from fulfilling the request. |
 | E002 | Invalid parameter input | The parameter input is invalid or not support. |
 | E003 | Invalid OData query attributes | The Odata query attributes are invalid or not support. |
@@ -66,4 +67,5 @@
 | B032 | Single Wallet Failed| The single wallet system execution failed.  |
 | B033 | Parlay Same Event| Parlay use same event.|
 | B034 | Single Wallet Cannot Accept Worse Odds| Single wallet is incapable of accepting worse odds.|
+| B035 | Disabled Parlay Event| The event can not parlay.|
 | UM99 | System is under maintenance | System is under maintenance.|
