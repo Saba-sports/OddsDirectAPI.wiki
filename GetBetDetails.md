@@ -114,7 +114,7 @@ Authorization: Bearer {JWT token}
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
 | parlayData      |ParlayDataInfo| Specifies an array of parlay information.                                                                                                                     |
 | resettles       |ResettlesInfo| Specifies an array of resettle information.                                                                                                                   |
-| resourceId       |string| X and Y value in Bet Type. Format: XX or XXYY. For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.                                                                                                                  |
+| resourceId       |string| X and Y value in Bet Type, Format: XX or XXYY.| For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.                                                                                                                  |
 #### **ParlayDataInfo**
 ```
 [
