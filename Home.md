@@ -14,6 +14,10 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.7
+* Added `eventId` in `/GetEventResult` `soccerDetail.specialData`
+* Added `deathSuddenPenaltySequence`, `isPenaltyHandicap`, `isPenaltyOverUnder` in `/GetEventResult` `soccerDetail`
+
 ### v1.6
 * Added **B036** error code as response for `/GetParlayTickets` API when parlay combination is non-valid.
 
