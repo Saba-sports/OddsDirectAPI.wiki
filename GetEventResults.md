@@ -157,7 +157,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |  
 |homeScore|string| Specifies the score of the session of the home team.|No| — |
 |awayScore|string| Specifies the score of the session of the away team.|No| — |
-|isRefund|string| Specifies whether the session is refunded.|No| — |
+|isRefund|bool| Specifies whether the session is refunded.|No| — |
 
 ### SoccerDetail 
 | Parameter | Format | Description | Queryable |  Query Example | 
@@ -171,6 +171,10 @@ Authorization: Bearer {JWT token}
 |penaltySequence|string|Specifies the penalty sequence. |No| — |
 |firstGoalMethod|string|Specifies the method of the first goal.<br>Shot, Header, Penalty, Free Kick, Own Goal, No Goal |No| — |
 |specialData|Object Array|Specifies the special information of the soccer event. |No| — |
+|deathSuddenPenaltySequence|string|Specifies the penalty sequence of death sudden. |No| — |
+|isPenaltyHandicap|bool|Specifies whether the event is Handicap of penalty shoot-out. |No| — |
+|isPenaltyOverUnder|bool|Specifies whether the event is Over-Under of penalty shoot-out. |No| — |
+
 
 [comment]: <> (|firstGoalScorerPlayer|string|Specifies the player who gets the first goal. |No| — |)
 #### SpecialData  
