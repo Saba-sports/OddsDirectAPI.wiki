@@ -178,6 +178,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |  
 |leagueId|int|Specifies the identifier of the league. |No| — |
 |leagueName|string|Specifies the name of the league. |No| — |
+|eventId|int|Specifies the identifier of the event. |No| — |
 |homeId|int|Specifies the identifier of the home team.|No| — |
 |homeName|string|Specifies the name of the home team.|No| — |
 |awayId|int|Specifies the identifier of the away team.|No| — |
