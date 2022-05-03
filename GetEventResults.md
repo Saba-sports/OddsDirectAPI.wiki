@@ -80,7 +80,7 @@ Authorization: Bearer {JWT token}
                             { 
                                 "leagueId": int, 
                                 "leagueName": string, 
-                                "eventId": bool,
+                                "eventId": int,
                                 "homeId": int, 
                                 "homeName": string, 
                                 "awayId": int, 
