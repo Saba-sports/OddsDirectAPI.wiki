@@ -11,8 +11,8 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|start|Datetime|Yes|Specifies the date from when. |
-|end|Datetime|Yes|Specifies the date end to when.<br>The date is up to 7 days.|
+|start|Datetime|Yes|Specifies the date from when.<br>The date time string format should be like: "2021-01-01T00:00:00" |
+|end|Datetime|Yes|Specifies the date end to when.<br>The date is up to 7 days.<br>The date time string format should be like: "2021-01-01T00:00:00"|
 |stickOption|int|--|Specifies which announcements to display. <br> 0 : display all (default)<br>1 : top special announcements <br>2 : normal announcements|
 |language|string|--|Specifies the language.<br>The default language is EN (English).|
 
