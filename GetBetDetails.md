@@ -12,8 +12,8 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-|start|DateTime|Yes|Specifies the date from when.<br>The date time string format should be like: "2021-01-01T00:00:00" |
-|end|DateTime|Yes|Specifies the date end to when.<br>The date time string format should be like: "2021-01-01T00:00:00"|
+|start|DateTime|Yes|Specifies the date from when.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
+|end|DateTime|Yes|Specifies the date end to when.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable|
 |isSettled|bool|Yes|Specifies whether the ticket is settled.|
 |language|string|Yes|Specifies the language.|
 
