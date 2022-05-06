@@ -12,8 +12,8 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
-| from | DateTime | Yes |Specific the start date of the data. (GMT+0) |
-| until | DateTime | Yes |Specific the end date of the data. (GMT+0) |
+| from | DateTime | Yes |Specific the start date of the data. (GMT+0)<br>The date time string format should be like: "2021-01-01T00:00:00" |
+| until | DateTime | Yes |Specific the end date of the data. (GMT+0)<br>The date time string format should be like: "2021-01-01T00:00:00" |
 | language | string | |Specific the language of the response context, default is "**en**".<br>Please refer to [Language Table](/Saba-sports/OddsDirectAPI/wiki/Language-Table).|
 | query | string | |Specific the query parameters for using odata query format.<br>Will query **soccer** as default.| 
 
