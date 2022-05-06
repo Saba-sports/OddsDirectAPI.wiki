@@ -11,8 +11,8 @@ Accept-Encoding: br, gzip, deflate(If Header is available)
 | Parameter | Description |
 | ------ | ------ |
 | query | Specific the query parameters for using odata query format |
-| from | Specific the start date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00" |
-| until | Specific the end date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00" |
+| from | Specific the start date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
+| until | Specific the end date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | language | Specific the language of the response content |
 | token | Get the JWT token through /login or /refreshToken |
 
