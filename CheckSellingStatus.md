@@ -1,4 +1,4 @@
-﻿This API is to get status of selling cashout ticket. After calling ```/SellBack```, wait 1 second before calling this API
+﻿This API is to get status of selling cashout ticket. After calling ```/SellBack```, wait 1 second before calling ```/CheckSellingStatus```
 
 ## Request
 ```http request
