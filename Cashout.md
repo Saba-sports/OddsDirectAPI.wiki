@@ -1,1 +1,1 @@
-﻿![Cashout Flow](/Saba-sports/OddsDirectAPI/blob/master/CashoutFlow.png?raw=true "Cashout Flow")
+﻿![Cashout Flow](/Saba-sports/OddsDirectAPI/blob/master/CashoutFlowV2.png?raw=true "Cashout Flow")
