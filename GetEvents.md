@@ -110,10 +110,10 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |homeId|int|Specifies the identifier of the home team.|Yes|$filter=homeId eq 17892|
 |homeName|string|Specifies the name of the home team.|Yes|$filter=contains(homename,'Field')|
-|homeIconUrl|string|Specifies the URL of the home team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_home.png |No|-|
+|homeIconUrl|string|Specifies the URL of the home team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_home.png <br>Please replace domain with the domain returned by homeIconUrl |No|-|
 |awayId|int|Specifies the identifier of the away team.|Yes|$filter=awayid eq 714227|
 |awayName|string|Specifies the name of the away team.|Yes|$filter=contains(awayname,'Lakers')|
-|awayIconUrl|string|Specifies the URL of the away team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_away.png|No|-|
+|awayIconUrl|string|Specifies the URL of the away team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_away.png <br>Please replace domain with the domain returned by awayIconUrl|No|-|
 
 #### **GameInfo**
 ```
