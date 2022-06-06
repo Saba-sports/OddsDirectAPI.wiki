@@ -1,4 +1,4 @@
-﻿Almost same as Login API.
+﻿Almost same as Login API, the token is valid for ten minutes﻿.
 
 ### Request
 ```http request
