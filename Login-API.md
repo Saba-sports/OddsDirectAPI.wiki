@@ -1,4 +1,4 @@
-Ｔhis API is for getting authorize token, and the token is valid for ten minutes﻿.
+This API is for getting authorize token, and the token is valid for ten minutes﻿.
 
 ### Request
 ```http request
