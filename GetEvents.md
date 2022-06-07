@@ -221,7 +221,7 @@ Authorization: Bearer {JWT token}
 |bestOfMap|int|Specifies how many maps will be use.|No|—|
 |isStartingSoon|bool|Specifies the competition is starting soon.|No|—|
 |moveBO3Down|bool|Specifies to display a flag in web page.|No|—|
-|overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|No|—|
+|overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string|Specifies the name of the league group.|No|—|
 |leagueGroupId|int|Specifies the identifier of the league group.|No|—|
 
