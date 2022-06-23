@@ -59,7 +59,7 @@ Authorization: Bearer {JWT token}
 |resourceId|string| X and Y value in Bet Type<br> Format: XX or XXYY.<br> for Example: Bet Type 9007 - Map 1 First to 5 Kills, The value of resourceId is 0105.|No|—|
 |category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |Yes|$filter=category eq 0|
 |sort|int|Specifies the ranking bet type.<br>when bet type=1,3,7,8 and have multiple point.|Yes|$filter=sort eq 1|
-|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay |Yes|$filter=combo ge 2|
+|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay<br>4,5 and so on |Yes|$filter=combo ge 2|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
 #### **SelectionInfo**
