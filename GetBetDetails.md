@@ -1,5 +1,5 @@
-﻿To get detailed tickets information in specific date and time include settled and unsettled tickets。
-* Only can get past 180 days tickets.
+﻿To get detailed tickets information in specific date and time include settled and unsettled tickets.
+* Only can get past 180 days tickets, but search range should be in 30 days
 
 ## **Request**
 ```http request
