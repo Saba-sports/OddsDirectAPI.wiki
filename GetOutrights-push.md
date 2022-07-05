@@ -64,7 +64,7 @@ data: {
 	"eventCode": string,
 	"lDisplayMode": int,
 	"eventDate": DateTime,
-	"eventStatus": string,
+	"outrightStatus": string,
 	"isTest": bool,
 	"leagueGroup": string,
 	"teams": Team[]
@@ -79,7 +79,7 @@ data: {
 |eventCode|string|Specifies the order of the event.|No|—|
 |lDisplayMode|int|Specifies the display mode of league.<br>0：All; <br>1：Olympic <br>2：World Cup<br> 3：Euro <br>4：Winter Olympic<br> 5：COPA America|No|—|
 |eventDate|DateTime|Specifies the date and time of the beginning of the event.|No|—|
-|eventStatus|string|Specifies the status of the event.<br>running/closed|No|—|
+|outrightStatus|string|Specifies the status of the event.<br>running/closed|No|—|
 |isTest|bool|Specifies whether the event is test.|No|—|
 |leagueGroup|string|Specifies the group of the league. (EN)|No|—|
 |teams|Teams|Specifies the information of outright teams.|No|—|
