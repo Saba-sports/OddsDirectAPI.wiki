@@ -69,4 +69,5 @@
 | B034 | Single Wallet Cannot Accept Worse Odds| Single wallet is incapable of accepting worse odds.|
 | B035 | Disabled Parlay Event| The event can not parlay.|
 | B036 | No Valid Parlay Combination| Parlay combination is non-valid.|
+| B037 | Duplicated Bet| Cannot Place Duplicated Bet in short time. |
 | UM99 | System is under maintenance | System is under maintenance.|
