@@ -80,4 +80,4 @@ data: {
 * If the user disconnects due to the network or other issue:
   * If using browser native javascript EventSource api, without closing the page, the browser will auto-reconnect and add Last-Event-Id in the header. Server will base on the Last-Event-Id and resend the missing data to client.
   * If using other languages or frameworks, need to create the reconnection mechanism and add Last-Event-Id into the header by themselves.
-  * If cannot find the Last-Event-Id, it will reset the connection by status ```3```, and the data is initial data, the front-end display should be re-rendered using the add data of the message.
+  * If cannot find the Last-Event-Id, it will reset the connection by status ```3```, and the data is initial data, the front-end display should be re-rendered using the ```add``` data of the message.
