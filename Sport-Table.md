@@ -44,6 +44,5 @@
 | 43 | E Sports |
 | 44 | Muay Thai |
 | 45 |BeachVolleyball |
-| 47 |Kabaddi |
 | 55 | Finance |
 | 99 | Other Sports |
