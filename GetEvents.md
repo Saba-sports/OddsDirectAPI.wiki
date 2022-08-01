@@ -135,7 +135,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed the time. It means the game is at a special time.<br>Only support for:<br>1: Soccer<br>2: Backetball<br>3: Football<br>4: Icehockey<br>9: Badminton<br>24: Handball<br>26: Rugby<br>43: E-Sports<br>47: Kabaddi|No|—|
+|livePeriod|byte|Specifies the current part of the game.<br>If the value is 0, the front end should not be displayed the time. It means the game is at a special time.<br>Only support for:<br>1: Soccer<br>2: Backetball<br>3: Football<br>4: Icehockey<br>9: Badminton<br>24: Handball<br>26: Rugby<br>43: E-Sports|No|—|
 |clockDirection|string|Specifies the clock direction. Two values are possible："inc"(counting starts from 0 to end game) and "dec"(counting starts from a specific value and goes down to 0)|No|—|
 |seconds|int|Specifies the current game time in seconds.|No|—|
 |isNeutral|bool|Specifies the game is neither hold in home nor away site.|No|—|
