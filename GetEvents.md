@@ -36,6 +36,7 @@ Authorization: Bearer {JWT token}
 	"sportName": string,
 	"leagueId": int,
 	"leagueName": string,
+        "leagueIconUrl": string,
 	"eventId": int,
 	"eventCode": string,
 	"eventStatus": string,
