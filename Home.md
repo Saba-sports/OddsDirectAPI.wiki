@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.9
+* Add `leagueIconUrl` to `GetEvents` response
+
 ### v1.8
 * Rename `eventStatus` to `outrightStatus` for `/GetOutrights` response.
 
