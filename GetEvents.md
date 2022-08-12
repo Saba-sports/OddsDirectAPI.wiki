@@ -69,6 +69,7 @@ Authorization: Bearer {JWT token}
 |sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'Soccer'|
 |leagueId|int |Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
 |leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
+|leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |eventCode|string|Specifies the order of the event.|No|—|
 |eventStatus|string|Specifies the status of the event.<br>running/closed/postponed/deleted|Yse|$filter=eventStatus eq 'running'|
