@@ -99,6 +99,9 @@ Authorization: Bearer {JWT token}
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|No|—|
 |beachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|No|—|
 |eSportInfo|ESportInfo|Specifies the information of the E-Sport.|No|—|
+|basketballInfo|BasketballInfo|Specifies the information of the Basketball.|No|—|
+|baseballInfo|BaseballInfo|Specifies the information of the Baseball.|No|—|
+|volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|No|—|
 
 #### **TeamInfo**
 ```
