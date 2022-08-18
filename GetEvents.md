@@ -61,10 +61,7 @@ Authorization: Bearer {JWT token}
 	"soccerInfo": SoccerInfo | null,
 	"tennisInfo": TennisInfo | null,
 	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
-	"eSportInfo": ESportInfo | null,
-        "basketballInfo": BasketballInfo | null,
-        "baseballInfo": BaseballInfo | null,
-        "volleyBallInfo": VolleyballInfo | null,
+	"eSportInfo": ESportInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -99,9 +96,6 @@ Authorization: Bearer {JWT token}
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|No|—|
 |beachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|No|—|
 |eSportInfo|ESportInfo|Specifies the information of the E-Sport.|No|—|
-|basketballInfo|BasketballInfo|Specifies the information of the Basketball.|No|—|
-|baseballInfo|BaseballInfo|Specifies the information of the Baseball.|No|—|
-|volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|No|—|
 
 #### **TeamInfo**
 ```
@@ -232,71 +226,6 @@ Authorization: Bearer {JWT token}
 |overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string|Specifies the name of the league group.|No|—|
 |leagueGroupId|int|Specifies the identifier of the league group.|No|—|
-#### **BasketballInfo**
-```
-{
-	"homeGameScore": int[],
-	"awayGameScore": int[],
-	"lastestLivePeriod":int,
-	"homeOverTimeScore": int,
-	"awayOverTimeScore": int
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Current Home Team Score|No|—|
-|awayGameScore|int[]|Current Away Team Score|No|—|
-|latestLivePeriod|int|Currrent Game Period|No|—|
-|homeOverTimeScore|int|Current Home Team OverTime Score|No|—|
-|awayOverTimeScore|int|Current Home Team OverTime Score|No|—|
-#### **BaseballInfo**
-```
-{
-	"homeGameScore": int[],
-	"awayGameScore": int[],
-	"homeOverTimeScore": int,
-	"awayOverTimeScore": int,
-	"baseHasRunner": bool[],
-        "currentInning": int,
-        "currentBattingTeam": int,
-        "currentOuts": int
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Current Home Team Score|No|—|
-|awayGameScore|int[]|Current Away Team Score|No|—|
-|latestLivePeriod|int|Currrent Game Period|No|—|
-|homeOverTimeScore|int|Current Home Team OverTime Score|No|—|
-|awayOverTimeScore|int|Current Away Team OverTime Score|No|—|
-|baseHasRunner|bool[]|All Bases Have Runner<br>First Base Has Runner With First Item And So On|No|—|
-|currentInning|int|Current Innings|No|—|
-|currentBattingTeam|int|Current Batting Team<br>1=Home Team，2=Away Team|No|—|
-|currentOuts|int|Current Outs|No|—|
-#### **VolleyballInfo**
-```
-{
-	"homeGameScore": int[],
-	"awayGameScore": int[],
-	"homePointScore":int,
-	"awayPointScore":int,
-	"currentServe":int, 
-	"homeCurrentPoint":int,
-	"awayCurrentPoint":int,
-	"playerInjury":int,
-        "lastestLivePeriod":int
-}
-```
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|homeGameScore|int[]|Current Home Team Score|No|—|
-|awayGameScore|int[]|Current Away Team Score|No|—|
-|homePointScore|int|Home Team Total Score|No|—|
-|awayPointScore|int|Away Team Total Score|No|—|
-|currentServe|int|Current Serve Team<br>1=Home Team，2=Away Team|No|—|
-|homeCurrentPoint|int|Home Team Score With Current Preiod|No|—|
-|awayCurrentPoint|int|Away Team Score With Current Preiod|No|—|
-|playerInjury|int|Team Member Has Injury<br> 0=None，1=Home Team，2=Away Team，3=Both|No|—|
-|latestLivePeriod|int|Current Period|No|—|
+
 ### **Market**
 please reference GetMarkets response
