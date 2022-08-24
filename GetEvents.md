@@ -257,9 +257,9 @@ Authorization: Bearer {JWT token}
 	"homeOverTimeScore": int,
 	"awayOverTimeScore": int,
 	"baseHasRunner": bool[],
-    "currentInning": int,
-    "currentBattingTeam": int,
-    "currentOuts": int
+        "currentInning": int,
+        "currentBattingTeam": int,
+        "currentOuts": int
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -284,7 +284,7 @@ Authorization: Bearer {JWT token}
 	"homeCurrentPoint":int,
 	"awayCurrentPoint":int,
 	"playerInjury":int,
-    "lastestLivePeriod":int
+        "lastestLivePeriod":int
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
