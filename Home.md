@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v2.0
-* Add `basketBallInfo`, `baseBallInfo`, `volleyBallInfo` to `GetEvents` 
+* Add `basketBallInfo`, `baseBallInfo`, `volleyBallInfo` to `GetEvents` response
 
 ### v1.9
 * Add `leagueIconUrl` to `GetEvents` response
