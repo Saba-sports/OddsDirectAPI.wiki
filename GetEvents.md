@@ -61,7 +61,10 @@ Authorization: Bearer {JWT token}
 	"soccerInfo": SoccerInfo | null,
 	"tennisInfo": TennisInfo | null,
 	"beachVolleyBallInfo": BeachVolleyBallInfo | null,
-	"eSportInfo": ESportInfo | null
+	"eSportInfo": ESportInfo | null,
+        "basketballInfo": BasketballInfo | null,
+        "baseballInfo": BaseballInfo | null,
+        "volleyBallInfo": VolleyballInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
