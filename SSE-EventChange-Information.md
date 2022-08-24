@@ -183,8 +183,8 @@
 
 #### **VolleyballInfo**
 
-| Name| Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
+| Name| Format | Description |
+| ------ | ------ | ------ |
 |homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
 |awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
 |homePointScore|int|Specifies Home Team Total Score|
