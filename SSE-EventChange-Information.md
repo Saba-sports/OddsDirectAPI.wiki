@@ -44,7 +44,40 @@
            isRain,
        },
        eSportInfo:{
-           isStartingSoon
+           bestOfMap,
+	   isStartingSoon,
+	   moveBO3Down,
+	   overTimeSession,
+	   leagueGroup,
+	   leagueGroupId
+       },
+       basketballInfo:{
+	   homeGameScore,
+	   awayGameScore,
+	   latestLivePeriod,
+	   homeOverTimeScore,
+	   awayOverTimeScore
+       },
+       baseballInfo:{
+           homeGameScore,
+	   awayGameScore,
+	   homeOverTimeScore,
+	   awayOverTimeScore,
+	   baseHasRunner,
+           currentInning,
+           currentBattingTeam,
+           currentOuts
+       },
+       volleyballInfo:{
+           homeGameScore,
+	   awayGameScore,
+	   homePointScore,
+	   awayPointScore,
+	   currentServe, 
+	   homeCurrentPoint,
+	   awayCurrentPoint,
+	   playerInjury,
+           lastestLivePeriod
        }
    }
 ]
@@ -63,7 +96,9 @@
 |tennisInfo|TennisInfo|Specifies the information of the tennis.|
 |beachVolleyBallInfo|BeachVolleyBallInfo|Specifies the information of the beach volleyball.|
 |eSportInfo|ESportInfo|Specifies the information of the E-Sport.|
-
+|basketballInfo|BasketballInfo|Specifies the information of the Basketball.|
+|baseballInfo|BaseballInfo|Specifies the information of the Baseball.|
+|volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|
 #### GameInfo
 
 | Name| Format | Description |
@@ -105,15 +140,57 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
-|awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|No|—|
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies which team is the current server.|No|—|
-|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
-|isRain|bool|Specifies whether the weather is raining. |No|—|
+|currentServe|int|Specifies which team is the current server.|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |
+|isRain|bool|Specifies whether the weather is raining. |
 
-#### ESportInfo
+#### **ESportInfo**
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|isStartingSoon|bool|Specifies the competition is starting soon.|No|—|
+|bestOfMap|int|Specifies how many maps will be use.|
+|isStartingSoon|bool|Specifies the competition is starting soon.|
+|moveBO3Down|bool|Specifies to display a flag in web page.|
+|overTimeSession|int|<p>Specifies the information of league.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others</p>|
+|leagueGroup|string|Specifies the name of the league group.|
+|leagueGroupId|int|Specifies the identifier of the league group.|
+#### **BasketballInfo**
+
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the current score of home team.|
+|awayGameScore|int[]|Specifies the current score of away team.|
+|latestLivePeriod|int|Specifies current period|
+|homeOverTimeScore|int|Specifies the current overtime score of home team.|
+|awayOverTimeScore|int|Specifies the current overtime score of away team.|
+
+#### **BaseballInfo**
+
+| Name| Format | Description |
+| ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the current score of home team.|
+|awayGameScore|int[]|Specifies the current score of away team.|
+|latestLivePeriod|int|Currrent Game Period|
+|homeOverTimeScore|int|Specifies the current overtime score of home team.|
+|awayOverTimeScore|int|Specifies the current overtime score of away team.|
+|baseHasRunner|bool[]|Specifies which base has runner.<br>First Item Indicates True If There's a Runner on First Base And So On|
+|currentInning|int|Specifies current inning number|
+|currentBattingTeam|int|Specifies Current Batting Team<br>1=Home，2=Away |
+|currentOuts|int|Specifies current outs in batting team|
+
+#### **VolleyballInfo**
+
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
+|homePointScore|int|Specifies Home Team Total Score|
+|awayPointScore|int|Specifies Away Team Total Score|
+|currentServe|int|Specifies which team is the current server.|
+|homeCurrentPoint|int|Specifies home team score in current period|
+|awayCurrentPoint|int|Specifies away team score in current period|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |
+|latestLivePeriod|int|Specifies current period|
