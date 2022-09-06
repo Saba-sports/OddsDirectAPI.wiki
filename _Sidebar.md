@@ -26,7 +26,7 @@
 - [GetSports](/Saba-sports/OddsDirectAPI/wiki/GetSports)
 - [GetSports_push](/Saba-sports/OddsDirectAPI/wiki/GetSports-push)
 - [GetLeagues](/Saba-sports/OddsDirectAPI/wiki/GetLeagues)
-- [GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/GetLeagues_push)
+- [GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/GetLeagues-push)
 - [GetEvents](/Saba-sports/OddsDirectAPI/wiki/GetEvents)
 - [GetEvents_push](/Saba-sports/OddsDirectAPI/wiki/GetEvents-push)
 - [GetMarkets](/Saba-sports/OddsDirectAPI/wiki/GetMarkets)
