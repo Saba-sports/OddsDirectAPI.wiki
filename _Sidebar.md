@@ -43,7 +43,7 @@
 - [(beta) GetSports](/Saba-sports/OddsDirectAPI/wiki/beta-GetSports)
 - [(beta) GetSports_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetSports-push)
 - [(beta) GetLeagues](/Saba-sports/OddsDirectAPI/wiki/beta-GetLeagues)
-- [(beta) GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetLeagues_push)
+- [(beta) GetLeagues_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetLeagues-push)
 - [(beta) GetEvents](/Saba-sports/OddsDirectAPI/wiki/beta-GetEvents)
 - [(beta) GetEvents_push](/Saba-sports/OddsDirectAPI/wiki/beta-GetEvents-push)
 - [(beta) GetMarkets](/Saba-sports/OddsDirectAPI/wiki/beta-GetMarkets)
