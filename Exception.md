@@ -33,7 +33,7 @@
 | E005 | Invalid Accept-Encoding | The encoding compression format is invalid. |
 | E006 | Unauthorized vendor | The vendor is unauthorized. |
 | E007 | Streaming Temporarily Closed| The streaming is temporarily closed. |
-| E008 | Invalid Operation| The Operation is invalid. |
+| E008 | Invalid Operation| The operation is invalid. |
 | B001 | Failed Execution | The system execution failed. |
 | B002 | Customer Not Deposited | The customer has no deposited.|
 | B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
