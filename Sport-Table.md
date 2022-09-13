@@ -45,4 +45,5 @@
 | 44 | Muay Thai |
 | 45 |BeachVolleyball |
 | 55 | Finance |
+| 56 | Lotto |
 | 99 | Other Sports |
