@@ -134,7 +134,7 @@
 |homePointScore|string|Specifies the Home’s point of current game.|No|—|
 |awayPointScore|string|Specifies the Away’s point of current game.|No|—|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies which team is current server.|No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |—|
 
 #### BeachVolleyBallInfo
 
@@ -143,7 +143,7 @@
 |homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
 |awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies which team is the current server.|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |—|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |
 |isRain|bool|Specifies whether the weather is raining. |
 
@@ -189,7 +189,7 @@
 |awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|
 |homePointScore|int|Specifies Home Team Total Score|
 |awayPointScore|int|Specifies Away Team Total Score|
-|currentServe|int|Specifies which team is the current server.|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |—|
 |homeCurrentPoint|int|Specifies home team score in current period|
 |awayCurrentPoint|int|Specifies away team score in current period|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |
