@@ -191,7 +191,7 @@ Authorization: Bearer {JWT token}
 |homePointScore|string|Specifies the Home’s point of current game.|No|—|
 |awayPointScore|string|Specifies the Away’s point of current game.|No|—|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies which team is current server.|No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
 
 #### **BeachVolleyBallInfo**
 ```
@@ -209,7 +209,7 @@ Authorization: Bearer {JWT token}
 |homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
 |awayGameScore|int[]|Specifies the number of the point in a set, the Away player got.|No|—|
 |currentSet|int|Specifies the current set.|No|—|
-|currentServe|int|Specifies which team is the current server.|No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
 |isRain|bool|Specifies whether the weather is raining. |No|—|
 
@@ -293,7 +293,7 @@ Authorization: Bearer {JWT token}
 |awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
 |homePointScore|int|Specifies Home Team Total Score|No|—|
 |awayPointScore|int|Specifies Away Team Total Score|No|—|
-|currentServe|int|Specifies which team is the current server.|No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
 |homeCurrentPoint|int|Specifies home team score in current period|No|—|
 |awayCurrentPoint|int|Specifies away team score in current period|No|—|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
