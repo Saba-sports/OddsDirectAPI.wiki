@@ -44,7 +44,7 @@
 | B002 | Customer Not Deposited | The customer has no deposited.|
 | B003 | Duplicated Transaction Id | The transaction ID of vendor is duplicated |
 | B004 | Invalidate Vendor Id | The vendor Id is invalidated. |
-| B005 | Event closed or Invalid market ID | The Invalid market Id or event is been closed.|
+| B005 | Event closed or Invalid market ID | The Invalid market Id or event is been closed.<br/> EX: Event Closed or Invalid Market ; Market ID xxxxxxxxxxx|
 | B006 | E-Sport Status Changed | [**E-Sport Only**] Event Status change between **In-Play** and **Starting Soon**.|
 | B007 | Score Changed | The score has been changed.|
 | B008 | Point Changed | The point has been changed.|
@@ -54,7 +54,7 @@
 | B012 | Odds Error | The odds is wrong. |
 | B013 | Stake Problem | The stake is over maximum bet or under minimum bet.|
 | B014 | Over Max Bet | The total bet for this event exceeds the maximum.|
-| B015 | Price Closed | The price is closed and the market is temporarily closed.|
+| B015 | Price Closed | The price is closed and the market is temporarily closed.<br/> EX: Market ID xxxxxxxxxxx : Close price|
 | B016 | Market Closed | The market is closed.|
 | B017 | Insufficient balance | Insufficient customer balance.|
 | B018 | Disabled Bet | The customer has some problems to bet. |
@@ -72,7 +72,7 @@
 | B030 | Parlay No Combo Available | Exceed Max Payout. Please reduce some of your parlay tickets to complete the bet. |
 | B031 | Parlay Exceeds MaxMarkets | Exceeds the parlay maximum (selection : 20). |
 | B032 | Single Wallet Failed| The single wallet system execution failed.  |
-| B033 | Parlay Same Event| Parlay use same event.|
+| B033 | Parlay Same Event| Parlay use same event.<br/> EX: Parlay Same Event ; MarketIds : xxxxxxxxxxx, xxxxxxxxxxx|
 | B034 | Single Wallet Cannot Accept Worse Odds| Single wallet is incapable of accepting worse odds.|
 | B035 | Disabled Parlay Event| The event can not parlay.|
 | B036 | No Valid Parlay Combination| Parlay combination is non-valid.|
