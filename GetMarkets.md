@@ -58,7 +58,7 @@ Authorization: Bearer {JWT token}
 |gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
 |resourceId|string| X and Y value in Bet Type<br> Format: XX or XXYY.<br> for Example: Bet Type 9007 - Map 1 First to 5 Kills, The value of resourceId is 0105.|No|—|
 |category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |Yes|$filter=category eq 0|
-|sort|int|Specifies the ranking bet type.<br>when bet type=1,3,7,8,701,704,705,401,402,219,220,3907,3908,3913 and have multiple point.|Yes|$filter=sort eq 1|
+|sort|int|Specifies the ranking bet type.<br>when bet type=1,3,7,8,219,220,401,402,701,704,705,3907,3908,3913 and have multiple point.|Yes|$filter=sort eq 1|
 |combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay<br>4,5 and so on |Yes|$filter=combo ge 2|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
