@@ -150,7 +150,7 @@ Authorization: Bearer {JWT token}
 |awayGameScore|string|Specifies the total game's score of the away team. <br>Only support for Tennis(5),Volleyball(6),Badminton(9),Squash(30),BeachVolleyball(45),SepakTakraw(48) |No| — |
 |sessionScores|Object Array|Specifies the score information for each session. |No| — |
 |overTimeScores|Object Array|Specifies the score information for over time session. |No| — |
-|gameStatus|string|Specifies the status of the game.<br>Running,Completed,Refund FT,Refund HT,Refund,Pending,Abandoned 1H,Abandoned 2H,Under Settlement,Result Pending |No| — |
+|gameStatus|string|Specifies the status of the game.<br>Running,Completed,Refund FT,Refund HT,Refund,Pending,Abandoned 1H,Abandoned 2H,Under Settlement,Result Pending<br>Only support following status string:<br>running<br>internal<br>completed<br>refundft<br>refundht<br>refund<br>postponed<br>abandoned1h<br>abandoned2h<br>resultpending<br>undersettlement |Yes| $filter=gameStatus eq 'refundft' |
 |winDetail|string|Specifies the detail of the winning method.<br>Only support for Muay Thai(44). |No| — |
 |eventTime|DateTime|Specifies the start time for the event. (time zone GMT+0) |No| — |
 |soccerDetail| SoccerDetail Array|Specifies the soccer detail information. |No| — |
