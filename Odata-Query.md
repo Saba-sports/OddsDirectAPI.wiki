@@ -23,3 +23,9 @@ The OData query format represents a composition of several standard and custom q
 | or | Logical or | $filter=sporttype eq 1 or sporttype eq 2|
 | and | Logical and | $filter=sporttype eq 1 and isparlay eq true|
 | contains | contain something | $filter=contains(leagueName,'NBA')|
+
+#### **Support odata functions**
+| Parameter | Description | Example |
+| ------ | ------ | ------ |
+| toupper | Convert string to its uppercase equivalent | $filter=contains(toupper(leagueName/en), toupper('nba'))<br>support for string type field, when apply to "name" field, must use "/" to switch language type |
+| tolower | Convert string to its lowercase equivalent | $filter=contains(tolower(leagueName/en), tolower('nba'))<br>support for string type field, when apply to "name" field, must use "/" to switch language type |
