@@ -27,5 +27,5 @@ The OData query format represents a composition of several standard and custom q
 #### **Support odata functions**
 | Parameter | Description | Example |
 | ------ | ------ | ------ |
-| toupper | Convert string to its uppercase equivalent | $filter=contains(toupper(leagueName/en), toupper('nba'))<br>support for string type field, when apply to "name" field, must use "/" to switch language type |
-| tolower | Convert string to its lowercase equivalent | $filter=contains(tolower(leagueName/en), tolower('nba'))<br>support for string type field, when apply to "name" field, must use "/" to switch language type |
+| toupper | Convert string to its uppercase equivalent | $filter=contains(toupper(leagueName/en), toupper('nba'))<br>support for string type field, If need to filter "name" filed, must use "/" to switch language type |
+| tolower | Convert string to its lowercase equivalent | $filter=contains(tolower(leagueName/en), tolower('nba'))<br>support for string type field, If need to filter "name" filed, must use "/" to switch language type |
