@@ -22,7 +22,7 @@ The OData query format represents a composition of several standard and custom q
 | in | in | $filter=sporttype in (1,2)|
 | or | Logical or | $filter=sporttype eq 1 or sporttype eq 2|
 | and | Logical and | $filter=sporttype eq 1 and isparlay eq true|
-| contains | contain something | $filter=contains(leagueName,'NBA')<br>When you want to filter specific keywords, you should use eq false. <br> e.g. $filter=contains(leaguename, 'NBA') eq false<br>If you need to filter the "name" field and the language type is different from ```language```, you can use "/" to switch the language type<br>e.g. $filter=contains(leaguename/en, 'NBA') eq false |
+| contains | contain something | 1. Basic usage: $filter=contains(leagueName,'NBA'), filter language type by ```?language```<br>2. When you want to filter specific keywords, you should use eq false. <br> e.g. $filter=contains(leaguename, 'NBA') eq false<br>3. If you need to filter the "name" field and the language type is different from ```?language```, you can use "/" to switch the language type<br>e.g. $filter=contains(leaguename/en, 'NBA') eq false |
 
 #### **Support odata functions**
 | Parameter | Description | Example |
