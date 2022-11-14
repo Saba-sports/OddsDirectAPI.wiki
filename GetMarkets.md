@@ -46,7 +46,7 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
+|sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1<br>Note: Use the eventid eq syntax to return all the markets of the eventid|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |betType|int|Specifies the type of the betting|Yes|$filter=bettype eq 128|
 |betTypeName|string|Specifies the name of the betting.|No|—|
