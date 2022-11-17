@@ -1,5 +1,5 @@
 ## Keep alive
-Means this user connected success, and will send ```KEEPALIVE``` every eight seconds, which means it is still connected.
+Means this user connected success, and will send ```KEEPALIVE``` every five seconds, which means it is still connected.
 
 ## Status Enumeration
 | status | message | Description | 
