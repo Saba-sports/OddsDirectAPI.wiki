@@ -23,7 +23,7 @@ The Odds Direct API is a way for our clients to build great user-experiences. Th
 * [PlaceParlayBet](/Saba-sports/OddsDirectAPI/wiki/PlaceParlayBet)
 * [PlaceOutrightBet](/Saba-sports/OddsDirectAPI/wiki/PlaceOutrightBet)
 * [CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet)       
-* [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetail)
+* [GetBetDetails](/Saba-sports/OddsDirectAPI/wiki/GetBetDetails)
 * [GetCashoutInfo](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfo)
 * [GetCashoutInfoByCustomer](/Saba-sports/OddsDirectAPI/wiki/GetCashoutInfoByCustomer)
 * [SellBack](/Saba-sports/OddsDirectAPI/wiki/SellBack)
