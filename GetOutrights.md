@@ -75,5 +75,5 @@ Authorization: Bearer {JWT token}
 |teamName|string|Specifies the name of the team.|No|—|
 |price|decimal|Specifies the odds price of this team. (DEC)|No|—|
 |maxBet|int|Specifies the maximum bet amount for this team.|No|—|
-|oddsStatus|string|Specifies the status of the odds.<br>running/closed|No|—|
+|oddsStatus|string|Specifies the status of the odds.<br>running/suspend/closePrice/closed/Completed|No|—|
 |isUpdate|bool|Specifies whether the odds be updated.|No|—|
