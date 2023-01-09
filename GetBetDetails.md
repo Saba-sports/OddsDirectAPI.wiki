@@ -62,7 +62,7 @@ Authorization: Bearer {JWT token}
         "cashoutEnable": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
-        "parlayData": ParlayDataInfo[],
+        "parlayInfo": ParlayInfo[],
         "resettles": ResettlesInfo[],
         "resourceId": string
     }
@@ -112,10 +112,10 @@ Authorization: Bearer {JWT token}
 | cashoutEnable   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
 | alreadyCashout  |bool| Specifies whether the ticket is cashed out or not.                                                                                                            |
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
-| parlayData      |ParlayDataInfo| Specifies an array of parlay information.                                                                                                                     |
+| parlayInfo      |parlayInfo| Specifies an array of parlay information.                                                                                                                     |
 | resettles       |ResettlesInfo| Specifies an array of resettle information.                                                                                                                   |
 | resourceId       |string| X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|
-#### **ParlayDataInfo**
+#### **parlayInfo**
 ```
 [
 	{
