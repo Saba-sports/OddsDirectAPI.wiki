@@ -192,3 +192,122 @@
         <td>Map 3 is ongoing</td>
     </tr>
 </table>
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>GameSession</th>
+        <th>LivePeriod</th>
+        <th>IsHT</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Football</td>
+        <td rowspan="6">3</td>
+        <td rowspan="6">4</td>
+        <td>0</td>
+        <td>true</td>
+        <td>H. Time</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>1Q</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>3Q</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>false</td>
+        <td>3Q</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>false</td>
+        <td>4Q</td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>GameSession</th>
+        <th>LivePeriod</th>
+        <th>IsHT</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Handball</td>
+        <td rowspan="6">24</td>
+        <td rowspan="6">2</td>
+        <td>0</td>
+        <td>true</td>
+        <td> H. Time </td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>1st Half</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>false</td>
+        <td>2nd Half</td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>GameSession</th>
+        <th>LivePeriod</th>
+        <th>IsHT</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Rugby</td>
+        <td rowspan="6">26</td>
+        <td rowspan="6">2</td>
+        <td>0</td>
+        <td>true</td>
+        <td>H. Time</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>false</td>
+        <td>1st Half</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>false</td>
+        <td>2nd Half</td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <th>Sports</th>
+        <th>SportType</th>
+        <th>GameSession</th>
+        <th>LivePeriod</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td rowspan="6">Ice Hockey</td>
+        <td rowspan="6">4</td>
+        <td rowspan="6">3</td>
+        <td>1</td>
+        <td>1Q </td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>2Q </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>3Q </td>
+    </tr>
+</table>
