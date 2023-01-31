@@ -283,7 +283,7 @@ Authorization: Bearer {JWT token}
 	"homeCurrentPoint":int,
 	"awayCurrentPoint":int,
 	"playerInjury":int,
-        "lastestLivePeriod":int
+        "latestLivePeriod":int
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
