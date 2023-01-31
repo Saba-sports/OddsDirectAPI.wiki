@@ -266,7 +266,6 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |homeGameScore|int[]|Specifies the current score of home team.|No|—|
 |awayGameScore|int[]|Specifies the current score of away team.|No|—|
-|latestLivePeriod|int|Currrent Game Period|No|—|
 |homeOverTimeScore|int|Specifies the current overtime score of home team.|No|—|
 |awayOverTimeScore|int|Specifies the current overtime score of away team.|No|—|
 |baseHasRunner|bool[]|Specifies which base has runner.<br>First Item Indicates True If There's a Runner on First Base And So On|No|—|
