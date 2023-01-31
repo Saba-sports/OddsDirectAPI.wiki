@@ -173,7 +173,6 @@
 | ------ | ------ | ------ |
 |homeGameScore|int[]|Specifies the current score of home team.|
 |awayGameScore|int[]|Specifies the current score of away team.|
-|latestLivePeriod|int|Currrent Game Period|
 |homeOverTimeScore|int|Specifies the current overtime score of home team.|
 |awayOverTimeScore|int|Specifies the current overtime score of away team.|
 |baseHasRunner|bool[]|Specifies which base has runner.<br>First Item Indicates True If There's a Runner on First Base And So On|
