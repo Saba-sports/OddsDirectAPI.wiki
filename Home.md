@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v2.1
-* Support Volleyball, BetType between `3900` ~ `3918`.
+* Support Volleyball, BetType between `3900` ~ `3918`
 
 ### v2.0
 * Add `basketBallInfo`, `baseBallInfo`, `volleyBallInfo` to `GetEvents` response
