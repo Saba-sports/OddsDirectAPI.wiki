@@ -1,3 +1,4 @@
+# bettype en
 | Bet Type ID | Bet Type Name | Key |
 | :------: | :------ | :------ |
 | 1 | Handicap | h : for home team  <br> a : for away team |
@@ -300,6 +301,25 @@
 | 1317 | Set x Correct Score |60: home 6-0 away<br>61 : home 6-1 away<br>62 : home 6-2 away<br>63 : home 6-3 away<br>64 : home 6-4 away<br>75 : home 7-5 away<br>76 : home 7-6 away<br>06 : home 0-6 away<br>16 : home 1-6 away<br>26 : home 2-6 away<br>36 : home 3-6 away<br>46 : home 4-6 away<br>57 : home 5-7 away<br>67 : home 6-7 away|
 | 1318 | Set x Total Game Odd/Even |o : for odd<br>e : for even|
 | 1324 | Set x Game y Winner |h : for home team <br>a : for away team |
+| 3900 | Correct Score (Volleyball)<br>波胆|5 set<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3 set <br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
+| 3901 | First Serve<br>先發球方|h : for home team <br>a : for away team|
+| 3902 | Highest Scoring Set Total|h : for Over<br>a : for Under|
+| 3903 | Set X Winner (Race to 15 Points)|h : for home team<br>a : for away team|
+| 3904 | Set X Points Handicap (Race to 15 Points)|h : for home team<br>a : for away team|
+| 3905 | Set X Total Points Over/Under (Race to 15 Points)|h : for Over<br>a : for Under|
+| 3906 | Set X Total Points Odd/Even|h : bet Odd<br>a : bet Even|
+| 3907 | Set X Home Over/Under|h : for Over<br>a : for Under|
+| 3908 | Set X Away Over/Under|h : for Over<br>a : for Under|
+| 3909 | Set X Point Y Winner|h : for home team<br>a : for away team|
+| 3910 | Set X Points Correct Score|25:0 – for 25-0<br>25:1 – for 25-1<br>:<br>:<br>25:23 – for 25-23<br>0:25 – for 0-25<br>1:25 – for 1-25<br>:<br>:<br>23:25 – for 23-25<br>aos – for other score|
+| 3911 | Set X Winning Margin|h2 - for home to win by 2 points<br>h3-4 – for home to win by  3 - 4 points<br>h5-7 – for home to win by 5 - 7 points<br>h8-11 – for home to win by 8 - 11 points<br>h12+ – for home to win by 12+ points<br>a2 – for awat to win by 2 points<br>a3-4 – for away to win by 3 - 4 points<br>a5-7 – for away to win by 5 - 7 points<br>a8-11 – for away to win by 8 - 11 points<br>a12+ – for away to win by 12+ points<br>|
+| 3912 | Set X Race To Y Points|h : for home team<br>a : for away team|
+| 3913 | Set X Winner & Total Points|ho : for home/over<br>hu : for home/under<br>ao : for away/over<br>au : for away/under|
+| 3914 | Will there be a 5th Set?|y : for yes<br>n : for no|
+| 3915 | Leading Team After Set X First Y Points Played (3 Way)|h : for home team<br>a : for away team <br>d : for draw |
+| 3916 | Leading Team After Set X First Y Points Played |h : for home team <br>a : for away team |
+| 3917 | Set X Points Correct Score (15 Points) |15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for other score|
+| 3918 | Set X Moneyline |h : for home team <br>a : for away team |
 | 9001 | Map X Moneyline | h : for home team <br>a : for away team |
 | 9002 | Map X Total Kills Handicap |h : for home team <br>a : for away team|
 | 9003 | Map X Total Kills Over/Under |o : for over  <br>u : for under |
