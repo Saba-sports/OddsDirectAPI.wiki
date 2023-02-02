@@ -1,4 +1,3 @@
-# bettype en
 | Bet Type ID | Bet Type Name | Key |
 | :------: | :------ | :------ |
 | 1 | Handicap | h : for home team  <br> a : for away team |
