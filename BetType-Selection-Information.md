@@ -106,6 +106,8 @@
 | 213 | 1H Home Team Player Sent Off |y : for yes<br>n : for no|
 | 214 | Away Team Player Sent Off |y : for yes<br>n : for no|
 | 215 | 1H Away Team Player Sent Off |y : for yes<br>n : for no|
+| 219 | Set X Points Handicap|h : for home team<br>a : for away team|
+| 220 | Set X Total Points Over/Under|o : for over<br>u : for under|
 | 221 |	Next 1 minute | 2 : goal yes <br> -2 : goal no <br>4 : corner yes  <br>-4 corner no  <br>8 : free-kick yes <br>-8 : free-kick no <br>16 : goal-kick yes <br>-16 : goal-kick no <br>32 : throw-in yes <br>-32 : throw-in no |
 | 222 | Next 5 minute | 2 : goal yes <br>-2 : goal no <br>4 : corner yes <br>-4 corner no <br>8 : free-kick yes <br>-8 : free-kick no <br>16 : goal-kick yes <br>-16 : goal-kick no <br>32 : throw-in yes <br>-32 : throw-in no <br>128 : penalty-yes |
 | 223 |	What will happen first in next 1 minute |1 : none <br>2 : goal yes <br>5 : corner yes <br>8 : free-kick <br>16 : goal-kick <br>32 : throw-in |
