@@ -109,7 +109,7 @@ Authorization: Bearer {JWT token}
 | eSportGameId    |int| Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**. |
 | homeScore       |int?| Specifies the score of the home team.                                                                                                                         |
 | awayScore       |int?| Specifies the score of the away team.                                                                                                                         |
-| cashoutEnable   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
+| cashoutEnabled   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
 | alreadyCashout  |bool| Specifies whether the ticket is cashed out or not.                                                                                                            |
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
 | parlayInfo      |parlayInfo| Specifies an array of parlay information.                                                                                                                     |
