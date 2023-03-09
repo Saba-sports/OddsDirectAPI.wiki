@@ -97,7 +97,7 @@ Authorization: Bearer {JWT token}
                         "isPenaltyHandicap": bool,
                         "isPenaltyOverUnder": bool
                     }, 
-                    "eSportDetail": { 
+                    "eSportMapDetail": { 
                         "maps": [ 
                             { 
                                 "map": int, 
@@ -154,7 +154,7 @@ Authorization: Bearer {JWT token}
 |winDetail|string|Specifies the detail of the winning method.<br>Only support for Muay Thai(44). |No| — |
 |eventTime|DateTime|Specifies the start time for the event. (time zone GMT+0) |No| — |
 |soccerDetail| SoccerDetail Array|Specifies the soccer detail information. |No| — |
-|eSportDetail| ESportDetail Array|Specifies the E-Sport detail information. |No| — |
+|eSportMapDetail| eSportMapDetail Array|Specifies the E-Sport detail information. |No| — |
 
 ### SessionScores / OverTimeScores 
 | Parameter | Format | Description | Queryable |  Query Example |
@@ -198,7 +198,7 @@ Authorization: Bearer {JWT token}
 |sort|int|Specifies the order of the special data.|No| — |
 |status|string|Specifies the status of the special data. <br>Running,Completed,Refund FT,Refund HT,Refund,Pending,Abandoned 1H,Abandoned 2H,Under Settlement,Result Pending |No| — |
 
-### ESportDetail 
+### eSportMapDetail
 | Parameter | Format | Description | Queryable |  Query Example | 
 | ------ | ------ | ------ | ------ | ------ |
 |maps|Object Array| Specifies the information of each maps.|No| — |
