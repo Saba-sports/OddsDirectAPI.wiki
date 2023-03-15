@@ -43,7 +43,9 @@
 | 42 | Wrestling |
 | 43 | E Sports |
 | 44 | Muay Thai |
-| 45 |BeachVolleyball |
+| 45 | BeachVolleyball |
+| 48 | Sepak Rakraw |
+| 53 | Chess |
 | 55 | Finance |
 | 56 | Lotto |
 | 99 | Other Sports |
