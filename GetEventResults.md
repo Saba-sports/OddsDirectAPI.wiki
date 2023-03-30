@@ -125,7 +125,7 @@ Authorization: Bearer {JWT token}
 |leagueId |int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 1|
 |leagueName |string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE' or $filter=contains(leaguename,'NBA')|
 |countryCode|string|Specifies the identifier of the country.|No| — |
-|eSportGroup|int?|Specifies the group of the eSport game.<br>Please refer to [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration) |No| — |
+|eSportGroup|int?|Specifies the information of league.<br/>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No| — |
 |gameSession|int|Specifies the total games of the event.|No| — |
 |isTest|bool|Specifies whether the event is test.|No| — |
 |events|Object Array|Specifies the event information.|No| — |
