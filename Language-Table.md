@@ -8,3 +8,4 @@
 |th | Thai |
 |vn | Vietnamese |
 |zhcn | New Chinese Simplified |
+|id | Bahasa Indonesia |
