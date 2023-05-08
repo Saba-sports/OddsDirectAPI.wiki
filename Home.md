@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v2.2
+* Support new language with Bahasa Indonesia. 
+
 ### v2.1
 * Support Volleyball, BetType between `3900` ~ `3918`
 
