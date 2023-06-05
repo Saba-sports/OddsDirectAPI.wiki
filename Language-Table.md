@@ -7,5 +7,5 @@
 |jp | Japanese |
 |th | Thai |
 |vn | Vietnamese |
-|zhcn | New Chinese Simplified |
 |id | Bahasa Indonesia |
+|zhcn | New Chinese Simplified |
