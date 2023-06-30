@@ -77,5 +77,5 @@
 | B036 | No Valid Parlay Combination| Parlay combination is non-valid.|
 | B037 | Duplicated Bet| Cannot Place Duplicated Bet in short time. |
 | B038 | Over Max Payout Per Event| The Payout for this event exceeds the maximum.|
-| B039 | Parlay odds lower than min odds| Parlay odds lower than min odds, and return <br/>please reference [AbnormalParlays](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet) in details representing which combination is less than min odds |
+| B039 | Parlay odds lower than min odds| Parlay odds lower than min odds, and return <br/>please reference [AbnormalParlays](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceParlayBet) in details representing which combination is less than min odds |
 | UM99 | System is under maintenance | System is under maintenance.|
