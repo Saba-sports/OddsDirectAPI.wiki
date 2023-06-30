@@ -173,3 +173,29 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
+
+#### **AbnormalParlays**
+```
+"details": {
+        "abnormalParlays": [
+            {
+                "comboType": string,
+                "abnormalMarketList": [
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    },
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    }
+                ]
+            }
+        ]
+    }
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|comboType|string|<p>Specifies the information of the parlay combo category.</p><p>please refer to **Parlay Combo Enumeration** below. </p>|
+|marketId|int|Specifies the identifier of the market. |
+|minOdds|decimal|Specifies the min odds limit to parlay in this market.|
