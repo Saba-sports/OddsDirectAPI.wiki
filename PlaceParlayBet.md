@@ -198,4 +198,4 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |comboType|string|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
 |marketId|int|Specifies the identifier of the market. |
-|minOdds|decimal|Specifies the min odds limit to parlay in this market.|
+|minOdds|decimal|specifies the parlay odd limits for this market.|
