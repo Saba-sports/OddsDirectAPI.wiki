@@ -6,9 +6,7 @@
   "errorCode": string,  
   "message": string,
   "details": {
-        "newOffer": {
            ....
-        }
     },
   "traceId": string
 }
