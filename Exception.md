@@ -49,6 +49,18 @@
 | B008 | Point Changed | The point has been changed.|
 | B009 | Point Expired | The point is expired. |
 | B010 | Odds Changed | The odds has been changed and return new offer.<br/>please reference [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) request parameters.|
+```
+{
+ 
+  "details": {
+           "newOffer":{
+                 ....
+        }
+    }
+}
+```
+| |  |  | 
+| ------ | ------ | ------ |
 | B011 | Odds Suspend | The odds is changing now.|
 | B012 | Odds Error | The odds is wrong. |
 | B013 | Stake Problem | The stake is over maximum bet or under minimum bet.|
@@ -77,5 +89,26 @@
 | B036 | No Valid Parlay Combination| Parlay combination is non-valid.|
 | B037 | Duplicated Bet| Cannot Place Duplicated Bet in short time. |
 | B038 | Over Max Payout Per Event| The Payout for this event exceeds the maximum.|
-| B039 | Parlay odds lower than min odds| Parlay odds lower than min odds, and return <br/>please reference [AbnormalParlays](/Saba-sports/OddsDirectAPI/wiki/PlaceParlayBet) in details representing which combination is less than min odds |
+| B039 | Parlay odds lower than min odds| Parlay odds lower than min odds, and return AbnormalParlays in details representing which combination is less than min odds, minOdds represents the parlay odd limits for this market.|
+```
+"details": {
+        "abnormalParlays": [
+            {
+                "comboType": string,
+                "abnormalMarketList": [
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    },
+                    {
+                        "marketId": int,
+                        "minOdds": decimal
+                    }
+                ]
+            }
+        ]
+    }
+```
+| |  |  | 
+| ------ | ------ | ------ |
 | UM99 | System is under maintenance | System is under maintenance.|
