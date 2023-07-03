@@ -111,4 +111,5 @@
 ```
 | |  |  | 
 | ------ | ------ | ------ |
+| B040 | Parlay combo max payout over limit.|
 | UM99 | System is under maintenance | System is under maintenance.|
