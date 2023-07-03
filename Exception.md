@@ -48,7 +48,17 @@
 | B007 | Score Changed | The score has been changed.|
 | B008 | Point Changed | The point has been changed.|
 | B009 | Point Expired | The point is expired. |
-| B010 | Odds Changed | The odds has been changed and return new offer. <br/>please reference [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) request parameters.|
+| B010 | Odds Changed | The odds has been changed and return new offer.|
+```
+{
+ 
+  "details": {
+           "newOffer":{
+                 <br/>please reference [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) request parameters.
+        }
+    }
+}
+```
 | B011 | Odds Suspend | The odds is changing now.|
 | B012 | Odds Error | The odds is wrong. |
 | B013 | Stake Problem | The stake is over maximum bet or under minimum bet.|
