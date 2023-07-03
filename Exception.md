@@ -59,6 +59,7 @@
     }
 }
 ```
+
 | B011 | Odds Suspend | The odds is changing now.|
 | B012 | Odds Error | The odds is wrong. |
 | B013 | Stake Problem | The stake is over maximum bet or under minimum bet.|
