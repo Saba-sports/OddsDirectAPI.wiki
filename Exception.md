@@ -111,5 +111,5 @@
 ```
 | |  |  | 
 | ------ | ------ | ------ |
-| B040 | Parlay combo max payout over limit.|
+| B040 | Parlay combo max payout over limit| This parlay combination has reached the payout limit.|
 | UM99 | System is under maintenance | System is under maintenance.|
