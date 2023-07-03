@@ -54,7 +54,7 @@
  
   "details": {
            "newOffer":{
-                 please reference [PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) request parameters.
+                 please reference[PlaceBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet),[PlaceOutrightBet](/Saba-sports/OddsDirectAPI_CN/wiki/PlaceOutrightBet) request parameters.
         }
     }
 }
