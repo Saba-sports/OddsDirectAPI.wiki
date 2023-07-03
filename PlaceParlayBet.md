@@ -173,29 +173,3 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
-
-#### **AbnormalParlays**
-```
-"details": {
-        "abnormalParlays": [
-            {
-                "comboType": string,
-                "abnormalMarketList": [
-                    {
-                        "marketId": int,
-                        "minOdds": decimal
-                    },
-                    {
-                        "marketId": int,
-                        "minOdds": decimal
-                    }
-                ]
-            }
-        ]
-    }
-```
-| Parameter | Format | Description |
-| ------ | ------ | ------ |
-|comboType|string|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
-|marketId|int|Specifies the identifier of the market. |
-|minOdds|decimal|specifies the parlay odd limits for this market.|
