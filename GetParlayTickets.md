@@ -136,6 +136,6 @@ Authorization: Bearer {JWT token}
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|MarketId|int|盘口ID|
-|MinOdds|decimal|赔率最小限制|
+|MarketId|int|Specifies the identifier of the market.|
+|MinOdds|decimal|Specifies Min odds Setting By Market.|
 
