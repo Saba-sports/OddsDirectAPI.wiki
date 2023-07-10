@@ -128,7 +128,8 @@ Authorization: Bearer {JWT token}
         "comboType": string,
         "stake": int,
         "betCount": int,
-        "maxBet": decimal
+        "maxBet": decimal,
+        "abnormalMarketList": ParlayAbnormalMarket[]
     }
 ]
 ```
@@ -139,6 +140,7 @@ Authorization: Bearer {JWT token}
 |stake|int|Specifies the stake amount of the bet.|
 |betCount|int|Specifies the betting stake count. |
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
+|abnormalMarketList|ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds, Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
 
 #### **PriceInfo**
 ```
@@ -173,3 +175,8 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
+#### **ParlayAbnormalMarket**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|MarketId|int|Specifies the identifier of the market.|
+|MinOdds|decimal|Specifies Min odds Setting By Market.|
