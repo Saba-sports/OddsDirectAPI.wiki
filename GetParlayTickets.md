@@ -59,14 +59,16 @@ Authorization: Bearer {JWT token}
             "price": double,
             "betCount": int,
             "minBet": decimal,
-            "maxBet": decimal
+            "maxBet": decimal,
+            "abnormalMarketList": ParlayAbnormalMarket[]
         },
         {
             "comboType": string,
             "price": double,
             "betCount": int,
             "minBet": decimal,
-            "maxBet": decimal
+            "maxBet": decimal,
+            "abnormalMarketList": ParlayAbnormalMarket[]
         }
     ],
     "priceInfo": [
@@ -115,7 +117,7 @@ Authorization: Bearer {JWT token}
 | betCount      |int| Specifies the betting stake count.                                                                     |
 | maxBet        |decimal| Specifies the maximum bet amount for the market.                                                       |
 | minBet        |decimal| Specifies the minimum bet amount for the market.                                                       |
-
+| abnormalMarketList        |ParlayAbnormalMarket[]|赔率小于串关最小限制赔率列表，僅用於Exception:Parlay odds lower than min odds，请参阅[Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception) |
 #### **PriceInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
@@ -131,3 +133,9 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
+#### **ParlayAbnormalMarket**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|MarketId|int|盘口ID|
+|MinOdds|decimal|赔率最小限制|
+
