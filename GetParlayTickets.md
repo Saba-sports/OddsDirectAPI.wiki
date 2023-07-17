@@ -117,7 +117,7 @@ Authorization: Bearer {JWT token}
 | betCount      |int| Specifies the betting stake count.                                                                     |
 | maxBet        |decimal| Specifies the maximum bet amount for the market.                                                       |
 | minBet        |decimal| Specifies the minimum bet amount for the market.                                                       |
-| abnormalMarketList        |ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds, Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
+| abnormalMarketList        |ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds(B039), Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
 #### **PriceInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
@@ -136,6 +136,6 @@ Authorization: Bearer {JWT token}
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|MarketId|int|Specifies the identifier of the market.|
-|MinOdds|decimal|Specifies Min odds Setting By Market.|
+|marketId|int|Specifies the identifier of the market.|
+|minOdds|decimal|Specifies Min odds Setting By Market.|
 
