@@ -140,7 +140,7 @@ Authorization: Bearer {JWT token}
 |stake|int|Specifies the stake amount of the bet.|
 |betCount|int|Specifies the betting stake count. |
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
-|abnormalMarketList|ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds, Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
+|abnormalMarketList|ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds(B039), Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
 
 #### **PriceInfo**
 ```
