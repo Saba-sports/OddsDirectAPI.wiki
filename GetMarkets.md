@@ -54,8 +54,8 @@ Authorization: Bearer {JWT token}
 |maxBet|decimal|Specifies the maximum bet amount for the market.|No|—|
 |isLive|bool|Specifies whether the game is live.|Yes|$filter=islive eq true|
 |marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|Yes|$filter=marketStatus eq 'running'|
-|gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9100 |No|—|
-|gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077|No|—|
+|gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9142 |No|—|
+|gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077, 9089|No|—|
 |resourceId|string| X and Y value in Bet Type<br> Format: XX or XXYY.<br> for Example: Bet Type 9007 - Map 1 First to 5 Kills, The value of resourceId is 0105.|No|—|
 |category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-19: E-Sports Map 1-9 |Yes|$filter=category eq 0|
 |sort|int|Specifies the ranking betType.<br>when betType= 1,3,7,8,219,220,401,402,475,476,477,478,486,487,701,704,705,3907,3908,3913 has multiple point, and only sportType = 43(E-sports) sort should be 0.|Yes|$filter=sort eq 1|
