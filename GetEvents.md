@@ -11,7 +11,7 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Description |
 | ------ | ------ |
-| query | Specific the query parameters for using odata query format.<br>default return top 50, use $skip command when  should need after data，please refer to [Odata-Query](/Saba-sports/OddsDirectAPI_CN/wiki/Odata-Query) |
+| query | Specific the query parameters for using odata query format.<br>default return top 50, use $skip command when should need other data，please refer to [Odata-Query](/Saba-sports/OddsDirectAPI_CN/wiki/Odata-Query) |
 | from | Specific the start date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | until | Specific the end date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | language | Specific the language of the response context |
