@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.14
+* `GetMarkets` & `GetMarkets Push` add `showCategory` support `3-1 Corners` & `3-2 Bookings`
+
 ### v1.13
 * Support New ESport BetTypes, BetType between `9089` ~ `9042`
 
