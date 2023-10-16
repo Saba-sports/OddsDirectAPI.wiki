@@ -40,3 +40,7 @@
 | 178     | Brawl Stars                  |
 | 207     | Naraka: Bladepoint           |
 | 208     | Counter-Strike 2             |
+| 209     | Street Fighter               |
+| 210     | Tekken                       |
+| 211     | Quake                        |
+| 212.    | Halo                         |
