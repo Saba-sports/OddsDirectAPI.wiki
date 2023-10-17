@@ -3,7 +3,6 @@ This API is used to check user balance.
 ## **Request**
 ```http request
 GET /betting/{version}/GetBalance
-Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
