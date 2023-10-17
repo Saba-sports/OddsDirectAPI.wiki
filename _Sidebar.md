@@ -120,6 +120,11 @@
 
 ### UserInfo
 
+<details open><summary>v2</summary>
+
+- [GetBalance](/Saba-sports/OddsDirectAPI/wiki/GetBalance)
+</details>
+
 <details open><summary>v1</summary>
 
 - [CheckUserBalance](/Saba-sports/OddsDirectAPI/wiki/CheckUserBalance)
