@@ -302,7 +302,7 @@
 | 1324 | Set x Game y Winner |h : for home team <br>a : for away team |
 | 3900 | Correct Score (Volleyball)|5 set<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3 set <br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
 | 3901 | First Serve|h : for home team <br>a : for away team|
-| 3902 | Highest Scoring Set Total|o : for Over<br>o : for Under|
+| 3902 | Highest Scoring Set Total|o : for Over<br>u : for Under|
 | 3903 | Set X Winner (Race to 15 Points)|h : for home team<br>a : for away team|
 | 3904 | Set X Points Handicap (Race to 15 Points)|h : for home team<br>a : for away team|
 | 3905 | Set X Total Points Over/Under (Race to 15 Points)|o : for Over<br>u : for Under|
