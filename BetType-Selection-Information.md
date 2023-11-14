@@ -300,8 +300,8 @@
 | 1317 | Set x Correct Score |60: home 6-0 away<br>61 : home 6-1 away<br>62 : home 6-2 away<br>63 : home 6-3 away<br>64 : home 6-4 away<br>75 : home 7-5 away<br>76 : home 7-6 away<br>06 : home 0-6 away<br>16 : home 1-6 away<br>26 : home 2-6 away<br>36 : home 3-6 away<br>46 : home 4-6 away<br>57 : home 5-7 away<br>67 : home 6-7 away|
 | 1318 | Set x Total Game Odd/Even |o : for odd<br>e : for even|
 | 1324 | Set x Game y Winner |h : for home team <br>a : for away team |
-| 3900 | Correct Score (Volleyball)<br>波胆|5 set<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3 set <br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
-| 3901 | First Serve<br>先發球方|h : for home team <br>a : for away team|
+| 3900 | Correct Score (Volleyball)|5 set<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3 set <br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
+| 3901 | First Serve|h : for home team <br>a : for away team|
 | 3902 | Highest Scoring Set Total|o : for Over<br>o : for Under|
 | 3903 | Set X Winner (Race to 15 Points)|h : for home team<br>a : for away team|
 | 3904 | Set X Points Handicap (Race to 15 Points)|h : for home team<br>a : for away team|
