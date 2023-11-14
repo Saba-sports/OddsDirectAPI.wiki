@@ -302,13 +302,13 @@
 | 1324 | Set x Game y Winner |h : for home team <br>a : for away team |
 | 3900 | Correct Score (Volleyball)<br>波胆|5 set<br>3:1 – for 3-1<br>3:2 – for 3-2<br>0:3 – for 0-3<br>2:3 – for 2-3<br>3 set <br>2:0 – for 2-0<br>2:1 – for 2-1<br>0:2 – for 0-2<br>1:2 – for 1-2|
 | 3901 | First Serve<br>先發球方|h : for home team <br>a : for away team|
-| 3902 | Highest Scoring Set Total|h : for Over<br>a : for Under|
+| 3902 | Highest Scoring Set Total|o : for Over<br>o : for Under|
 | 3903 | Set X Winner (Race to 15 Points)|h : for home team<br>a : for away team|
 | 3904 | Set X Points Handicap (Race to 15 Points)|h : for home team<br>a : for away team|
-| 3905 | Set X Total Points Over/Under (Race to 15 Points)|h : for Over<br>a : for Under|
-| 3906 | Set X Total Points Odd/Even|h : bet Odd<br>a : bet Even|
-| 3907 | Set X Home Over/Under|h : for Over<br>a : for Under|
-| 3908 | Set X Away Over/Under|h : for Over<br>a : for Under|
+| 3905 | Set X Total Points Over/Under (Race to 15 Points)|o : for Over<br>u : for Under|
+| 3906 | Set X Total Points Odd/Even|o : bet Odd<br>e : bet Even|
+| 3907 | Set X Home Over/Under|o : for Over<br>u : for Under|
+| 3908 | Set X Away Over/Under|o : for Over<br>u : for Under|
 | 3909 | Set X Point Y Winner|h : for home team<br>a : for away team|
 | 3910 | Set X Points Correct Score|25:0 – for 25-0<br>25:1 – for 25-1<br>:<br>:<br>25:23 – for 25-23<br>0:25 – for 0-25<br>1:25 – for 1-25<br>:<br>:<br>23:25 – for 23-25<br>aos – for other score|
 | 3911 | Set X Winning Margin|h2 - for home to win by 2 points<br>h3-4 – for home to win by  3 - 4 points<br>h5-7 – for home to win by 5 - 7 points<br>h8-11 – for home to win by 8 - 11 points<br>h12+ – for home to win by 12+ points<br>a2 – for awat to win by 2 points<br>a3-4 – for away to win by 3 - 4 points<br>a5-7 – for away to win by 5 - 7 points<br>a8-11 – for away to win by 8 - 11 points<br>a12+ – for away to win by 12+ points<br>|
