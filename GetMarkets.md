@@ -51,7 +51,7 @@ Authorization: Bearer {JWT token}
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
 |betType|int|Specifies the type of the betting|Yes|$filter=bettype eq 128|
 |betTypeName|string|Specifies the name of the betting.|No|—|
-|marketId|int|Specifies the identifier of the market.|Yes|$filter=marketed eq 274175476|
+|marketId|int|Specifies the identifier of the market.|Yes|$filter=marketId eq 274175476|
 |maxBet|decimal|Specifies the maximum bet amount for the market.|No|—|
 |isLive|bool|Specifies whether the game is live.|Yes|$filter=islive eq true|
 |marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|Yes|$filter=marketStatus eq 'running'|
