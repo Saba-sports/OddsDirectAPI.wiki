@@ -276,6 +276,7 @@
 | 646 | Match Handicap & Total | ho : Home team handicap & Over <br>hu : Home team handicap & under <br>ao : Away team handicap & Over <br>au : Away team handicap & Under |
 | 647 | Ending Game | 0:0 : The last digit of the home&away team's score is 0 <br> 0:1 : The last digit of the home team's score is 0, away is 1 <br> 0:2 : The last digit of the home team's score is 0, away is 2 <br> : <br> : <br> 9:8 : The last digit of the home team's score is 9, away is 8 <br> 9:9 : The last digit of the home team's score is 9, away is 9|
 | 648 | 1H Ending Game | 0:0 : The last digit of the home&away team's score is 0 <br> 0:1 : The last digit of the home team's score is 0, away is 1 <br> 0:2 : The last digit of the home team's score is 0, away is 2 <br> : <br> : <br> 9:8 : The last digit of the home team's score is 9, away is 8 <br> 9:9 : The last digit of the home team's score is 9, away is 9|
+| 649 | 2H Ending Game | 0:0 : The last digit of the home&away team's score is 0 <br> 0:1 : The last digit of the home team's score is 0, away is 1 <br> 0:2 : The last digit of the home team's score is 0, away is 2 <br> : <br> : <br> 9:8 : The last digit of the home team's score is 9, away is 8 <br> 9:9 : The last digit of the home team's score is 9, away is 9|
 | 701 | Match Handicap |h : for home team <br>a : for away team|
 | 702 | Match Number of Games |o : for over  <br>u : for under|
 | 703 | Match Correct Score | 0-2 : 0 – 2 <br>1-2 : 1 – 2 <br>2-0 : 2 – 0 <br>2-1 : 2 – 1|
