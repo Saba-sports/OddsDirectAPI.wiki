@@ -23,7 +23,8 @@ Authorization: Bearer {JWT token}
     "teamName": string,
     "price": decimal,
     "maxBet": decimal,
-    "minBet": decimal
+    "minBet": decimal,
+    "payoutRate": decimal
 }
 ```
 | Parameter | Format | Description |
@@ -36,3 +37,4 @@ Authorization: Bearer {JWT token}
 |price|decimal|Specifies the odds price of this team. (DEC)|
 |maxBet|decimal|Specifies the maximum bet amount for this team.|
 |minBet|decimal|Specifies the minimum bet amount for this team.|
+|Payoutrate|decimal|Specifies the Maximum payable rate. |
