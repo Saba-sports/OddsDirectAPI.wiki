@@ -69,7 +69,8 @@ Authorization: Bearer {JWT token}
             "betCount": int,
             "minBet": decimal,
             "maxBet": decimal,
-            "abnormalMarketList": ParlayAbnormalMarket[]
+            "abnormalMarketList": ParlayAbnormalMarket[],
+            "payoutRate": decimal
         }
     ],
     "priceInfo": [
