@@ -50,4 +50,4 @@ Authorization: Bearer {JWT token}
 |MinBet|decimal|Specifies the minimum bet amount for the market.|
 |LiveHomeScore|int|Specifies the current score of the home team.|
 |LiveAwayScore|int|Specifies the current score of the away team.|
-|Payoutrate|decimal|Specifies the Maximum payable rate. |
+|PayoutRate|decimal|Specifies the Maximum payable rate. |
