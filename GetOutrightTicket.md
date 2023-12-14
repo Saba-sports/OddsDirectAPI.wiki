@@ -37,4 +37,4 @@ Authorization: Bearer {JWT token}
 |price|decimal|Specifies the odds price of this team. (DEC)|
 |maxBet|decimal|Specifies the maximum bet amount for this team.|
 |minBet|decimal|Specifies the minimum bet amount for this team.|
-|Payoutrate|decimal|Specifies the Maximum payable rate. |
+|PayoutRate|decimal|Specifies the Maximum payable rate. |
