@@ -120,6 +120,8 @@ Authorization: Bearer {JWT token}
 | maxBet        |decimal| Specifies the maximum bet amount for the market.                                                       |
 | minBet        |decimal| Specifies the minimum bet amount for the market.                                                       |
 | abnormalMarketList        |ParlayAbnormalMarket[]|Specifies For Exception:Parlay odds lower than min odds(B039), Please refer to [Exception](/Saba-sports/OddsDirectAPI_CN/wiki/Exception). |
+|PayoutRate|decimal|Specifies the Maximum payable rate. |
+
 #### **PriceInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
@@ -135,7 +137,6 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
-|PayoutRate|decimal|Specifies the Maximum payable rate. |
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
