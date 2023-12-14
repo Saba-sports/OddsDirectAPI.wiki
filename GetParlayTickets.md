@@ -60,7 +60,8 @@ Authorization: Bearer {JWT token}
             "betCount": int,
             "minBet": decimal,
             "maxBet": decimal,
-            "abnormalMarketList": ParlayAbnormalMarket[]
+            "abnormalMarketList": ParlayAbnormalMarket[],
+            "payoutRate": decimal
         },
         {
             "comboType": string,
@@ -133,6 +134,7 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
+|Payoutrate|decimal|Specifies the Maximum payable rate. |
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
