@@ -29,4 +29,4 @@ Authorization: Bearer {JWT token}
 |currentPrice|decimal|Specifies the current price of betting.|
 |stake|decimal|Specifies the stake amount of the bet.|
 |betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknown (need to call **/CheckPlaceBet** to confirm the status)|
-|ticketStatus|string|Specifies the initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting/null (null means getting OddsChange when polling [/PlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet)的时候拿到OddsChange))|
+|ticketStatus|string|Specifies the initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting/null (null means getting OddsChange when polling [/PlaceBet]( /Saba-sports/OddsDirectAPI_CN/wiki/PlaceBet))|
