@@ -27,6 +27,7 @@ Authorization: Bearer {JWT token}
         "leagueId": int?,
         "leagueName": string,
         "eventId": int,
+        "parentId": int,
         "homeTeamId": int,
         "homeTeamName": string,
         "awayTeamId": int,
@@ -77,6 +78,7 @@ Authorization: Bearer {JWT token}
 | leagueId        |int?| Specifies the identifier of the league.                                                                                                                       |
 | leagueName      |string| Specifies the name of the league.                                                                                                                             |
 | eventId         |int| Specifies the identifier of the event.                                                                                                                        |
+| parentId        |int| Specifies the identifier of the event parent.                                                                                                                        |
 | homeTeamId      |int| Specifies the identifier of the home team.                                                                                                                    |
 | homeTeamName    |string| Specifies the name of the home team.                                                                                                                          |
 | awayTeamId      |int| Specifies the identifier of the away team.                                                                                                                    |
