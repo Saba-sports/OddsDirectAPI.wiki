@@ -26,15 +26,15 @@ Authorization: Bearer {JWT token}
         "operatorId": string,
         "leagueId": int?,
         "leagueName": string,
-        "leagueLogoUrl": string,
+        "leagueIconUrl": string,
         "eventId": int,
         "parentId": int,
         "homeTeamId": int,
         "homeTeamName": string,
-        "homeLogoUrl": string,
+        "homeIconUrl": string,
         "awayTeamId": int,
         "awayTeamName": string,
-        "awayLogoUrl": string,
+        "awayIconUrl": string,
         "kickOffTime": DateTime,
         "globalShowTime": DateTime,
         "sportType": int,
@@ -80,15 +80,15 @@ Authorization: Bearer {JWT token}
 | operatorId      |string| Specifies the identifier of the operator.                                                                                                                     |
 | leagueId        |int?| Specifies the identifier of the league.                                                                                                                       |
 | leagueName      |string| Specifies the name of the league.                                                                                                                             |
-| leagueLogoUrl   |string| Specifies the Url of the league icon.                                                                                                                             |
+| leagueIconUrl   |string| Specifies the URL of the league image.<br/>If the image not found, please change to use default url.<br/{domain}/LeagueImg/league_flag.png<br/>Please replace domain with the domain returned by leagueIconUrl                                                                                                                             |
 | eventId         |int| Specifies the identifier of the event.                                                                                                                        |
 | parentId        |int| Specifies the identifier of the event parent.                                                                                                                        |
 | homeTeamId      |int| Specifies the identifier of the home team.                                                                                                                    |
-| homeTeamName    |string| Specifies the name of the home team.                                                                                                                          |
-| homeLogoUrl     |string| Specifies the Url of the home Icon.                                                                                                                          |
+| homeTeamName    |string| Specifies the URL of the home team image.<br/>If the image not found, please change to use default url.<br/>{domain}/TeamImg/team_flag_home.png<br>Please replace domain with the domain returned by homeIconUrl                                                                                                                          |
+| homeIconUrl     |string| Specifies the Url of the home Icon.                                                                                                                          |
 | awayTeamId      |int| Specifies the identifier of the away team.                                                                                                                    |
 | awayTeamName    |string| Specifies the name of the away team.                                                                                                                          |
-| awayLogoUrl     |string| Specifies the Url of the away Icon.                                                                                                                          |
+| awayIconUrl     |string| Specifies the URL of the away team image.<br/>If the image not found, please change to use default url.<br/>{domain}/TeamImg/team_flag_away.png<br>Please replace domain with the domain returned by awayIconUrl                                                                                                                          |
 | kickOffTime     |dateTime| Specifies the start time for the event of system. (time zone **GMT+0**)                                                                                       |
 | globalShowTime  |dateTime| Specifies the start time for the event. (time zone **GMT+0**)                                                                                                                      |
 | sportType       |int?| Specifies the identifier of the sport.                                                                                                                        |
@@ -130,14 +130,14 @@ Authorization: Bearer {JWT token}
 		"parlayId": long,
 		"leagueId": int,
 		"leagueName": string,
-                "leagueLogoUrl": string,
+                "leagueIconUrl": string,
 		"eventId": int,
 		"homeTeamId": int,
 		"homeTeamName": string,
-                "homeLogoUrl": string,
+                "homeIconUrl": string,
 		"awayTeamId": int,
 		"awayTeamName": string,
-                "awayLogoUrl": string,
+                "awayIconUrl": string,
 		"kickOffTime": DateTime,
 		"globalShowTime": DateTime,
 		"price": decimal,
@@ -163,14 +163,14 @@ Authorization: Bearer {JWT token}
 | parlayId       |long|Specifies the transaction number of Parlay.|
 | leagueId       |int|Specifies the identifier of the league.|
 | leagueName     |string|Specifies the name of the league.|
-| leagueLogoUrl     |string|Specifies the url of the league icon.|
+| leagueIconUrl     |string|Specifies the URL of the league image.<br/>If the image not found, please change to use default url.<br/{domain}/LeagueImg/league_flag.png<br/>Please replace domain with the domain returned by leagueIconUrl|
 | eventId        |int|Specifies the identifier of the event.|
 | homeTeamId     |int|Specifies the identifier of the home team.|
 | homeTeamName   |string|Specifies the name of the home team.|
-| homeLogoUrl   |string|Specifies the url of the home icon.|
+| homeLogoUrl   |string|Specifies the URL of the home team image.<br/>If the image not found, please change to use default url.<br/>{domain}/TeamImg/team_flag_home.png<br>Please replace domain with the domain returned by homeIconUrl  |
 | awayTeamId     |int|Specifies the identifier of the away team.|
 | awayTeamName   |string|Specifies the name of the away team.|
-| awayLogoUrl   |string|Specifies the url of the away icon.|
+| awayIconUrl   |string| Specifies the URL of the away team image.<br/>If the image not found, please change to use default url.<br/>{domain}/TeamImg/team_flag_away.png<br>Please replace domain with the domain returned by awayIconUrl   |
 | kickOffTime    |datetime|Specifies the start time for the event.|
 | globalShowTime |datetime|Specifies the start time for the event.|
 | price          |decimal|Specifies the price.|
