@@ -33,6 +33,7 @@ Authorization: Bearer {JWT token}
     "sportName": string, 
     "liveGameCount":int,
     "gameCount": int,
+    "liveParlayGame": int,
     "parlayGame": int,
     "outrightGame": int
 } 
@@ -43,5 +44,6 @@ Authorization: Bearer {JWT token}
 |sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'Soccer'|
 |liveGameCount|int|Specifies the number of the live events.|Yes|$filter=liveGameCount gt 0|
 |gameCount|int|Specifies the number of the non-live events.|No|—|
-|parlayGame|int|Specifies the number of the parlay’s events.|No|—|
+|liveParlayGame|int|Specifies the number of the live parlay’s events.|No|—|
+|parlayGame|int|Specifies the number of the non-live parlay’s events.|No|—|
 |outrightGame|int|Specifies the number of the outright’s events.|No|—|
