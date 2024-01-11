@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.15
+* `GetSports` & `GetSports Push` add `liveParlayGame` and adjust `parlayGame` calculation
+
 ### v1.14
 * `GetMarkets` & `GetMarkets Push` add `showCategory` support `3-1 Corners` & `3-2 Bookings`
 
