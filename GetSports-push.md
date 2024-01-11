@@ -61,6 +61,7 @@ data: {
 |sportType|int|Specifies the identifier of the sport.| 
 |liveGameCount|int|Specifies the number of the live events.|
 |gameCount|int|Specifies the number of the non-live events.|
-|parlayGame|int|Specifies the number of the parlay’s events.|
+|liveParlayGame|int|Specifies the number of the live parlay’s events.|
+|parlayGame|int|Specifies the number of the non-live parlay’s events.|
 |outrightGame|int|Specifies the number of the outright’s events.|
 
