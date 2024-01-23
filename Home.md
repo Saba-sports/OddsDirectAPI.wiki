@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.16
+* `CheckUserBalance` add `B041` error code for not support single wallet
+
 ### v1.15
 * `GetSports` & `GetSports Push` add `liveParlayGame` and adjust `parlayGame` calculation
 
