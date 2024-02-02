@@ -297,5 +297,57 @@ Authorization: Bearer {JWT token}
 |awayCurrentPoint|int|Specifies away team score in current period|No|—|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
 |latestLivePeriod|int|Specifies current period|No|—|
+#### **TableTennisInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+        "homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"homeSetScore":int,
+	"awaySetScore":int,
+        "isRain":bool,
+        "playerInjury":int,
+        "CurrentSet":int,
+	"currentServe":int 
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|homeCurrentPoint|int|Specifies home team score in current period|No|—|
+|awayCurrentPoint|int|Specifies away team score in current period|No|—|
+|homeSetScore|int|Specifies how many sets does home team get.|No|—|
+|awaySetScore|int|Specifies how many sets does away team get.|No|—|
+|isRain|bool|Specifies whether the weather is raining. |No|—|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
+|CurrentSet|int|Specifies the current set. |No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
+#### **BadmintonInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+        "homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"homeSetScore":int,
+	"awaySetScore":int,
+        "playerInjury":int,
+        "CurrentSet":int,
+	"currentServe":int 
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|homeCurrentPoint|int|Specifies home team score in current period|No|—|
+|awayCurrentPoint|int|Specifies away team score in current period|No|—|
+|homeSetScore|int|Specifies how many sets does home team get.|No|—|
+|awaySetScore|int|Specifies how many sets does away team get.|No|—|
+|playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
+|CurrentSet|int|Specifies the current set. |No|—|
+|currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
 ### **Market**
 please reference GetMarkets response
