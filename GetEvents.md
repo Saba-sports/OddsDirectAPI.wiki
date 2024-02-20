@@ -64,7 +64,10 @@ Authorization: Bearer {JWT token}
 	"eSportInfo": ESportInfo | null,
         "basketballInfo": BasketballInfo | null,
         "baseballInfo": BaseballInfo | null,
-        "volleyBallInfo": VolleyballInfo | null
+        "volleyballInfo": VolleyballInfo | null,
+        "footballInfo": FootballInfo | null,
+        "tableTennisInfo": TableTennisInfo | null,
+        "tadmintonInfo": BadmintonInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -102,7 +105,9 @@ Authorization: Bearer {JWT token}
 |basketballInfo|BasketballInfo|Specifies the information of the Basketball.|No|—|
 |baseballInfo|BaseballInfo|Specifies the information of the Baseball.|No|—|
 |volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|No|—|
-
+|footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
+|tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
+|badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
 #### **TeamInfo**
 ```
 {
@@ -297,6 +302,25 @@ Authorization: Bearer {JWT token}
 |awayCurrentPoint|int|Specifies away team score in current period|No|—|
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
 |latestLivePeriod|int|Specifies current period|No|—|
+#### **FootballInfo**
+```
+{
+	"homeGameScore": int[],
+	"awayGameScore": int[],
+	"homeCurrentPoint":int,
+	"awayCurrentPoint":int,
+	"homeOverTimeScore":int, 
+	"awayOverTimeScore":int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homeGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|awayGameScore|int[]|Specifies the number of the point in a set, the Home player got.|No|—|
+|homeCurrentPoint|int|Specifies home team score in current period|No|—|
+|awayCurrentPoint|int|Specifies away team score in current period|No|—|
+|homeOverTimeScore|int|Specifies home team score in overtime period|No|—|
+|awayOverTimeScore|int|Specifies away team score in overtime period|No|—|
 #### **TableTennisInfo**
 ```
 {
