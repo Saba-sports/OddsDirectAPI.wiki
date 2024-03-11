@@ -110,8 +110,7 @@ Authorization: Bearer {JWT token}
 | excluding       |string| Specifies the special rules of the game.<br>Only when **key = aos** **and** **betType =413/414/405/644/2707**                                                 |
 | isLucky         |bool| Specifies whether the parlay is lucky parlay.                                                                                                                 |
 | parlayType      |string| Specifier the category of the parlay.<br>**MixParlay** / **System Parlay**                                                                                    |
-| comboType       |string| Specifies the information of parlay combo category.<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold   
-Fold and Folds : if only generate one bet than Fold else Folds.  eg 4-Fold(1 bet) / 4-Folds (5 Bets)                         |
+| comboType       |string| Specifies the information of parlay combo category.<br>Doubles/Treble/Trebles/Trixie/Yankee/Canadian/Heinz/SuperHeinz/Goliath/4-Fold~100-Fold <br>Fold and Folds : if only generate one bet than Fold else Folds.  eg 4-Fold(1 bet) / 4-Folds (5 Bets) |
 | homePoint       |decimal| Specifies the point spread of home team.                                                                                                                      |
 | awayPoint       |decimal| Specifies the point spread of away team.                                                                                                                      |
 | point           |decmial?| Specifies the point spread.                                                                                                                                   |
