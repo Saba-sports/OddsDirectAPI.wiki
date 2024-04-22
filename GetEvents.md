@@ -236,7 +236,7 @@ Authorization: Bearer {JWT token}
 |moveBO3Down|bool| Specifies to display a flag in web page.                                                                                |No|—|
 |overTimeSession|int| <p>Specifies the information of games.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 5 → LOL:Wild Rift ; 99 → Others</p> |Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string| Specifies the name of the league group.                                                                                 |No|—|
-|leagueGroupId|int| Specifies the identifier of the league group.                                                                           |No|—|
+|leagueGroupId|int| Specifies the identifier of the league group.                                                                           |Yes|$filter=leagueGroupId eq 208 <br>[參考 E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)|
 #### **BasketballInfo**
 ```
 {
