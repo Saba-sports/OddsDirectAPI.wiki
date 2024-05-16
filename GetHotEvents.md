@@ -82,8 +82,8 @@ please reference GetEvents response
 ```
 | Name| Format | Description |
 | ------ | ------ | ------ |
-|key|string|Specifies Bet type selections key.|
-|keyName|string|Specifies the name of the selections key.|
+|key|string|Specifies Bet choice key.|
+|keyName|string|Specifies the name of the bet choice key.|
 |point|decimal?|Specifies the point spread.|
 |point2|decimal?|Specifies the point spread 2. <br>Only for bet type=646;<br> point=HDP, point2=OU|
 |oddsPrice|OddsPriceInfo|Specifies the information of odds.|
