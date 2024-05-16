@@ -48,7 +48,7 @@ please reference GetEvents response
         "showCategory": string,
 	"sort": int,
 	"combo": int,
-	"betChoice": BetChoiceInfo
+	"selections": SelectionInfo[]
 }
 ```
 | Name| Format | Description |
