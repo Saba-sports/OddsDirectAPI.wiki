@@ -68,25 +68,27 @@ please reference GetEvents response
 |showCategory|string|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3-1: Corners <br>3-2: Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-40: E-Sports Map 1~30 <br>41: Ending Game|
 |sort|int|Specifies the ranking betType.<br>when betType= 1,3,7,8,219,220,401,402,475,476,477,478,486,487,701,704,705,3907,3908,3913 has multiple point, and only sportType = 43(E-sports) sort should be 0.|
 |combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay<br>4,5 and so on |
-|betChoice|BetChoiceInfo|Specifies the information of hot bet choice.|
+|selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
-#### **BetChoiceInfo**
+#### **SelectionInfo**
 ```
-{
-    "key": string,
-    "keyName": string,
-    "point": decimal?,
-    "point2": decimal?,
-    "oddsPrice": OddsPriceInfo
-}
+[
+	{
+	    "key": string,
+	    "keyName": string,
+	    "point": decimal?,
+	    "point2": decimal?,
+	    "oddsPrice": OddsPriceInfo
+	}
+]
 ```
-| Name| Format | Description |
-| ------ | ------ | ------ |
-|key|string|Specifies Bet choice key.|
-|keyName|string|Specifies the name of the bet choice key.|
-|point|decimal?|Specifies the point spread.|
-|point2|decimal?|Specifies the point spread 2. <br>Only for bet type=646;<br> point=HDP, point2=OU|
-|oddsPrice|OddsPriceInfo|Specifies the information of odds.|
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|key|string|Specifies Bet type selections key.|No|—|
+|keyName|string|Specifies the name of the selections key.|No|—|
+|point|decimal?|Specifies the point spread.|No|—|
+|point2|decimal?|Specifies the point spread 2. <br>Only for bet type=646;<br> point=HDP, point2=OU|No|—|
+|oddsPrice|OddsPriceInfo|Specifies the information of odds.|No|—|
 
 ##### **OddsPriceInfo**
 ```
