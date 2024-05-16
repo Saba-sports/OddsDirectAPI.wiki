@@ -51,23 +51,23 @@ please reference GetEvents response
 	"selections": SelectionInfo[]
 }
 ```
-| Name| Format | Description |
-| ------ | ------ | ------ |
-|sportType|int|Specifies the identifier of the sport.|
-|eventId|int|Specifies the identifier of the event.|
-|betType|int|Specifies the type of the betting|
-|betTypeName|string|Specifies the name of the betting.|
-|marketId|int|Specifies the identifier of the market.|
-|maxBet|decimal|Specifies the maximum bet amount for the market.|
-|isLive|bool|Specifies whether the game is live.|
-|marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|
-|gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9142 |
-|gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077, 9089|
-|resourceId|string| X and Y value in Bet Type<br> Format: XX or XXYY.<br> for Example: Bet Type 9007 - Map 1 First to 5 Kills, The value of resourceId is 0105.|
-|category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-40: E-Sports Map 1~30 <br>41: Ending Game|
-|showCategory|string|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3-1: Corners <br>3-2: Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-40: E-Sports Map 1~30 <br>41: Ending Game|
-|sort|int|Specifies the ranking betType.<br>when betType= 1,3,7,8,219,220,401,402,475,476,477,478,486,487,701,704,705,3907,3908,3913 has multiple point, and only sportType = 43(E-sports) sort should be 0.|
-|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay<br>4,5 and so on |
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|sportType|int|Specifies the identifier of the sport.|No|—|
+|eventId|int|Specifies the identifier of the event.|No|—|
+|betType|int|Specifies the type of the betting|No|—|
+|betTypeName|string|Specifies the name of the betting.|No|—|
+|marketId|int|Specifies the identifier of the market.|No|—|
+|maxBet|decimal|Specifies the maximum bet amount for the market.|No|—|
+|isLive|bool|Specifies whether the game is live.|No|—|
+|marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|No|—|
+|gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9142 |No|—|
+|gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077, 9089|No|—|
+|resourceId|string| X and Y value in Bet Type<br> Format: XX or XXYY.<br> for Example: Bet Type 9007 - Map 1 First to 5 Kills, The value of resourceId is 0105.|No|—|
+|category|int|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3: Corners /Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-40: E-Sports Map 1~30 <br>41: Ending Game|No|—|
+|showCategory|string|Specifies the category of bet choices.<br>0: None <br>1: FullTime <br>2: Half <br>3-1: Corners <br>3-2: Bookings <br>4: Intervals <br>5: Specials <br>6: Players <br>7: FastMarket <br>8: Quarter <br>9: ExtraTime <br>10: Penalty <br>11-40: E-Sports Map 1~30 <br>41: Ending Game|No|—|
+|sort|int|Specifies the ranking betType.<br>when betType= 1,3,7,8,219,220,401,402,475,476,477,478,486,487,701,704,705,3907,3908,3913 has multiple point, and only sportType = 43(E-sports) sort should be 0.|No|—|
+|combo|int|Specifies the minimum selections of the market when placing parlay.<br>0 : means the market didn’t support parlay <br>2 : need select at least 2 selections when placing parlay<br>3 : need to select at least 3 selections when placing parlay<br>4,5 and so on |No|—|
 |selections|SelectionInfo[]|Specifies the information of bet choices.|No|—|
 
 #### **SelectionInfo**
@@ -101,11 +101,11 @@ please reference GetEvents response
 	"americanPrice": decimal
 }
 ```
-| Name| Format | Description |
-| ------ | ------ | ------ |
-|parlayPrice|decimal|Specifies the price of parlay price.|
-|malayPrice|decimal|Specifies the price of Malay odds type|
-|hongKongPrice|decimal|Specifies the price of Hong Kong odds type.|
-|decimalPrice|decimal|Specifies the price of Decimal odds type.|
-|indoPrice|decimal|Specifies the price of Indo odds type.|
-|americanPrice|decimal|Specifies the price of American odds type.|
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|parlayPrice|decimal|Specifies the price of parlay price.|No|—|
+|malayPrice|decimal|Specifies the price of Malay odds type|No|—|
+|hongKongPrice|decimal|Specifies the price of Hong Kong odds type.|No|—|
+|decimalPrice|decimal|Specifies the price of Decimal odds type.|No|—|
+|indoPrice|decimal|Specifies the price of Indo odds type.|No|—|
+|americanPrice|decimal|Specifies the price of American odds type.|No|—|
