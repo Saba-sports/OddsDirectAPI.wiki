@@ -28,6 +28,16 @@ Authorization: Bearer {JWT token}
 {
 	"sportType": int,
 	"eventId": int,
+	"leagueId": int,
+	"leagueName": string,
+	"leagueIconUrl": string,
+	"homeId": int,
+	"awayId": int,
+	"homeName": string,
+	"awayName": string,
+	"homeIconUrl": string,
+	"awayIconUrl": string,
+	"globalShowTime": DateTime,
 	"betType": int,
 	"betTypeName": string,
 	"marketId": int,
@@ -48,6 +58,16 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1<br>Note: Use the eventid eq syntax to return all the markets of the eventid|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
+|leagueId|int |Specifies the identifier of the league.|No|-|
+|leagueName|string|Specifies the name of the league.|No|-|
+|leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
+|homeId|int|Specifies the identifier of the home team.|No|-|
+|awayId|int|Specifies the identifier of the away team.|No|-|
+|homeName|string|Specifies the name of the home team.|No|-|
+|awayName|string|Specifies the name of the away team.|No|-|
+|homeIconUrl|string|Specifies the URL of the home team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_home.png <br>Please replace domain with the domain returned by homeIconUrl |No|-|
+|awayIconUrl|string|Specifies the URL of the away team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_away.png <br>Please replace domain with the domain returned by awayIconUrl|No|-|
+|globalShowTime|DateTime|Specifies the start time for the event. (time zone **GMT+0**)|No|—|
 |betType|int|Specifies the type of the betting|Yes|$filter=bettype eq 128|
 |betTypeName|string|Specifies the name of the betting.|No|—|
 |marketId|int|Specifies the identifier of the market.|Yes|$filter=marketId eq 274175476|
