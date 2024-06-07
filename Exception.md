@@ -54,25 +54,7 @@
 | B013       | Stake Problem | The stake is over maximum bet or under minimum bet.                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | B014       | Over Max Bet | The total bet for this event exceeds the maximum.                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | B015       | Price Closed | The price is closed and the market is temporarily closed.<br/> EX: Market ID xxxxxxxxxxx : Close price                                                                                                                                                                                                                                                                                                                                                                                              |
-| B016       | Market Closed <br/> EX: `{
-    "statusCode": 400,
-    "errorCode": "B016",
-    "message": "Market closed",
-    "details": {
-        "sportType": 2,
-        "MarketID": 694967935,
-        "isDecimalType": false,
-        "point": 0,
-        "betType": 0,
-        "oddsType": 0,
-        "price": 0,
-        "maxBet": 0,
-        "minBet": 0,
-        "liveHomeScore": 0,
-        "liveAwayScore": 0
-    },
-    "traceId": "3e271a609281671cc7100e767d97fbb8"
-}` | The market is closed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| B016       | Market Closed <br/> EX: `{"statusCode":400,"errorCode":"B016","message":"Market closed","details":{"sportType":2,"MarketID":694967935,"isDecimalType":false,"point":0,"betType":0,"oddsType":0,"price":0,"maxBet":0,"minBet":0,"liveHomeScore":0,"liveAwayScore":0},"traceId":"3e271a609281671cc7100e767d97fbb8"}` | The market is closed.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | B017       | Insufficient balance | Insufficient customer balance.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | B018       | Disabled Bet | The customer has some problems to bet.                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | B019       | Transaction Id Not Found | The system can not find the transaction Id.                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
