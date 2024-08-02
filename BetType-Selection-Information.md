@@ -492,6 +492,18 @@
 | 9431 | Away 1st Inns Fall of Wicket X | o : for over <br>u : for under|
 | 9432 | Home 2nd Inns Fall of Wicket X | o : for over <br>u : for under|
 | 9433 | Away 2nd Inns Fall of Wicket X | o : for over <br>u : for under|
+| 9440 | Most Fours | h : for home team <br>a : for away team <br>d : draw|
+| 9441 | Most Sixs | h : for home team <br>a : for away team <br>d : draw|
+| 9448 | Match Run Outs | o : for over <br>u : for under|
+| 9451 | Match Dot Balls | o : for over <br>u : for under|
+| 9456 | Home 1st Inns Fours | o : for over <br>u : for under|
+| 9457 | Away 1st Inns Fours | o : for over <br>u : for under|
+| 9458 | Home 2st Inns Fours | o : for over <br>u : for under|
+| 9459 | Away 1st Inns Fours | o : for over <br>u : for under|
+| 9462 | Home 1st Inns Sixes | o : for over <br>u : for under|
+| 9463 | Away 1st Inns Sixes | o : for over <br>u : for under|
+| 9464 | Home 2st Inns Sixes | o : for over <br>u : for under|
+| 9465 | Away 2st Inns Sixes | o : for odd <br>e : for even|
 | 9490 | Home Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9491 | Away Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9496 | Home Inns Runs OE | o : for odd <br>e : for even|
@@ -518,6 +530,7 @@
 | 9517 | Away 1st Inns Fall of Wicket X OE | o : for odd <br>e : for even|
 | 9518 | Home 2nd Inns Fall of Wicket X OE | o : for odd <br>e : for even|
 | 9519 | Away 2nd Inns Fall of Wicket X OE | o : for odd <br>e : for even|
+| 9529 | Match Run Outs OE | o : for odd <br>e : for even|
 | 9538 | 1X2 (Back & Lay) | 1b : home back<br>xb : draw back<br>2b : away back<br>1l : home lay <br>xl : draw lay <br>2l : away lay|
 | 9539 | Match Winner (Back & Lay) | hb : home back<br>hl : home lay <br>ab : away back<br>al : away lay|
 | 9540 |Super Over Winner (Back & Lay) | hb : home back<br>hl : home lay <br>ab : away back<br>al : away lay|
