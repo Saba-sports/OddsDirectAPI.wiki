@@ -532,59 +532,134 @@
 | 9519 | Away 2nd Inns Fall of Wicket X OE | o : for odd <br>e : for even|
 | 9529 | Match Run Outs OE | o : for odd <br>e : for even|
 | 9531 | Match Dot Balls OE | o : for odd <br>e : for even|
+| 9534 | Home 1st Inns Fours OE | o : for odd <br>e : for even|
+| 9535 | Away 1st Inns Fours OE | o : for odd <br>e : for even|
+| 9536 | Home 2nd Inns Fours OE | o : for odd <br>e : for even|
+| 9537 | Away 2nd Inns Fours OE | o : for odd <br>e : for even|
 | 9538 | 1X2 (Back & Lay) | 1b : home back<br>xb : draw back<br>2b : away back<br>1l : home lay <br>xl : draw lay <br>2l : away lay|
 | 9539 | Match Winner (Back & Lay) | hb : home back<br>hl : home lay <br>ab : away back<br>al : away lay|
 | 9540 |Super Over Winner (Back & Lay) | hb : home back<br>hl : home lay <br>ab : away back<br>al : away lay|
+| 9541 | Home Inns Runs Fancy | x : for No <br>y for yes|
+| 9542 | Away Inns Runs Fancy | x : for No <br>y for yes|
 | 9543 | Home 1st Inns Runs Fancy | x : for No <br>y for yes|
 | 9544 | Away 1st Inns Runs Fancy | x : for No <br>y for yes|
 | 9545 | Home 2nd Inns Runs Fancy | x : for No <br>y for yes|
 | 9546 | Away 2nd Inns Runs Fancy | x : for No <br>y for yes|
+| 9547 | Home Group 1-X Runs Fancy | x : for No <br>y for yes|
+| 9548 | Away Group 1-X Runs Fancy | x : for No <br>y for yes|
 | 9549 | Home 1st Inns Group 1-X Runs Fancy | x : for No <br>y for yes|
 | 9550 | Away 1st Inns Group 1-X Runs Fancy | x : for No <br>y for yes|
 | 9551 | Home 2nd Inns Group 1-X Runs Fancy | x : for No <br>y for yes|
 | 9552 | Away 2nd Inns Group 1-X Runs Fancy | x : for No <br>y for yes|
+| 9559 | Home Fall of Wicket X Fancy | x : for No <br>y for yes|
+| 9560 | Away Fall of Wicket X Fancy | x : for No <br>y for yes|
 | 9561 | Home 1st Inns Fall of Wicket X Fancy | x : for No <br>y : for yes|
 | 9562 | Away 1st Inns Fall of Wicket X Fancy | x : for No <br>y : for yes|
 | 9563 | Home 2nd Inns Fall of Wicket X Fancy | x : for No <br>y : for yes|
 | 9564 | Away 2nd Inns Fall of Wicket X Fancy | x : for No <br>y : for yes|
+| 9566 | Match Fours Fancy | x : for No <br>y : for yes|
+| 9567 | Match Sixes Fancy | x : for No <br>y : for yes|
+| 9569 | Match Wickets Fancy | x : for No <br>y : for yes|
+| 9570 | Match Extras Fancy | x : for No <br>y : for yes|
+| 9573 | Highest over Score Fancy | x : for No <br>y : for yes|
+| 9574 | Home Inns Fours Fancy | x : for No <br>y : for yes|
+| 9575 | Away Inns Fours Fancy | x : for No <br>y : for yes|
+| 9576 | Home 1st Inns Fours Fancy | x : for No <br>y : for yes|
+| 9577 | Away 1st Inns Fours Fancy | x : for No <br>y : for yes|
+| 9578 | Home 2nd Inns Fours Fancy | x : for No <br>y : for yes|
+| 9579 | Away 2nd Inns Fours Fancy | x : for No <br>y : for yes|
+| 9580 | Home Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9581 | Away Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9582 | Home 1st Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9583 | Away 1st Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9584 | Home 2nd Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9585 | Away 2nd Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9615 | Most Run Outs | 1 : for home team <br>2 : for away team<br>x : for draw|
+| 9616 | Home Over X Delivery Y Runs | o : for over <br>a : for under|
+| 9617 | Away Over X Delivery Y Runs | o : for over <br>a : for under|
+| 9618 | Home Over X Runs OE | o : for odd <br>a : for even|
+| 9619 | Away Over X Runs OE | o : for odd <br>a : for even|
 | 9620 | Home 1st Inns Over X Runs OE | o : for odd <br>a : for even|
 | 9621 | Away 1st Inns Over X Runs OE | o : for odd <br>a : for even|
 | 9622 | Home 2nd Inns Over X Runs OE | o : for odd <br>a : for even|
 | 9623 | Away 2nd Inns Over X Runs OE | o : for odd <br>a : for even|
+| 9624 | Will there be a Boundary Fours in Home Over X? | y : for yes <br>n : for no|
+| 9625 | Will there be a Boundary Fours in Away Over X? | y : for yes <br>n : for no|
+| 9626 | Will there be a Boundary Fours in Home 1st Inns Over X? | y : for yes <br>n : for no|
+| 9627 | Will there be a Boundary Fours in Away 1st Inns Over X? | y : for yes <br>n : for no|
+| 9628 | Will there be a Boundary Fours in Home 2nd Inns Over X? | y : for yes <br>n : for no|
+| 9629 | Will there be a Boundary Fours in Away 2nd Inns Over X? | y : for yes <br>n : for no|
+| 9630 | Will there be a Boundary Sixes in Home Over X? | y : for yes <br>n : for no|
+| 9631 | Will there be a Boundary Sixes in Away Over X? | y : for yes <br>n : for no|
+| 9632 | Will there be a Boundary Sixes in Home 1st Inns Over X? | y : for yes <br>n : for no|
+| 9633 | Will there be a Boundary Sixes in Away 1st Inns Over X? | y : for yes <br>n : for no|
+| 9634 | Will there be a Boundary Sixes in Home 2nd Inns Over X? | y : for yes <br>n : for no|
+| 9635 | Will there be a Boundary Sixes in Away 2nd Inns Over X? | y : for yes <br>n : for no|
+| 9636 | Home Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
+| 9637 | Away Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
 | 9638 | Home 1st Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
 | 9639 | Away 1st Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
 | 9640 | Home 2nd Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
-| 9641 | Away 2nd Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
+| 9641 | Away 2nd Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others
+| 9676 | Home Player Runs | o : for over <br>a : for under|
+| 9677 | Home Player Runs OE | o : for odd <br>e : for even|
 | 9678 | Home 1st Inns Player Runs | o : for over <br>a : for under|
 | 9679 | Home 1st Inns Player Runs OE | o : for over <br>a : for under|
 | 9680 | Home Batsman Runs | o : for over <br>a : for under|
+| 9681 | Home Batsman Runs OE| o : for odd <br>e : for even|
 | 9682 | Home 1st Inns Batsman Runs | o : for over <br>a : for under|
 | 9683 | Home 1st Inns Batsman Runs OE | o : for over <br>a : for under|
 | 9684 | Home 2nd Inns Batsman Runs | o : for over <br>a : for under|
 | 9685 | Home 2nd Inns Batsman Runs OE | o : for over <br>a : for under|
+| 9686 | Away Player Runs | o : for over <br>a : for under|
+| 9687 | Away Player Runs OE | o : for even <br>e : for even|
 | 9688 | Away 1st Inns Player Runs | o : for over <br>a : for under|
 | 9689 | Away 1st Inns Player Runs OE | o : for over <br>a : for under|
 | 9690 | Away Batsman Runs | o : for over <br>a : for under|
+| 9691 | Away Batsman Runs OE| o : for odd <br>e : for even|
 | 9692 | Away 1st Inns Batsman Runs | o : for over <br>a : for under|
 | 9693 | Away 1st Inns Batsman Runs OE | o : for over <br>a : for under|
 | 9694 | Away 2nd Inns Batsman Runs | o : for over <br>a : for under|
 | 9695 | Away 2nd Inns Batsman Runs OE | o : for over <br>a : for under|
+| 9696 | Home 2nd Inns Batsman Fours | o : for over <br>a : for under|
+| 9697 | Away 2nd Inns Batsman Fours | o : for over <br>a : for under|
 | 9698 | Home Batsman Milestones | o : for over <br>a : for under|
 | 9699 | Away Batsman Milestones | o : for over <br>a : for under|
 | 9702 | Home 1st Inns Batsman Milestones | o : for over <br>a : for under|
 | 9703 | Away 1st Inns Batsman Milestones | o : for over <br>a : for under|
 | 9704 | Home 2nd Inns Batsman Milestones | o : for over <br>a : for under|
 | 9705 | Away 2nd Inns Batsman Milestones | o : for over <br>a : for under|
+| 9706 | Home Over X Delivery Y Exact Runs | 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : for any other score|
+| 9707 | Away Over X Delivery Y Exact Runs | 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : for any other score|
 | 9708 | 1st Inns Highest Individual Score | o : for over <br>e : for under|
 | 9709 | 1st Inns Highest Over Score | o : for over <br>e : for under|
 | 9710 | 1st Inns Highest Opening Partnership | h : for home team <br>a : for away team|
 | 9711 | 1st Inns Highest Score in Over 1 | h : for home team <br>a : for away team|
-| 9713 | Home 1st Inns Player Runs Fancy | x : for No <br>y : for for yes|
-| 9714 | Home Batsman Runs Fancy | x : for No <br>y : for for yes|
-| 9715 | Home 1st Inns Batsman Runs Fancy | x : for No <br>y : for for yes|
-| 9718 | Away 1st Inns Player Runs Fancy | x : for No <br>y : for for yes|
-| 9719 | Away Batsman Runs Fancy | x : for No <br>y : for for yes|
-| 9720 | Away 1st Inns Batsman Runs Fancy | x : for No <br>y : for for yes|
-| 9716 | Home 2nd Inns Batsman Runs Fancy | x : for No <br>y : for for yes|
-| 9721 | Away 2nd Inns Batsman Runs Fancy | x : for No <br>y : for for yes|
-
+| 9712 | Home Player Runs Fancy | n : for No <br>y : for yes|
+| 9713 | Home 1st Inns Player Runs Fancy | x : for No <br>y : for yes|
+| 9714 | Home Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9715 | Home 1st Inns Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9716 | Home 2nd Inns Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9717 | Away Player Runs Fancy | x : for No <br>y : for yes|
+| 9718 | Away 1st Inns Player Runs Fancy | x : for No <br>y : for yes|
+| 9719 | Away Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9720 | Away 1st Inns Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9721 | Away 2nd Inns Batsman Runs Fancy | x : for No <br>y : for yes|
+| 9722 | Home Over X Runs Fancy | x : for No <br>y : for yes|
+| 9723 | Away Over X Runs Fancy | x : for No <br>y : for yes|
+| 9724 | Home 1st Inns Over X Runs Fancy | x : for No <br>y : for yes|
+| 9725 | Away 1st Inns Over X Runs Fancy | x : for No <br>y : for yes|
+| 9726 | Home 2nd Inns Over X Runs Fancy | x : for No <br>y : for yes|
+| 9727 | Away 2nd Inns Over X Runs Fancy | x : for No <br>y : for yes|
+| 9728 | 1st Inns Highest Over Score Fancy | x : for No <br>y : for for yes|
+| 9729 | 1st Inns Highest Individual Score Fancy | x : for No <br>y : for for yes|
+| 9730 | Home Batsman Sixes | o : for over <br>u : for under|
+| 9731 | Away Batsman Sixes | o : for over <br>u : for under|
+| 9732 | Home 1st Inns Batsman Sixes | o : for over <br>u : for under|
+| 9733 | Away 1st Inns Batsman Sixes | o : for over <br>u : for under|
+| 9734 | Home 2nd Inns Batsman Sixes | o : for over <br>u : for under|
+| 9735 | Away 2nd Inns Batsman Sixes | o : for over <br>u : for under|
+| 9736 | Home Batsman Fours | o : for over <br>u : for under|
+| 9737 | Away Batsman Fours | o : for over <br>u : for under|
+| 9738 | Home 1st Inns Batsman Fours | o : for over <br>u : for under|
+| 9739 | Away 1st Inns Batsman Fours | o : for over <br>u : for under|
