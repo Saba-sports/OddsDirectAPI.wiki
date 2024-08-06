@@ -492,14 +492,32 @@
 | 9431 | Away 1st Inns Fall of Wicket X | o : for over <br>u : for under|
 | 9432 | Home 2nd Inns Fall of Wicket X | o : for over <br>u : for under|
 | 9433 | Away 2nd Inns Fall of Wicket X | o : for over <br>u : for under|
+| 9434 | Home Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
+| 9435 | Away Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
+| 9436 | Home 1st Inns Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
+| 9437 | Away 1st Inns Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
+| 9438 | Home 2nd Inns Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
+| 9439 | Away 2nd Inns Wicket X Method of Dismissal | c : for caught <br>nc : for not caught|
 | 9440 | Most Fours | h : for home team <br>a : for away team <br>d : draw|
 | 9441 | Most Sixs | h : for home team <br>a : for away team <br>d : draw|
+| 9442 | Highest Opening Partnership | h : for home team <br>a : for away team|
+| 9443 | Highest Score in Over 1 | h : for home team <br>a : for away team|
+| 9446 | Match Fours | o : for over <br>u : for under|
+| 9447 | Match Sixes | o : for over <br>u : for under|
+| 9449 | Match Wickets | o : for over <br>u : for under|
+| 9450 | Match Extras | o : for over <br>u : for under|
 | 9448 | Match Run Outs | o : for over <br>u : for under|
 | 9451 | Match Dot Balls | o : for over <br>u : for under|
+| 9452 | Highest Individual Score | o : for over <br>u : for under|
+| 9453 | Highest Over Score | o : for over <br>u : for under|
+| 9454 | Home Inns Fours | o : for over <br>u : for under|
+| 9455 | Away Inns Fours | o : for over <br>u : for under|
 | 9456 | Home 1st Inns Fours | o : for over <br>u : for under|
 | 9457 | Away 1st Inns Fours | o : for over <br>u : for under|
 | 9458 | Home 2st Inns Fours | o : for over <br>u : for under|
 | 9459 | Away 1st Inns Fours | o : for over <br>u : for under|
+| 9460 | Home Inns Sixes | o : for over <br>u : for under|
+| 9461 | Away Inns Sixes | o : for over <br>u : for under|
 | 9462 | Home 1st Inns Sixes | o : for over <br>u : for under|
 | 9463 | Away 1st Inns Sixes | o : for over <br>u : for under|
 | 9464 | Home 2st Inns Sixes | o : for over <br>u : for under|
@@ -530,8 +548,13 @@
 | 9517 | Away 1st Inns Fall of Wicket X OE | o : for odd <br>e : for even|
 | 9518 | Home 2nd Inns Fall of Wicket X OE | o : for odd <br>e : for even|
 | 9519 | Away 2nd Inns Fall of Wicket X OE | o : for odd <br>e : for even|
+| 9527 | Match Fours OE | o : for odd <br>e : for even|
+| 9528 | Match Sixes OE | o : for odd <br>e : for even|
 | 9529 | Match Run Outs OE | o : for odd <br>e : for even|
+| 9530 | Match Extras OE | o : for odd <br>e : for even|
 | 9531 | Match Dot Balls OE | o : for odd <br>e : for even|
+| 9532 | Home Inns Fours OE | o : for odd <br>e : for even|
+| 9533 | Away Inns Fours OE | o : for odd <br>e : for even|
 | 9534 | Home 1st Inns Fours OE | o : for odd <br>e : for even|
 | 9535 | Away 1st Inns Fours OE | o : for odd <br>e : for even|
 | 9536 | Home 2nd Inns Fours OE | o : for odd <br>e : for even|
@@ -574,6 +597,16 @@
 | 9583 | Away 1st Inns Sixes Fancy | x : for No <br>y : for yes|
 | 9584 | Home 2nd Inns Sixes Fancy | x : for No <br>y : for yes|
 | 9585 | Away 2nd Inns Sixes Fancy | x : for No <br>y : for yes|
+| 9604 | Over/Under(dec) | o : for over <br>u : for under|
+| 9605 | Odd/Even(dec) | o : for odd <br>e : for even|
+| 9607 | Home Over X Runs | o : for odd <br>u : for under|
+| 9608 | Away Over X Runs | o : for odd <br>u : for under|
+| 9609 | Home 1st Inns Over X Runs | o : for odd <br>u : for under|
+| 9610 | Away 1st Inns Over X Runs | o : for odd <br>u : for under|
+| 9611 | Home 2nd Inns Over X Runs | o : for odd <br>u : for under|
+| 9612 | Away 2nd Inns Over X Runs | o : for odd <br>u : for under|
+| 9613 | Home Over X Ball Y Runs | o : for odd <br>u : for under|
+| 9614 | Away Over X Ball Y Runs | o : for odd <br>u : for under|
 | 9615 | Most Run Outs | 1 : for home team <br>2 : for away team<br>x : for draw|
 | 9616 | Home Over X Delivery Y Runs | o : for over <br>a : for under|
 | 9617 | Away Over X Delivery Y Runs | o : for over <br>a : for under|
