@@ -524,6 +524,10 @@
 | 9465 | Away 2st Inns Sixes | o : for odd <br>e : for even|
 | 9490 | Home Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9491 | Away Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
+| 9492 | Home 1st Inns Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
+| 9493 | Away 1st Inns Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
+| 9494 | Home 2nd Inns Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
+| 9495 | Away 2nd Inns Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9496 | Home Inns Runs OE | o : for odd <br>e : for even|
 | 9497 | Away Inns Runs OE | o : for odd <br>e : for even|
 | 9498 | Home 1st Inns Runs OE | o : for odd <br>e : for even|
