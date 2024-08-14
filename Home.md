@@ -13,6 +13,8 @@ More specifically, we will focus on:
 The Odds Direct API is currently with the **v1** version. 
 
 <details open><summary>Version v1</summary>
+### v1.19
+* add `/betting/v1/DoBatchPlaceBet`
 
 ### v1.18
 * add `eventId` and `betType` in `GetMarkets Push Change Data`
