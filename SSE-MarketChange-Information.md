@@ -1,6 +1,8 @@
 ﻿```
 [
     {
+        eventId,
+        betType,
         marketId,
         isLive,
         marketStatus,
@@ -25,6 +27,8 @@
 
 | Name| Format | Description |
 | ------ | ------ | ------ |
+|eventId|int|Specifies the identifier of the event.|
+|betType|int|Specifies the type of the betting.|
 |marketId|int|Specifies the identifier of the market.|
 |isLive|bool|Specifies whether the game is live.|
 |marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|
