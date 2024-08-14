@@ -7,12 +7,12 @@ Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
-| Parameter | Format | Length | Mandatory | Description |
-| ------ | ------ | ------ | ------ | ------ |
+| Parameter | Format | Mandatory | Description |
+| ------ | ------------- | ------ | ------ | ----------------- |
 |BatchTickets|BatchTicketsInfo Array|Yes| Specifies the information of batch ticket.    |           
-|oddsOption|int| |--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds                                                                                              |
-|oddsType|int| |--| Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds                                                                             |
-|language|string| |--| Specifies the language of the response context.                                                                                                                                                                                             |
+|oddsOption|int| | Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds                                                                                              |
+|oddsType|int| | Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds                                                                             |
+|language|string| | Specifies the language of the response context.                                                                                                                                                                                             |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
