@@ -15,6 +15,7 @@ Authorization: Bearer {JWT token}
   "language": string,
   "batchTickets": [
     {
+      "vendorTransId": string,
       "sportType": int,
       "marketId": int,
       "point": decimal?,
@@ -23,6 +24,7 @@ Authorization: Bearer {JWT token}
       "stake" int
     },
     {
+      "vendorTransId": string,
       "sportType": int,
       "marketId": int,
       "point": decimal?,
@@ -54,12 +56,32 @@ Authorization: Bearer {JWT token}
 ## **Response**
 ```
 {
-    "betPrice": decimal,
-    "transId": long,
-    "currentPrice": decimal,
-    "stake": decimal,
-    "betStatus": short,
-    "ticketStatus": string
+    "placeBetResult": [
+        {
+            "betPrice": decimal,
+            "transId": long,
+            "vendorTransId": string,
+            "currentPrice": decimal,
+            "stake": decimal,
+            "betStatus": short,
+            "betAcceptSecond": int,
+            "ticketStatus": "string",
+            "maxBet": decimal,
+            "minBet": decimal
+        },
+        {
+            "betPrice": decimal,
+            "transId": long,
+            "vendorTransId": string,
+            "currentPrice": decimal,
+            "stake": decimal,
+            "betStatus": short,
+            "betAcceptSecond": int,
+            "ticketStatus": "string",
+            "maxBet": decimal,
+            "minBet": decimal
+        }
+    ]
 }
 ```
 | Parameter | Format | Description |
@@ -68,5 +90,8 @@ Authorization: Bearer {JWT token}
 |transId|long|Specifies the transaction number of saba system.|
 |currentPrice|decimal|Specifies the current price of betting.|
 |stake|decimal|Specifies the stake amount of the bet.|
-|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknown (need to call **/CheckPlaceBet** to confirm the status)|
-|ticketStatus|string|Specifies the initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting/null (null means getting OddsChange when polling /PlaceBet)|
+|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail |
+|betAcceptSecond|int|Specifies the waiting time of betting.|
+|ticketStatus|string|Specifies the initial status of the ticket<br>running/reject/waiting|
+|maxBet|decimal|Specifies the maximum bet amount for the market.|
+|minBet|decimal|Specifies the minimum bet amount for the market.|
