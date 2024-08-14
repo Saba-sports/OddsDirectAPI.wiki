@@ -2,7 +2,7 @@ This API provides up to 10 tickets for batch betting.
 
 ## **Request**
 ```http request
-POST /betting/{version}/DoBatchPlaceBet?OddsOption=0&OddsType=0&BatchTickets=[{"VendorTransId":"test_batch_12345456","SportType":1,"MarketId":1234567,"Price":1.11,"Point":0,"Key":"h","Stake":1},{"VendorTransId":"test_batch_7654321","SportType":2,"MarketId":9876543,"Price":2.25,"Point":0,"Key":"a","Stake":2}]&Language=en
+POST /betting/{version}/DoBatchPlaceBet
 Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
