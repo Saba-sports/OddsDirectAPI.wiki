@@ -93,6 +93,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |betPrice|decimal|Specifies the odds price of betting.|
 |transId|long|Specifies the transaction number of saba system.|
+|vendorTransId|string|Specifies the transaction number of the vendor.|
 |currentPrice|decimal|Specifies the current price of betting.|
 |stake|decimal|Specifies the stake amount of the bet.|
 |betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail |
