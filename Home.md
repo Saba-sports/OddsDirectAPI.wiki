@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.18
+* add `eventId` and `betType` in `GetMarket Push Change Data`
+
 ### v1.17
 * add `/sports/v1/GetHotEvents` and `/sports/v1/GetHotBetting`
 
