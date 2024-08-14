@@ -84,6 +84,9 @@ Authorization: Bearer {JWT token}
     ]
 }
 ```
+| Parameter |    Format    | Mandatory | Description |
+| ------ | --------------- | ------ | ----------------- |
+|placeBetResult|placeBetResult Array|Yes| Specifies the information of batch bet result.    | 
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |betPrice|decimal|Specifies the odds price of betting.|
