@@ -20,8 +20,10 @@ Authorization: Bearer {JWT token}
 |vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.<br> When connection timeout, please use this ID to use [/CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet) to confirm the status of the bet. Recommended to use a unique value. 
 |sportType|int| |Yes|Specifies the identifier of the sport.|
 |marketId|int| |Yes|Specifies the identifier of the market.|
+|price|decimal|8.2|Yes| Specifies the price.                                                                                                                                                                                                                        
 |point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
 |key|string|Yes|10|Specifies the key of the selection.|
+|stake|int| |Yes| Specifies the stake amount of the bet.
 
 ## **Response**
 ```
