@@ -1,0 +1,33 @@
+This API provides up to 10 tickets for batch betting. 
+
+## **Request**
+```http request
+POST /betting/{version}/CheckPlaceBet?OddsOption=0&OddsType=0&BatchTickets=[{"VendorTransId":"test_batch_12345456","SportType":1,"MarketId":1234567,"Price":1.11,"Point":0,"Key":"h","Stake":1},{"VendorTransId":"test_batch_7654321","SportType":2,"MarketId":9876543,"Price":2.25,"Point":0,"Key":"a","Stake":2}]&Language=en
+Content-Type: application/json
+X-Forwarded-For: client ip (If using API via proxy)
+Authorization: Bearer {JWT token}
+```
+| Parameter | Format | Length | Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+
+|OddsOption|int||Yes|Specifies the transaction number of the vendor.|
+
+## **Response**
+```
+{
+    "betPrice": decimal,
+    "transId": long,
+    "currentPrice": decimal,
+    "stake": decimal,
+    "betStatus": short,
+    "ticketStatus": string
+}
+```
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|betPrice|decimal|Specifies the odds price of betting.|
+|transId|long|Specifies the transaction number of saba system.|
+|currentPrice|decimal|Specifies the current price of betting.|
+|stake|decimal|Specifies the stake amount of the bet.|
+|betStatus|short|Specifies the status of betting.<br>0 ：success ；1 ：fail ；2 ：unknown (need to call **/CheckPlaceBet** to confirm the status)|
+|ticketStatus|string|Specifies the initial status of the ticket<br>won/lose/void/running/draw/reject/refund/waiting/null (null means getting OddsChange when polling /PlaceBet)|
