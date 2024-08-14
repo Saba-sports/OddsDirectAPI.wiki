@@ -7,6 +7,32 @@ Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
+#### **use json request**
+```
+{
+  "oddsOption": int,
+  "oddsType" : int,
+  "language": string,
+  "batchTickets": [
+    {
+      "sportType": int,
+      "marketId": int,
+      "point": decimal?,
+      "price": decimal,
+      "key": string,
+      "stake" int
+    },
+    {
+      "sportType": int,
+      "marketId": int,
+      "point": decimal?,
+      "price": decimal,
+      "key": string,
+      "stake" int
+    }
+  ]
+}
+```
 | Parameter |    Format    | Mandatory | Description |
 | ------ | --------------- | ------ | ----------------- |
 |batchTickets|batchTicketsInfo Array|Yes| Specifies the information of batch tickets.    |           
