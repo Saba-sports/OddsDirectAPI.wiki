@@ -21,7 +21,7 @@ Authorization: Bearer {JWT token}
       "point": decimal?,
       "price": decimal,
       "key": string,
-      "stake" int
+      "stake": int
     },
     {
       "vendorTransId": string,
@@ -30,7 +30,7 @@ Authorization: Bearer {JWT token}
       "point": decimal?,
       "price": decimal,
       "key": string,
-      "stake" int
+      "stake": int
     }
   ]
 }
