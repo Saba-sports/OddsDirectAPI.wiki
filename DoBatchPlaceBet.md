@@ -7,7 +7,7 @@ Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
 ```
-| Parameter |  Format  | Mandatory | Description |
+| Parameter |    Format    | Mandatory | Description |
 | ------ | ------------------------------- | ------ | ----------------- |
 |BatchTickets|BatchTicketsInfo Array|Yes| Specifies the information of batch ticket.    |           
 |oddsOption|int| | Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept only better odds ; 2：accept any change odds                                                                                              |
