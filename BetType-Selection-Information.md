@@ -521,7 +521,7 @@
 | 9462 | Home 1st Inns Sixes | o : for over <br>u : for under|
 | 9463 | Away 1st Inns Sixes | o : for over <br>u : for under|
 | 9464 | Home 2st Inns Sixes | o : for over <br>u : for under|
-| 9465 | Away 2st Inns Sixes | o : for odd <br>e : for even|
+| 9465 | Away 2st Inns Sixes | o : for over <br>u : for under|
 | 9490 | Home Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9491 | Away Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
 | 9492 | Home 1st Inns Over X Ball Y Exact Runs |0: 0 runs<br>1: 1 runs<br>2: 2 runs<br>3: 3 runs<br>4: 4 runs<br>ao: runs except 1/2/3/4|
