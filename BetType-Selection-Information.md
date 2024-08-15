@@ -638,38 +638,38 @@
 | 9639 | Away 1st Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
 | 9640 | Home 2nd Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others|
 | 9641 | Away 2nd Inns Wicket X Method of Dismissal (6 Way) | c : for Caught <br> b : for Bowled<br> lbw : for LBW <br> ro : for Run Out<br> s : for Stumped <br> ot : for Others
-| 9676 | Home Player Runs | o : for over <br>a : for under|
+| 9676 | Home Player Runs | o : for over <br>u : for under|
 | 9677 | Home Player Runs OE | o : for odd <br>e : for even|
-| 9678 | Home 1st Inns Player Runs | o : for over <br>a : for under|
-| 9679 | Home 1st Inns Player Runs OE | o : for over <br>a : for under|
-| 9680 | Home Batsman Runs | o : for over <br>a : for under|
+| 9678 | Home 1st Inns Player Runs | o : for over <br>u : for under|
+| 9679 | Home 1st Inns Player Runs OE | o : for odd <br>e : for even|
+| 9680 | Home Batsman Runs | o : for over <br>u : for under|
 | 9681 | Home Batsman Runs OE| o : for odd <br>e : for even|
-| 9682 | Home 1st Inns Batsman Runs | o : for over <br>a : for under|
-| 9683 | Home 1st Inns Batsman Runs OE | o : for over <br>a : for under|
-| 9684 | Home 2nd Inns Batsman Runs | o : for over <br>a : for under|
-| 9685 | Home 2nd Inns Batsman Runs OE | o : for over <br>a : for under|
-| 9686 | Away Player Runs | o : for over <br>a : for under|
+| 9682 | Home 1st Inns Batsman Runs | o : for over <br>u : for under|
+| 9683 | Home 1st Inns Batsman Runs OE | o : for odd <br>e : for even|
+| 9684 | Home 2nd Inns Batsman Runs | o : for over <br>u : for under|
+| 9685 | Home 2nd Inns Batsman Runs OE | o : for odd <br>e : for even|
+| 9686 | Away Player Runs | o : for over <br>u : for under|
 | 9687 | Away Player Runs OE | o : for odd <br>e : for even|
-| 9688 | Away 1st Inns Player Runs | o : for over <br>a : for under|
-| 9689 | Away 1st Inns Player Runs OE | o : for over <br>a : for under|
-| 9690 | Away Batsman Runs | o : for over <br>a : for under|
+| 9688 | Away 1st Inns Player Runs | o : for over <br>u : for under|
+| 9689 | Away 1st Inns Player Runs OE | o : for over <br>e : for even|
+| 9690 | Away Batsman Runs | o : for over <br>u : for under|
 | 9691 | Away Batsman Runs OE| o : for odd <br>e : for even|
-| 9692 | Away 1st Inns Batsman Runs | o : for over <br>a : for under|
-| 9693 | Away 1st Inns Batsman Runs OE | o : for over <br>a : for under|
-| 9694 | Away 2nd Inns Batsman Runs | o : for over <br>a : for under|
-| 9695 | Away 2nd Inns Batsman Runs OE | o : for over <br>a : for under|
-| 9696 | Home 2nd Inns Batsman Fours | o : for over <br>a : for under|
-| 9697 | Away 2nd Inns Batsman Fours | o : for over <br>a : for under|
-| 9698 | Home Batsman Milestones | o : for over <br>a : for under|
-| 9699 | Away Batsman Milestones | o : for over <br>a : for under|
-| 9702 | Home 1st Inns Batsman Milestones | o : for over <br>a : for under|
-| 9703 | Away 1st Inns Batsman Milestones | o : for over <br>a : for under|
-| 9704 | Home 2nd Inns Batsman Milestones | o : for over <br>a : for under|
-| 9705 | Away 2nd Inns Batsman Milestones | o : for over <br>a : for under|
+| 9692 | Away 1st Inns Batsman Runs | o : for over <br>u : for under|
+| 9693 | Away 1st Inns Batsman Runs OE | o : for odd <br>e : for even|
+| 9694 | Away 2nd Inns Batsman Runs | o : for over <br>u : for under|
+| 9695 | Away 2nd Inns Batsman Runs OE | o : for odd <br>e : for even|
+| 9696 | Home 2nd Inns Batsman Fours | o : for over <br>u : for under|
+| 9697 | Away 2nd Inns Batsman Fours | o : for over <br>u : for under|
+| 9698 | Home Batsman Milestones | o : for over <br>u : for under|
+| 9699 | Away Batsman Milestones | o : for over <br>u : for under|
+| 9702 | Home 1st Inns Batsman Milestones | o : for over <br>u : for under|
+| 9703 | Away 1st Inns Batsman Milestones | o : for over <br>u : for under|
+| 9704 | Home 2nd Inns Batsman Milestones | o : for over <br>u : for under|
+| 9705 | Away 2nd Inns Batsman Milestones | o : for over <br>u : for under|
 | 9706 | Home Over X Delivery Y Exact Runs | 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : for any other score|
 | 9707 | Away Over X Delivery Y Exact Runs | 0 : for 1 <br>1 : for 1<br>2 : for 2<br>3 : for 3<br>4 : for 4<br>ao : for any other score|
-| 9708 | 1st Inns Highest Individual Score | o : for over <br>e : for under|
-| 9709 | 1st Inns Highest Over Score | o : for over <br>e : for under|
+| 9708 | 1st Inns Highest Individual Score | o : for over <br>u : for under|
+| 9709 | 1st Inns Highest Over Score | o : for over <br>u : for under|
 | 9710 | 1st Inns Highest Opening Partnership | h : for home team <br>a : for away team|
 | 9711 | 1st Inns Highest Score in Over 1 | h : for home team <br>a : for away team|
 | 9712 | Home Player Runs Fancy | n : for No <br>y : for yes|
