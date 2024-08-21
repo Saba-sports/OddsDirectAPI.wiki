@@ -58,28 +58,30 @@ Authorization: Bearer {JWT token}
 {
     "placeBetResult": [
         {
-            "betPrice": decimal,
-            "transId": long,
-            "vendorTransId": string,
-            "currentPrice": decimal,
-            "stake": decimal,
-            "betStatus": short,
-            "betAcceptSecond": int,
-            "ticketStatus": "string",
-            "maxBet": decimal,
-            "minBet": decimal
+            "betResult": object,
+            "error": {
+                "statusCode": int,
+                "errorCode": string,
+                "message": string,
+                "vendorTransId": string,
+                "details": object,
+                "traceId": string
+            }
         },
         {
-            "betPrice": decimal,
-            "transId": long,
-            "vendorTransId": string,
-            "currentPrice": decimal,
-            "stake": decimal,
-            "betStatus": short,
-            "betAcceptSecond": int,
-            "ticketStatus": "string",
-            "maxBet": decimal,
-            "minBet": decimal
+            "betResult": {
+                "betPrice": decimal,
+                "transId": long,
+                "vendorTransId": string,
+                "currentPrice": decimal,
+                "stake": decimal,
+                "betStatus": short,
+                "betAcceptSecond": int,
+                "ticketStatus": string,
+                "maxBet": decimal,
+                "minBet": decimal
+            },
+            "error": object
         }
     ]
 }
@@ -88,7 +90,7 @@ Authorization: Bearer {JWT token}
 | ------ | --------------- | ------ | ----------------- |
 |placeBetResult|placeBetResult Array|Yes| Specifies the information of batch bet result.    | 
 
-#### **placeBetResult**
+#### **betResult**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |betPrice|decimal|Specifies the odds price of betting.|
@@ -101,3 +103,13 @@ Authorization: Bearer {JWT token}
 |ticketStatus|string|Specifies the initial status of the ticket<br>running/reject/waiting|
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
 |minBet|decimal|Specifies the minimum bet amount for the market.|
+
+#### **error**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|statusCode|int|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|errorCode|long|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|message|string|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|vendorTransId|string|Same as request's vendorTransId for specified ticket|
+|details|object|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
+|traceId|decimal|uuid for trace error.|
