@@ -110,6 +110,6 @@ Authorization: Bearer {JWT token}
 |statusCode|int|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
 |errorCode|long|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
 |message|string|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
-|vendorTransId|string|Same as request's vendorTransId for specified ticket|
+|vendorTransId|string|Same as the vendorTransId of each single bet request|
 |details|object|[Please refer to: Exception](https://github.com/Saba-sports/OddsDirectAPI/wiki/Exception)|
 |traceId|decimal|uuid for trace error.|
