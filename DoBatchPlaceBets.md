@@ -2,7 +2,7 @@ This API provides up to 10 tickets for batch betting.
 
 ## **Request**
 ```http request
-POST /betting/{version}/DoBatchPlaceBet
+POST /betting/{version}/DoBatchPlaceBets
 Content-Type: application/json
 X-Forwarded-For: client ip (If using API via proxy)
 Authorization: Bearer {JWT token}
@@ -56,7 +56,7 @@ Authorization: Bearer {JWT token}
 ## **Response**
 ```
 {
-    "placeBetResult": [
+    "placeBetResults": [
         {
             "betResult": object,
             "error": {
@@ -88,7 +88,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter |    Format    | Mandatory | Description |
 | ------ | --------------- | ------ | ----------------- |
-|placeBetResult|placeBetResult Array|Yes| Specifies the information of batch bet result.    | 
+|placeBetResults|placeBetResults Array|Yes| Specifies the information of batch bet results.    | 
 
 #### **betResult**
 | Parameter | Format | Description |
