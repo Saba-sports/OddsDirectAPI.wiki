@@ -234,7 +234,7 @@ Authorization: Bearer {JWT token}
 |bestOfMap|int| Specifies how many maps will be use.                                                                                    |No|—|
 |isStartingSoon|bool| Specifies the competition is starting soon.                                                                             |No|—|
 |moveBO3Down|bool| Specifies to display a flag in web page.                                                                                |No|—|
-|overTimeSession|int| <p>Specifies the information of games.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 5 → LOL:Wild Rift ; 99 → Others</p> |Yes|$filter=overTimeSession eq 1|
+|overTimeSession|int| <p>Specifies the information of games.<br>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 5 → LOL:Wild Rift ; 6 → Valorant ; 7 → Arena of Valor ; 8 → PUBG ; 9 → Mobile Legends ; 10 → Overwatch ; 11 → Rainbow Six ; 12 → StarCraft 2 ; 13 → Warcraft 3 ; 14 → CrossFire ; 15 → Crossfire Mobile ; 16 → Call of Duty ; 17 → PUBG Mobile ; 18 → Apex Legends ; 19 → Rocket League ; 20 → Age of Empires ; 21 → Call of Duty: Mobile ; 22 → BrawlStars ; 23 → BrawlStars ;  24 → E-Sports Virtual ; 25 → Others</p> |Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string| Specifies the name of the league group.                                                                                 |No|—|
 |leagueGroupId|int| Specifies the identifier of the league group.                                                                           |Yes|$filter=leagueGroupId eq 208 <br>[please refer to E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)|
 #### **BasketballInfo**
