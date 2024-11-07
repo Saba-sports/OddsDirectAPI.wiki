@@ -67,7 +67,8 @@ Authorization: Bearer {JWT token}
         "volleyballInfo": VolleyballInfo | null,
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
-        "badmintonInfo": BadmintonInfo | null
+        "badmintonInfo": BadmintonInfo | null,
+        "kabaddiInfo": KabaddiInfo | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -108,6 +109,7 @@ Authorization: Bearer {JWT token}
 |footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
 |tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
 |badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
+|kabaddiInfo|KabaddiInfo|Specifies the information of the KabaddiInfo.|No|—|
 #### **TeamInfo**
 ```
 {
@@ -373,5 +375,44 @@ Authorization: Bearer {JWT token}
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
 |CurrentSet|int|Specifies the current set. |No|—|
 |currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
+#### **KabaddiInfo**
+```
+{
+	"homePoint": int,
+	"awayPoint": int,
+	"homeFirstHalfPoint": int,
+	"homeSecondHalfPoint": int,
+	"homeFirstHalfOverTimePoint": int,
+	"homeSecondHalfOverTimePoint": int,
+	"homeGoldenRaidPoint": int,
+	"awayFirstHalfPoint": int,
+	"awaySecondHalfPoint": int,
+	"awayFirstHalfOverTimePoint": int,
+	"awaySecondHalfOverTimePoint": int,
+	"awayGoldenRaidPoint": int,
+	"turn": int,
+	"interrupted": int,
+	"latestLivePeriod": int,
+	"hideLiveScore": int
+}
+```
+| Name| Format | Description | Queryable | Query Example |
+| ------ | ------ | ------ | ------ | ------ |
+|homePoint|int|Specifies home team points in current period.|No|—|
+|awayPoint|int|Specifies away team points in current period.|No|—|
+|homeFirstHalfPoint|int|Specifies the first half points of home team.|No|—|
+|homeSecondHalfPoint|int|Specifies the second half points of home team.|No|—|
+|homeFirstHalfOverTimePoint|int|Specifies the first half overtime points of home team.|No|—|
+|homeSecondHalfOverTimePoint|int|Specifies the second half overtime points of home team.|No|—|
+|homeGoldenRaidPoint|int|Specifies the golden raid points of home team.|No|—|
+|awayFirstHalfPoint|int|Specifies the first half points of away team.|No|—|
+|awaySecondHalfPoint|int|Specifies the second half points of away team.|No|—|
+|awayFirstHalfOverTimePoint|int|Specifies the first half overtime points of away team.|No|—|
+|awaySecondHalfOverTimePoint|int|Specifies the second half overtime points of away team.|No|—|
+|awayGoldenRaidPoint|int|Specifies the golden raid points of away team.|No|—|
+|turn|int|Turn.<br/>0=default, 1=home, 2=away|No|—|
+|interrupted|int|Interrupted|No|—|
+|latestLivePeriod|int|Specifies current period.|No|—|
+|hideLiveScore|int|Hide live score.<br/>0=show, 1=hide|No|—|
 ### **Market**
 please reference GetMarkets response
