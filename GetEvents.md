@@ -68,14 +68,17 @@ Authorization: Bearer {JWT token}
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
         "badmintonInfo": BadmintonInfo | null,
-        "kabaddiInfo": KabaddiInfo | null
+        "kabaddiInfo": KabaddiInfo | null,
+        "leagueGroupingSort": string | null,
+        "leagueGroupingName": string | null,
+        "leagueGroupingId": string | null
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int|Specifies the identifier of the sport.|Yes|$filter=sporttype eq 1|
 |sportName|string|Specifies the name of the sport.|Yes|$filter=sportname eq 'Soccer'|
-|leagueId|int |Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
+|leagueId|int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 56038|
 |leagueName|string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE'  or $filter=contains(leaguename,'NBA')|
 |leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
 |eventId|int|Specifies the identifier of the event.|Yes|$filter=eventid eq 38255274|
@@ -110,6 +113,9 @@ Authorization: Bearer {JWT token}
 |tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
 |badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
 |kabaddiInfo|KabaddiInfo|Specifies the information of the KabaddiInfo.|No|—|
+|leagueGroupingSort|string|Specifies the sort of the league grouping.|No|-|
+|leagueGroupingName|string|Specifies the name of the league grouping.|No|-|
+|leagueGroupingId|string|Specifies the id of the league grouping.|No|-|
 #### **TeamInfo**
 ```
 {
