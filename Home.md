@@ -15,6 +15,9 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.19
+* add `kabaddiInfo` & `leagueGrouping` information for `/sports/v1/GetEvents`
+
+### v1.19
 * add `/betting/v1/DoBatchPlaceBet`
 
 ### v1.18
