@@ -700,3 +700,15 @@
 | 9737 | Away Batsman Fours | o : for over <br>u : for under|
 | 9738 | Home 1st Inns Batsman Fours | o : for over <br>u : for under|
 | 9739 | Away 1st Inns Batsman Fours | o : for over <br>u : for under|
+| 13000 | FT.1X2 (Virtual Sport) | 1 : for home team <br>2 : for away team<br>x : for draw|
+| 13001 | Double chance (Virtual Sport) | hd : Home or Draw <br>da : Draw or Away <br>ha :  Home or Away|
+| 13002 | Match Winner (Virtual Sport) | h : for home team <br>a : for away team|
+| 13003 | Handicap (Virtual Sport) | h : for home team <br>a : for away team|
+| 13004 | Over/Under (Virtual Sport) | o : for over <br>u : for under|
+| 13005 | Home Team Over/Under (Virtual Sport) | o : for over <br>u : for under|
+| 13006 | Away Team Over/Under (Virtual Sport) | o : for over <br>u : for under|
+| 13007 | Quarter X 1X2 (Virtual Sport) | 1 : for home team <br>2 : for away team<br>x : for draw|
+| 13008 | Quarter X Over/Under (Virtual Sport) | o : for over <br>u : for under|
+| 13009 | Quarter X Handicap (Virtual Sport) | h : for home team <br>a : for away team|
+| 13010 | Quarter X Home Team Over/Under (Virtual Sport) | o : for over <br>u : for under|
+| 13011 | Quarter X Away Team Over/Under (Virtual Sport) | o : for over <br>u : for under|
