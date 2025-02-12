@@ -149,3 +149,4 @@
 - [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration)
 - [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
+- [Main Bet Type](/Saba-sports/OddsDirectAPI/wiki/MainBetType)
