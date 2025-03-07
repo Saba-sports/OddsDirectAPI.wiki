@@ -49,4 +49,5 @@
 | 53 | Chess |
 | 55 | Finance |
 | 56 | Lotto |
+| 134 | betby |
 | 99 | Other Sports |
