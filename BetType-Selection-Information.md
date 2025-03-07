@@ -705,10 +705,10 @@
 | 13002 | Winner (incl. overtime) | h : for home team <br>a : for away team|
 | 13003 | Handicap (incl. overtime) | h : for home team  <br> a : for away team|
 | 13004 | Total (incl. overtime) | o : for over <br>u : for under|
-| 13005 | Home Team Over/Under | o : for over <br>u : for under|
-| 13006 | Away Team Over/Under | o : for over <br>u : for under|
+| 13005 | Home Team Total Over/Under | o : for over <br>u : for under|
+| 13006 | Away Team Total Over/Under | o : for over <br>u : for under|
 | 13007 | Quarter X 1X2 | 1 : for home team <br> x : for draw <br> 2 : for away team|
 | 13008 | Quarter X Over/Under | o : for over <br>u : for under|
 | 13009 | Quarter X Handicap | h : home team name <br> a : away team name|
-| 13010 | Quarter X Home Team Over/Under | o : for over <br>u : for under|
-| 13011 | Quarter X Away Team Over/Under | o : for over <br>u : for under|
+| 13010 | Quarter X Home Team Total Over/Under | o : for over <br>u : for under|
+| 13011 | Quarter X Away Team Total Over/Under | o : for over <br>u : for under|
