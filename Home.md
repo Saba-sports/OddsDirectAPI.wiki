@@ -14,6 +14,9 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.23
+* GetPromotion support Additional Odata Query Parameter `currency`
+
 ### v1.22
 * Support Betby betTypes, BetType between `13000` ~ `13011`
 
