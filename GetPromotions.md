@@ -15,7 +15,7 @@ Authorization: Bearer {JWT token}
 | language | Specific the language of the response context |
 | includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responded by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
 
-## **Additional Odata Query Parameter
+## **Additional Odata Query Parameter**
 | Parameter | Description | Query Example |
 | ------ | ------ | ------ |
 | currency | Specific the currency in $filter query | $filter=currency eq 51 |
