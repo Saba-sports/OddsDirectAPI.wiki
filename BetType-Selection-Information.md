@@ -278,6 +278,8 @@
 | 648 | 1H Ending Game | 0:0 : The last digit of the winning&losing team's score is 0 <br> 0:1 : The last digit of the winning team's score is 0, losing team is 1 <br> 0:2 : The last digit of the winning team's score is 0, losing team is 2 <br> : <br> : <br> 9:8 : The last digit of the winning team's score is 9, losing team is 8 <br> 9:9 : The last digit of the winning team's score is 9, losing team is 9|
 | 649 | 2H Ending Game | 0:0 : The last digit of the winning&losing team's score is 0 <br> 0:1 : The last digit of the winning team's score is 0, losing team is 1 <br> 0:2 : The last digit of the winning team's score is 0, losing team is 2 <br> : <br> : <br> 9:8 : The last digit of the winning team's score is 9, losing team is 8 <br> 9:9 : The last digit of the winning team's score is 9, losing team is 9|
 | 650 | Quarter X Ending Game | 0:0 : The last digit of the winning&losing team's score is 0 <br> 0:1 : The last digit of the winning team's score is 0, losing team is 1 <br> 0:2 : The last digit of the winning team's score is 0, losing team is 2 <br> : <br> : <br> 9:8 : The last digit of the winning team's score is 9, losing team is 8 <br> 9:9 : The last digit of the winning team's score is 9, losing team is 9|
+| 651  | Quarter X Home Team Over/Under (dec) | O : Over<br>U : Under |
+| 652  | Quarter X Away Team Over/Under (dec) | O : Over<br>U : Under |
 | 701 | Match Handicap |h : for home team <br>a : for away team|
 | 702 | Match Number of Games |o : for over  <br>u : for under|
 | 703 | Match Correct Score | 0-2 : 0 – 2 <br>1-2 : 1 – 2 <br>2-0 : 2 – 0 <br>2-1 : 2 – 1|
