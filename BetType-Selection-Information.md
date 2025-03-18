@@ -323,23 +323,43 @@
 | 3916 | Leading Team After Set X First Y Points Played |h : for home team <br>a : for away team |
 | 3917 | Set X Points Correct Score (15 Points) |15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for other score|
 | 3918 | Set X Moneyline |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
-| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line | h : for home team <br> a : for away team | 
+| 8801 | Total Runs | o : for over <br> u : for under | 
+| 8802 | Home Team Total Runs | o : for over <br> u : for under | 
+| 8803 | Away Team Total Runs | o : for over <br> u : for under | 
+| 8804 | First X Innings Moneyline (X = {03,05}) | h : for home team <br> a : for away team | 
+| 8805 | First X Innings Result (X = {05}) | h : for home team <br> a : for away team <br> d : for draw | 
+| 8806 | First X Innings Run Line (X = {03,05,07}) | h : for home team <br> a : for away team | 
+| 8807 | First X Innings Total Runs (X = {03,05,07}) | o : for over <br> u : for under | 
+| 8808 | First X Innings Home Team Total Runs (X = {03,05}) | o : for over <br> u : for under | 
+| 8809 | First X Innings Away Team Total Runs (X = {03,05}) | o : for over <br> u : for under |
+| 8810 | X Inning Result (X = {01,02,03,04,05,06,07,08}) | h : for home team <br> a : for away team <br> d : for draw |
+| 8811 | X Inning Run Line (X = {01,02,03,04,05,06,07,08}) | h : for home team <br> a : for away team |
+| 8812 | X Inning Total Runs (X = {01,02,03,04,05,06,07,08}) | o : for over <br> u : for under |
+| 8813 | X Inning Exact Total Runs (X = {01,02,03,04,05,06,07,08}) | 0 : for 0 <br> 1 : for 1 <br> 2 : for 2 <br> 3+ : for 3+ |
+| 8814 | Both Team To Score X Runs (X = {01,02,03,04,05,06,07,08,09,10}) | y : for yes <br> n : for no |
+| 8815 | Extra Inning Yes/No | y : for yes <br> n : for no |
+| 8816 | Total Hits | o : for over <br> u : for under |
+| 8817 | Hits Result | h : for home team <br> a : for away team <br> d : for draw |
+| 8818 | Team with Highest Inning Score | h : for home team <br> a : for away team <br> d : for draw |
+| 8819 | Lead After X Innings (X = {02,03,04,06,07}) | h : for home team <br> a : for away team <br> d : for draw |
+| 8820 | Race To X Runs (X = {02,03,04,05,06,07}) | h : for home team <br> a : for away team <br> n : for neither |
+| 8821 | First Team To Score | h : for home team <br> a : for away team |
+| 8822 | Winning Margin (Baseball) | h1 : Home To Win By 1 Run <br> h2 : Home To Win By 2 Runs <br> h3 : Home To Win By 3 Runs <br> h4+ : Home To Win By 4+ Runs <br> a1 : Away To Win By 1 Run <br> a2 : Away To Win By 2 Runs <br> a3 : Away To Win By 3 Runs <br> a4+ : Away To Win By 4+ Runs |
+| 8823 | X Inning Hits Handicap (X = {01,02,03,04,05,06,07,08,09}) | h : for home team <br> a : for away team |
+| 8824 | X Inning Total Hits (X = {01,02,03,04,05,06,07,08,09}) | o : for over <br> u : for under |
+| 8825 | Moneyline and Total Runs | ho : for home/over<br>hu : for home/under<br>ao : for away/over<br>au : for away/under |
+| 8826 | Total Runs (Bands) | 1-2 : for 1-2 <br> 3-4 : for 3-4 <br> 5-6 : for 5-6 <br> 7-8 : for 7-8 <br> 9-10 : for 9-10 <br> 11-12 : for 11-12 <br> 13-14 : for 13-14 <br> 15+ : for 15+ |
+| 8827 | Last Team To Score (Baseball) | h : for home team <br> a : for away team |
+| 8828 | To Win Series | h : for home team <br> a : for away team |
+| 8829 | Series Games Handicap | h : for home team <br> a : for away team |
+| 8830 | Series Total Games | o : for over <br> u : for under |
+| 8831 | Series Correct Score (Best of 7) | 4-0 : for 4-0 <br> 4-1 : for 4-1 <br> 4-2 : for 4-2 <br> 4-3 : for 4-3 <br> 3-4 : for 3-4 <br> 2-4 : for 2-4 <br> 1-4 : for 1-4 <br> 0-4 : for 0-4 |
+| 8831 | Series Correct Score (Best of 5) | 3-0 : for 3-0 <br> 3-1 : for 3-1 <br> 3-2 : for 3-2 <br> 2-3 : for 2-3 <br> 1-3 : for 1-3 <br> 0-3 : for 0-3 |
+| 8832 | Series Leader After Game 3 | h : for home team <br> a : for away team |
+| 8833 | Series Leader After Game 4 | h : for home team <br> a : for away team <br> d : for draw |
+| 8834 | Series Correct Score After Game 3 | 2-1 : for 2-1 <br> 3-0 : for 3-0 <br> 0-3 : for 0-3 <br> 1-2 : for 1-2 |
+| 8835 | Series Correct Score After Game 4 | 3-1 : for 3-1 <br> 4-0 : for 4-0 <br> 2-2 : for 2-2 <br> 0-4 : for 0-4 <br> 1-3 : for 1-3 |
 | 9001 | Map X Moneyline | h : for home team <br>a : for away team |
 | 9002 | Map X Total Kills Handicap |h : for home team <br>a : for away team|
 | 9003 | Map X Total Kills Over/Under |o : for over  <br>u : for under |
