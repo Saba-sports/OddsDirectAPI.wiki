@@ -323,6 +323,23 @@
 | 3916 | Leading Team After Set X First Y Points Played |h : for home team <br>a : for away team |
 | 3917 | Set X Points Correct Score (15 Points) |15:0 – for 15-0<br>15:1 – for 15-1<br>:<br>:<br>15:13 – for 15-13<br>0:15 – for 1-15<br>1:15 – for 1-15<br>:<br>:<br>13:15 – for 13-15<br>aos – for other score|
 | 3918 | Set X Moneyline |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
+| 8800 | Run Line |h : for home team <br>a : for away team |
 | 9001 | Map X Moneyline | h : for home team <br>a : for away team |
 | 9002 | Map X Total Kills Handicap |h : for home team <br>a : for away team|
 | 9003 | Map X Total Kills Over/Under |o : for over  <br>u : for under |
