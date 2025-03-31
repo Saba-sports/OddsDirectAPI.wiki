@@ -488,7 +488,7 @@ Authorization: Bearer {JWT token}
 | Name | Format | Description | Queryable | Query Example |
 |------|--------|-------------|-----------|----------------|
 | latestliveperiod | int | Specifies current period. | No | — |
-| hidelivescore | int | Hide live score.<br/>0=show, 1=hide | No | — |
+| hidelivescore | int | Hide live score.<br/>0=show, 1=hide<br/>2=hide over/ball，only show runs/wicket<br/>3=hide ball，only show runs/wicket/over | No | — |
 | battinggroupnumber | int | Who bats first.<br/>1=home, 2=away | No | — |
 | turn | int | Turn.<br/>0=default, 1=home, 2=away | No | — |
 | firstinnshomeruns | int | Home team 1st innings runs | No | — |
