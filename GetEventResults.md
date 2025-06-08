@@ -32,13 +32,16 @@ Authorization: Bearer {JWT token}
             "eSportGroup": int?, 
             "gameSession": int, 
             "isTest": bool, 
+            "leagueIconUrl": string,
             "events": [ 
                 { 
                     "eventId": int, 
                     "homeId": int, 
                     "homeName": string, 
+                    "homeIconUrl": string,
                     "awayId": int, 
                     "awayName": string, 
+                    "awayIconUrl": string,
                     "htHomeScore": string, 
                     "htAwayScore": string, 
                     "homeScore": string, 
@@ -128,6 +131,7 @@ Authorization: Bearer {JWT token}
 |eSportGroup|int?|Specifies the information of league.<br/>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No| — |
 |gameSession|int|Specifies the total games of the event.|No| — |
 |isTest|bool|Specifies whether the event is test.|No| — |
+|leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
 |events|Object Array|Specifies the event information.|No| — |
 
 #### Events Object
@@ -136,8 +140,10 @@ Authorization: Bearer {JWT token}
 |eventId|int|Specifies the identifier of the event.	|Yes| $filter=eventid eq 38255274 |
 |homeId|int|Specifies the identifier of the home team.|Yes| $filter=homeId eq 17892 |
 |homeName|string|Specifies the name of the home team. |Yes| $filter=contains(homename,'Field') |
+|homeIconUrl|string|Specifies the URL of the home team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_home.png <br>Please replace domain with the domain returned by homeIconUrl |No|-|
 |awayId|int|Specifies the identifier of the away team. |Yes| $filter=awayid eq 714227 |
 |awayName|string|Specifies the name of the away team. |Yes| $filter=contains(awayname,'Lakers') |
+|awayIconUrl|string|Specifies the URL of the away team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_away.png <br>Please replace domain with the domain returned by awayIconUrl|No|-|
 |htHomeScore|string|Specifies the 1st half score of the home team. |No| — |
 |htAwayScore|string|Specifies the 1st half score of the away team. |No| — |
 |homeScore|string|Specifies the score of the home team. |No| — |
