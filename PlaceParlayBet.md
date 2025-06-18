@@ -32,7 +32,6 @@ Authorization: Bearer {JWT token}
         "combos": [
         {
             "combotype": string,
-            "comboTypeName" : string,
             "stake": int
         }],
         "language": string
@@ -127,6 +126,7 @@ Authorization: Bearer {JWT token}
     {
         "comboPrice": double,
         "comboType": string,
+        "comboTypeName" : string,
         "stake": int,
         "betCount": int,
         "maxBet": decimal,
