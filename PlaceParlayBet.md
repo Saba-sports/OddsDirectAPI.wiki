@@ -32,6 +32,7 @@ Authorization: Bearer {JWT token}
         "combos": [
         {
             "combotype": string,
+            "comboTypeName" : string,
             "stake": int
         }],
         "language": string
@@ -64,6 +65,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |comboType|string| |Yes|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
+| comboTypeName |string| Specifies the name of parlay combo category.                                                           |
 |stake|int| |Yes|Specifies the stake amount of the bet.|
 
 ## **Response**
