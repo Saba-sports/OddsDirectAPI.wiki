@@ -65,7 +65,6 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |comboType|string| |Yes|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
-| comboTypeName |string| Yes |Specifies the name of parlay combo category.                                                           |
 |stake|int| |Yes|Specifies the stake amount of the bet.|
 
 ## **Response**
@@ -139,6 +138,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |
 |comboPrice|double|Specifies the combination of the parlay odds |
 |comboType|string|<p>Specifies the information of the parlay combo category.</p><p>please refer to **Parlay Combo Enumeration** below. </p>|
+|comboTypeName|string|Specifies the name of parlay combo category.                                                           |
 |stake|int|Specifies the stake amount of the bet.|
 |betCount|int|Specifies the betting stake count. |
 |maxBet|decimal|Specifies the maximum bet amount for the market.|
