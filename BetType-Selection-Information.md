@@ -739,7 +739,7 @@
 | 9737 | Away Batsman Fours | o : for over <br>u : for under|
 | 9738 | Home 1st Inns Batsman Fours | o : for over <br>u : for under|
 | 9739 | Away 1st Inns Batsman Fours | o : for over <br>u : for under|
-| 13000 | Handicap | h : for home team <br>a : for away team|
+| 13000 | FT.1X2 | 1 : for home team <br> x : for draw <br> 2 : for away team|
 | 13001 | Double Chance | hd : for Home/Draw <br> ha : for Home/Away <br> da : for Draw/Away|
 | 13002 | Winner (incl. overtime) | h : for home team <br>a : for away team|
 | 13003 | Handicap (incl. overtime) | h : for home team  <br> a : for away team|
