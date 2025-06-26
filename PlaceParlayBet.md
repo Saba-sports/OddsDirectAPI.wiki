@@ -20,14 +20,16 @@ Authorization: Bearer {JWT token}
             "marketid": int,
             "point": decimal,
             "key": string,
-            "price": decimal
+            "price": decimal,
+            "betType": int
         }, 
         {
             "sporttype": int,
             "marketid": int,
             "point": decimal,
             "key": string,
-            "price": decimal
+            "price": decimal,
+            "betType": int
         }],
         "combos": [
         {
@@ -59,6 +61,7 @@ Authorization: Bearer {JWT token}
 |point|decimal|8.2|Yes|Specifies the point spread.|
 |key|string|10|Yes|Specifies the key of the selection.|
 |price|decimal|8.2|Yes|Specifies the price.|
+|betType|int| |No|Check if the key is valid, if provided.|
 
 ##### **Combos**
 | Parameter | Format | Length |Mandatory | Description |
