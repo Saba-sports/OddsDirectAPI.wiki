@@ -24,13 +24,15 @@ Authorization: Bearer {JWT token}
       "sportType": int,
       "marketId": int,
       "point": decimal?,
-      "key": string
+      "key": string,
+      "betType": int
     },
     {
       "sportType": int,
       "marketId": int,
       "point": decimal?,
-      "key": string
+      "key": string,
+      "betType": int
     }
   ]
 }
@@ -48,6 +50,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes|Specifies the identifier of the market.|
 |point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
 |key|string|Yes|10|Specifies the key of the selection.|
+|betType|int| |No|Check if the key is valid, if provided.|
 
 ## **Response**
 ```
