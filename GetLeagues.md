@@ -15,6 +15,7 @@ Authorization: Bearer {JWT token}
 | from | Specific the start date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | until | Specific the end date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | language | Specific the language of the response context |
+| isVirtual | Whether to query virtual events. true = query only virtual events, false = exclude virtual events, omitted = query all events. |
 
 ## Response
 ```
