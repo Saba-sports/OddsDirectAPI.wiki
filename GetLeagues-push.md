@@ -15,6 +15,7 @@ Accept-Encoding: br, gzip, deflate(If Header is available)
 | until | Specific the end date of the data. It can be inputted separately |
 | language | Specific the language of the response content |
 | token | Get the JWT token through /login or /refreshToken |
+| isVirtual | Whether to query virtual events. true = query only virtual events, false = exclude virtual events, omitted = query all events. |
 
 ## Response
 ```
