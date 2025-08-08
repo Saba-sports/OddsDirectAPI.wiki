@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.24
-* isVirtual parameter for `GetSports`, `GetSports Push`, `GetLeagues`, `GetLeagues Push`, 
+* support isVirtual parameter for `GetSports`, `GetSports Push`, `GetLeagues`, `GetLeagues Push`, 
 
 ### v1.23
 * GetPromotion support Additional Odata Query Parameter `currency`
