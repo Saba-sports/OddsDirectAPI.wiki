@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.25
-* add priceOption = 2 (better odds) to `PlaceParlayBet`
+* adjust priceOption = 1 (better odds) & priceOption = 2 (any odds) to `PlaceParlayBet`
 
 ### v1.24
 * support isVirtual parameter for `GetSports`, `GetSports Push`, `GetLeagues`, `GetLeagues Push`
