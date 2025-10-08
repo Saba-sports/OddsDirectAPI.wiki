@@ -126,7 +126,7 @@ Authorization: Bearer {JWT token}
 | resettles       |ResettlesInfo| Specifies an array of resettle information.                                                                                                                   |
 | resourceId      |string| X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|
 | settlementTime  |datetime?| The date&time this ticket was settled.|
-
+| maxPayOut       |decimal| The maximum amount you can win.|
 #### **parlayInfo**
 ```
 [
