@@ -69,7 +69,8 @@ Authorization: Bearer {JWT token}
         "parlayInfo": ParlayInfo[],
         "resettles": ResettlesInfo[],
         "resourceId": string,
-        "settlementTime": DateTime?
+        "settlementTime": DateTime?,
+        "maxPayout" : decimal
     }
 ]
 
