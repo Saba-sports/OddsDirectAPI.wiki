@@ -280,6 +280,42 @@
 | 650 | Quarter X Ending Game | 0:0 : The last digit of the winning&losing team's score is 0 <br> 0:1 : The last digit of the winning team's score is 0, losing team is 1 <br> 0:2 : The last digit of the winning team's score is 0, losing team is 2 <br> : <br> : <br> 9:8 : The last digit of the winning team's score is 9, losing team is 8 <br> 9:9 : The last digit of the winning team's score is 9, losing team is 9|
 | 651  | Quarter X Home Team Over/Under (dec) | O : Over<br>U : Under |
 | 652  | Quarter X Away Team Over/Under (dec) | O : Over<br>U : Under |
+|653|Player Points At Least|"14+, 16+..."|
+|654|Player Points Over/Under|o : for Over <br>u : for Under|
+|655|Player Points Exact|"14, 16, ..."|
+|656|Player Assists At Least|"14+, 16+..."|
+|657|Player Assists Over/Under|o : for Over <br>u : for Under|
+|658|Player Assists Exact|"14, 16, ..."|
+|659|Player Rebounds At Least|"14+, 16+..."|
+|660|Player Rebounds Over/Under|o : for Over <br>u : for Under|
+|661|Player Rebounds Exact|"14, 16, ..."|
+|662|Player 3PT FG Made At Least|"14+, 16+..."|
+|663|Player 3PT FG Made Over/Under|o : for Over <br>u : for Under|
+|664|Player 3PT FG Made Exact|"14, 16, ..."|
+|665|Player Blocks At Least|"14+, 16+..."|
+|666|Player Blocks Over/Under|o : for Over <br>u : for Under|
+|667|Player Steals At Least|"14+, 16+..."|
+|668|Player Steals Over/Under|o : for Over <br>u : for Under|
+|669|Player Points-Rebounds-Assists At Least|"14+, 16+..."|
+|670|Player Points-Rebounds-Assists Over/Under|o : for Over <br>u : for Under|
+|671|Player Rebounds-Assists At Least|"14+, 16+..."|
+|672|Player Rebounds-Assists Over/Under|o : for Over <br>u : for Under|
+|673|Player Points-Rebounds Over/Under|o : for Over <br>u : for Under|
+|674|Player Steals-Blocks Over/Under|o : for Over <br>u : for Under|
+|675|Player Performance and Others| "01, 02..." Flexible odds based on player stats and team results|
+|676|Player Performance Doubles and Others| "01, 02..." Flexible odds based on player stats and team results|
+|677|Player Double Double|y : for Yes <br>n : for No|
+|678|Player Performance Triples and Others| "01, 02..." Flexible odds based on player stats and team results|
+|679|Player Triple Double|y : for Yes <br>n : for No|
+|680|Most Points Scored|01 : PlayerName A <br>02 : PlayerName B|
+|681|Most Rebounds|01 : PlayerName A <br>02 : PlayerName B|
+|682|Most Steals|01 : PlayerName A <br>02 : PlayerName B|
+|683|Most Assists|01 : PlayerName A <br>02 : PlayerName B|
+|684|Most 3-Point Shots Scored|01 : PlayerName A <br>02 : PlayerName B|
+|685|Player Points Bands|"0-7,8-10, ..."|
+|686|Player Assists Bands|"0-7,8-10, ..."|
+|687|Player Rebounds Bands|"0-7,8-10, ..."|
+|688|Player 3PT FG Made Bands|"0-7,8-10, ..."|
 | 701 | Match Handicap |h : for home team <br>a : for away team|
 | 702 | Match Number of Games |o : for over  <br>u : for under|
 | 703 | Match Correct Score | 0-2 : 0 – 2 <br>1-2 : 1 – 2 <br>2-0 : 2 – 0 <br>2-1 : 2 – 1|
