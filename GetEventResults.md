@@ -109,7 +109,22 @@ Authorization: Bearer {JWT token}
                                 "status": string 
                             } 
                         ] 
-                    } 
+                    },
+                    "playerDetails": {
+                        "1302599": {
+                            "points": null,
+                            "assists": null,
+                            "rebounds": null,
+                            "threePtFgMade": "8",
+                            "blocks": null,
+                            "steals": null,
+                            "otherInfo": "1302599,918747",
+                            "playerId": "1302599",
+                            "teamId": "918747",
+                            "playerName": "Player A (Aces)",
+                            "teamName": "Las Vegas Aces (W)"
+                        }
+                    }
                 } 
             ] 
         } 
@@ -161,6 +176,7 @@ Authorization: Bearer {JWT token}
 |eventTime|DateTime|Specifies the start time for the event. (time zone GMT+0) |No| — |
 |soccerDetail| SoccerDetail Array|Specifies the soccer detail information. |No| — |
 |eSportMapDetail| eSportMapDetail Array|Specifies the E-Sport detail information. |No| — |
+|playerDetails| playerDetail Dict|Specifies the basketball player statistics information. |No| - |
 
 ### SessionScores / OverTimeScores 
 | Parameter | Format | Description | Queryable |  Query Example |
@@ -215,3 +231,19 @@ Authorization: Bearer {JWT token}
 |homeScore|string|Specifies the score of the home team. |No| — |
 |awayScore|string|Specifies the score of the away team.|No| — |
 |status|string|Specifies the status of the map. <br>Refund FT, Refund HT, Refund, Completed|No| — |
+
+### playerDetails
+|Parameter | Format | Description | Queryable |  Query Example | 
+| ------ | ------ | ------ | ------ | ------ |
+|playerDetails.{playerId} | object PlayerStats | Stats and metadata for a single player; the key itself is the player's ID (e.g., "1302599").|No| — |
+|points | string \| null (numeric string) | Player points value used for betting (e.g., thresholds/targets). null if not available.|No| — |
+|assists | string \| null (numeric string) | Player assists value used for betting. null if not available.|No| — |
+|rebounds | string \| null (numeric string) | Player rebounds value used for betting. null if not available.|No| — |
+|threePtFgMade | string \| null (numeric string) | Player 3-point field goals made, used for betting. null if not available.|No| — |
+|blocks | string \| null (numeric string) | Player blocks value used for betting. null if not available.|No| — |
+|steals | string \| null (numeric string) | Player steals value used for betting. null if not available.|No| — |
+|otherInfo | string "playerId,teamId" | Auxiliary info combining playerId and teamId as a comma-separated string (e.g., "1302599,918747").|No| — |
+|playerId | string | Unique identifier of the player (e.g., "1302599").|No| — |
+|teamId | string | Unique identifier of the team (e.g., "918747").|No| — |
+|playerName | string | Display name of the player, often including team short name in parentheses (e.g., "Player A (Aces)").|No| — |
+|teamName | string | Team display name (e.g., "Las Vegas Aces (W)"; (W) may denote the women’s team).|No| — |
