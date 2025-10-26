@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.26
-* support bet type 653 ~ 688 for basketball player bet type.
+* support bet type 653 ~ 688 for basketball player bet type. & `GetEventResults` add `playerDetails`
 
 ### v1.25
 * adjust priceOption = 1 (better odds) & priceOption = 2 (any odds) to `PlaceParlayBet`
