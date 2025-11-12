@@ -13,6 +13,8 @@ More specifically, we will focus on:
 The Odds Direct API is currently with the **v1** version. 
 
 <details open><summary>Version v1</summary>
+### v1.26
+* GetEvents / GetMarkets add new output CanHybridParlay
 
 ### v1.26
 * support bet type 653 ~ 688 for basketball player bet type. & `GetEventResults` add `playerDetails`
