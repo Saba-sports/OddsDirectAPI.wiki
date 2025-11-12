@@ -50,7 +50,6 @@ Authorization: Bearer {JWT token}
 	"isLive": bool,
 	"isParlay": bool,
 	"isCashout": bool,
-	"CanHybridParlay": bool,
 	"isVirtualEvent": bool,
     "canHybridParlay": bool,
 	"hasLiveMarket": bool,
@@ -98,7 +97,6 @@ Authorization: Bearer {JWT token}
 |isParlay|bool|Specifies whether the event is parlay.|Yes|$filter=isparlay eq true|
 |canHybridParlay|bool|Specifies whether the event support hybrid parlay.|Yes|$filter=canHybridParlay eq true|
 |isCashout|bool|Specifies whether the event supports cashout.|Yes|$filter=iscashout eq true|
-|canHybridParlay|bool|Specifies whether the event supports HybridParlay|Yes|$filter=canhybridparlay eq true|
 |isVirtualEvent|bool|Specifies whether the event is a virtual game.|Yes|$filter=isvirtualevent eq true|
 |hasLiveMarket|bool|Specifies the event has a live market.|No|—|
 |marketCount|int|Specifies the amount of markets for each event.|No|—|
