@@ -52,7 +52,7 @@ Authorization: Bearer {JWT token}
 	"isCashout": bool,
 	"CanHybridParlay": bool,
 	"isVirtualEvent": bool,
-"canHybridParlay": bool,
+    "canHybridParlay": bool,
 	"hasLiveMarket": bool,
 	"marketCount": int,
 	"marketCategories": int[],
