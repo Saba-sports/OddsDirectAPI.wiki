@@ -36,13 +36,23 @@ Authorization: Bearer {JWT token}
             "combotype": string,
             "stake": int
         }],
-        "language": string
+        "language": string,
+        "BetBuilderPlusInfos": [
+        {
+            "marketIds": int[],
+            "price": decimal,
+            "eventId": int
+        }
+        ]
+    },
+    "isBetBuilderPlus": bool
     }
 }
 ```
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |betInfo|BetInfo|Yes|Specifies an array of bet information.|
+|isBetBuilderPlus|bool|Yes|Specifies whether BetBuilderPlus.|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                  |
@@ -52,13 +62,14 @@ Authorization: Bearer {JWT token}
 |tickets|Tickets Array| |Yes| Specifies an array of the ticket information.                                                                                                                                                                                                |
 |combos|Combos Array| |Yes| Specifies an array of combo information.                                                                                                                                                                                                     |
 |language|string| |--| Specific the language of the response context.                                                                                                                                                                                               |
-
+|BetBuilderPlusInfos|BetBuilderPlusInfo Array| |--| Specifies an array of bet builder plus information (when isBetBuilderPlus = true).                                                                                                                                                                                              |
 ##### **Tickets**
 | Parameter | Format | Length | Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |sportType|int| |Yes|Specifies the identifier of the sport.|
 |marketId|int| |Yes|Specifies the identifier of the market.|
 |point|decimal|8.2|Yes|Specifies the point spread.|
+|point2|decimal|8.2|Yes|Specifies the secondary point spread.(if applicable).default is null.|
 |key|string|10|Yes|Specifies the key of the selection.|
 |price|decimal|8.2|Yes|Specifies the price.|
 |betType|int| |No|Check if the key is valid, if provided.|
@@ -67,7 +78,14 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |comboType|string| |Yes|Specifies the name of parlay combo category.<br>please refer to **[Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)** below.|
-|stake|int| |Yes|Specifies the stake amount of the bet.|
+|stake|int| |Yes|Specifies the calculated price of the bet builder plus group.|
+
+##### **BetBuilderPlusInfo**
+| Parameter | Format | Length |Mandatory | Description |
+| ------ | ------ | ------ | ------ | ------ |
+|marketIds|int[]| |Yes|Specifies the market ids included in this bet builder plus group.|
+|price|decimal| |Yes|Specifies the stake amount of the bet.|
+|eventId|decimal| |Yes|Specifies the identifier of the event.|
 
 ## **Response**
 ```
