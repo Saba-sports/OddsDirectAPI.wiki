@@ -187,6 +187,5 @@ Authorization: Bearer {JWT token}
 |betType|int|Specifies the type of the betting.|
 |key|int|Specifies the key of the selection.|
 |pointRangeType|string|Specifies the point range type for the rule e.g. greater than, greater than or equal|
-|pointRangeValue|decimal?|Specifies the point range value for the rule.
-null when pointRangeType is None.|
+|pointRangeValue|decimal?|Specifies the point range value for the rule. null when pointRangeType is None.|
 |ruleType|string|Specifies the rule type/description for grey out.|
