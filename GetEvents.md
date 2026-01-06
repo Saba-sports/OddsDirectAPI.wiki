@@ -50,7 +50,7 @@ Authorization: Bearer {JWT token}
 	"isLive": bool,
 	"isParlay": bool,
 	"isCashout": bool,
-        "supportBetBuilderPlus": bool,
+    "supportBetBuilderPlus": bool,
 	"isVirtualEvent": bool,
 	"hasLiveMarket": bool,
 	"marketCount": int,
