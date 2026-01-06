@@ -42,7 +42,7 @@ Authorization: Bearer {JWT token}
         "showCategory": string,
 	"sort": int,
 	"combo": int,
-	"canHybridParlay": bool,
+	"supportBetBuilderPlus": bool,
 	"selections": SelectionInfo[]
 }
 ```
@@ -55,7 +55,7 @@ Authorization: Bearer {JWT token}
 |marketId|int|Specifies the identifier of the market.|Yes|$filter=marketId eq 274175476|
 |maxBet|decimal|Specifies the maximum bet amount for the market.|No|—|
 |isLive|bool|Specifies whether the game is live.|Yes|$filter=islive eq true|
-|canHybridParlay|bool|GetMarkets is support hybrid parlay.|Yes|$filter=canHybridParlay eq true|
+|supportBetBuilderPlus|bool|GetMarkets is support hybrid parlay.|Yes|$filter=canHybridParlay eq true|
 |marketStatus|string|Specifies the status of the market.<br>running / suspend / closePrice / closed|Yes|$filter=marketStatus eq 'running'|
 |gameMap|short?|Specifies the map of game; Only for E-Sport<br>when sport type = 43 and bet type in 9001-9142 |No|—|
 |gameRound|short?|Specifies the round of game; Only for E-Sport<br>when sport type = 43 and bet type = 9007, 9011, 9027, 9062, 9068, 9070, 9071, 9072, 9073, 9077, 9089|No|—|
