@@ -33,7 +33,8 @@ Authorization: Bearer {JWT token}
       "point": decimal?,
       "key": string,
       "betType": int
-    }
+    },
+   "IsBetBuilderPlus": bool
   ]
 }
 ```
@@ -42,6 +43,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |-------------------------------------------------|
 | language      | string                 | --        | Specifies the language of the response context. |
 |parlayTickets|ParlayTicketInfo Array|Yes| Specifies the information of parlay tickets.    |
+|IsBetBuilderPlus|bool|Yes| Specifies whether BetBuilderPlus.    |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
@@ -49,6 +51,7 @@ Authorization: Bearer {JWT token}
 |sportType|int| |Yes|Specifies the identifier of the sport.|
 |marketId|int| |Yes|Specifies the identifier of the market.|
 |point|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
+|point2|decimal?|8.2| |Specifies the point spread.<br>default is 0.|
 |key|string|Yes|10|Specifies the key of the selection.|
 |betType|int| |No|Check if the key is valid, if provided.|
 
@@ -105,7 +108,26 @@ Authorization: Bearer {JWT token}
             "liveHomeScore": int,
             "liveAwayScore": int
         }
-    ]
+    ],
+    "betBuilderPlusInfos": [
+        {
+            "marketIds": int[],
+            "price": decimal,
+            "eventId": int
+        }
+    ],
+    "greyOutRules": {
+        "{eventId}": [
+            {
+                "eventId": int,
+                "betType": int,
+                "key": string,
+                "pointRangeType": string,
+                "pointRangeValue": decimal?,
+                "ruleType": string
+            }
+        ]
+    }
 }
 ```
 | Parameter | Format | Description |
@@ -146,3 +168,25 @@ Authorization: Bearer {JWT token}
 |marketId|int|Specifies the identifier of the market.|
 |minOdds|decimal|Specifies Min odds Setting By Market.|
 
+#### **BetBuilderPlusInfo**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|marketIds|int[]|Specifies the market ids included in this bet builder plus group.|
+|price|decimal|Specifies the calculated price of the bet builder plus group.|
+|eventId|int|Specifies the identifier of the event.|
+
+#### **GreyOutRules**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId|GreyOutRule Array|Specifies an array of grey out rules under the event.|
+
+#### **GreyOutRule**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId|int|Specifies the identifier of the event.|
+|betType|int|Specifies the type of the betting.|
+|key|int|Specifies the key of the selection.|
+|pointRangeType|string|Specifies the point range type for the rule e.g. greater than, greater than or equal|
+|pointRangeValue|decimal?|Specifies the point range value for the rule.
+null when pointRangeType is None.|
+|ruleType|string|Specifies the rule type/description for grey out.|
