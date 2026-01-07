@@ -52,7 +52,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Mandatory | Description |
 | ------ | ------ | ------ | ------ |
 |betInfo|BetInfo|Yes|Specifies an array of bet information.|
-|isBetBuilderPlus|bool|Yes|Specifies whether BetBuilderPlus.|
+|isBetBuilderPlus|bool|No|Specifies whether BetBuilderPlus.|
 
 #### **BetInfo**
 | Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                  |
