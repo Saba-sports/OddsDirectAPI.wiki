@@ -43,7 +43,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ |-------------------------------------------------|
 | language      | string                 | --        | Specifies the language of the response context. |
 |parlayTickets|ParlayTicketInfo Array|Yes| Specifies the information of parlay tickets.    |
-|IsBetBuilderPlus|bool|Yes| Specifies whether BetBuilderPlus.    |
+|IsBetBuilderPlus|bool|No| Specifies whether BetBuilderPlus.    |
 
 #### **ParlayTicketInfo**
 | Parameter | Format | Length | Mandatory | Description |
