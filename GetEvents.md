@@ -171,8 +171,8 @@ Authorization: Bearer {JWT token}
 |delayLive|bool|Specifies whether the event is delaying.|No|—|
 |gameStatus|byte|Specifies the status for the game.<br>1=PRC; 2=PPen; 3=VAR; 4=Penalty; 5=Injury; 6=Sudden Death |No|—|
 |inPlayTime|string|Specifies the steps of the event is going.|No|Applicable to soccer (1)/basketball (2)/American football (3)/ice hockey ball (4)/virtual basketball (134)|
-|liveHomeScore|int|Specifies the current score of home team.|No|—|
-|liveAwayScore|int|Specifies the current score of away team.|No|—|
+|liveHomeScore|int|Specifies the current score of home team.<br/>(Pingoal matches do not display scores; please refer to streaming.)|No|—|
+|liveAwayScore|int|Specifies the current score of away team.<br/>(Pingoal matches do not display scores; please refer to streaming.)|No|—|
 
 #### **SoccerInfo**
 ```
