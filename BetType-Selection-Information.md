@@ -787,4 +787,4 @@
 | 13009 | Quarter X Handicap | h : home team name <br> a : away team name|
 | 13010 | Quarter X Home Team Total Over/Under | o : for over <br>u : for under|
 | 13011 | Quarter X Away Team Total Over/Under | o : for over <br>u : for under|
-| 13019 | Odds/Even | o : for odds <br>u : for even|
+| 13019 | Odds/Even | h : for odds <br>a : for even|
