@@ -81,7 +81,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter       | Format | Description                                                                                                                                                   |
 |-----------------| ------ |---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| legWinLose      | object<string, string> | The status of each parlay combo in BetBuilder+ by match (this column only shows up in BetBuilder+) |
+| legWinLose      | object<string, string> | Ticket status for each sub-bet; field visible only for BetBuilder+ entries. |
 | transId         |long| Specifies the transaction number of saba system.                                                                                                              |
 | memberId        |string| The customer member Id.                                                                                                                                       |
 | operatorId      |string| Specifies the identifier of the operator.                                                                                                                     |
