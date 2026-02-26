@@ -22,8 +22,8 @@ Authorization: Bearer {JWT token}
 [
     {
         "legWinLose": {
-            "<eventId_1>": string,
-            "<eventId_2>": string
+            "<matchId_1>": string,
+            "<matchId_2>": string
         },
         "transId": long,
         "memberId": string,
