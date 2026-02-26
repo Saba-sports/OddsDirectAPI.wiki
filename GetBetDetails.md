@@ -21,6 +21,10 @@ Authorization: Bearer {JWT token}
 ```
 [
     {
+        "legWinLose": {
+            "<eventId_1>": string,
+            "<eventId_2>": string
+        },
         "transId": long,
         "memberId": string,
         "operatorId": string,
@@ -77,6 +81,7 @@ Authorization: Bearer {JWT token}
 ```
 | Parameter       | Format | Description                                                                                                                                                   |
 |-----------------| ------ |---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| legWinLose      | object<string, string> | BetBuilder+ 各別串關組合的 status( BetBuilder+ 才會顯示該欄位) |
 | transId         |long| Specifies the transaction number of saba system.                                                                                                              |
 | memberId        |string| The customer member Id.                                                                                                                                       |
 | operatorId      |string| Specifies the identifier of the operator.                                                                                                                     |
