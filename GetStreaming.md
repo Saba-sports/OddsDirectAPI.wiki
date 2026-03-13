@@ -32,3 +32,8 @@ Authorization: Bearer {JWT token}
 |streamingUrlNonCN|string?|Streaming URL for .m3u8 format (For non China visitor)|No|—|
 |streamingUrlStreamer|string?|Streaming URL for Streamer|No|—|
 
+## streamingUrlH5 (GLive) Embedded Guide
+Please add the script below on the page where you load the video player:
+```
+<script src="https://gls.liveplugins.com/embed.js" data-site-id="gls"></script>
+```
