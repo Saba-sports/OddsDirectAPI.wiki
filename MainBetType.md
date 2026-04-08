@@ -9,4 +9,5 @@
 | 43 | 1(Handicap),3(Over/Under),20(Money Line),9001(Map X Moneyline),9088(Correct Map Score) |
 | 50 | 501(Match Winner),9404(Home Inns Runs),9405(Away Inns Runs),9607(Home Over X Runs),9608(Away Over X Runs)|
 | 56 | 1(Handicap),2(Odd/Even),3(Over/Under),7(1H Handicap),8(1H Over/Under),12(1H Odds/Even),20(Money Line)|
+| 134 | 13002(Match Winner), 13003(Handicap), 13004(Over/Under), 13007(Quarter X 1X2), 13008(Quarter X Over/Under), 13009(Quarter X Handicap)|
 | Other Sports | 1(Handicap),2(Odd/Even),3(Over/Under),20(Money Line) |
