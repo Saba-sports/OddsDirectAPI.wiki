@@ -1,6 +1,5 @@
 | GroupID | GroupName                    |
 |---------|------------------------------|
-| 0       | None                         |
 | 1       | Major League                 |
 | 2       | Minor League 1               |
 | 3       | Minor League 2               |
@@ -50,7 +49,6 @@
 | 96      | King of Glory Tier 3         |
 | 97      | King of Glory Tier 4         |
 | 98      | King of Glory Tier 5         |
-| 99      | Testing League Group         |
 | 109     | CrossFire                    |
 | 111     | League of Legends: Wild Rift |
 | 112     | Streamer                     |
