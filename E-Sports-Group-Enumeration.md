@@ -58,7 +58,6 @@
 | 115     | Call of Duty: Mobile         |
 | 116     | PUBG Mobile                  |
 | 121     | Free Fire                    |
-| 149     | TESTING TRAINNING 12/04/2021 |
 | 150     | Apex Legends                 |
 | 151     | SABA E-Sports PinGoal        |
 | 152     | Age of Empires               |
