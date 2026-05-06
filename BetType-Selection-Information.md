@@ -116,14 +116,14 @@
 | 226 | Which combination will happen first in next 1 min | 26 : goal / free kick / goal kick <br>36 : corner / throw in <br>1 : none |
 | 227 |	Which combination will happen first in next 5 mins | 194 : goal / booking / penalty <br>4 : corner <br>1 : none |
 | 319 | Goalscorer - Anytime | 01~40 : Player Name |
-| 320 | x-th Goalscorer |  x : 01-08 /r/n 01~40 : Player Name |
-| 321 | Home Team x-th Goalscorer | x : 01-08 /r/n 01~30 : Player Name |
-| 322 | Away Team x-th Goalscorer | x : 01-08 /r/n 01~30 : Player Name |
+| 320 | x-th Goalscorer |  x : 01-08 <br> 01~40 : Player Name |
+| 321 | Home Team x-th Goalscorer | x : 01-08 <br> 01~30 : Player Name |
+| 322 | Away Team x-th Goalscorer | x : 01-08 <br> 01~30 : Player Name |
 | 323 | Score And Team Win | 01~40 : Player Name |
 | 324 | Score And Team Draw | 01~40 : Player Name |
 | 325 | Score And Team Lose | 01~40 : Player Name |
 | 329 | Player To Score 2+ | 01~40 : Player Name |
-| 334 | Player To Score Exactly x | x : 01-03 /r/n 01~40 : Player Name |
+| 334 | Player To Score Exactly x | x : 01-03 <br> 01~40 : Player Name |
 | 335 | Anytime Card | 01~60 : Player Name |
 | 336 | First Card | 01~60 : Player Name |
 | 337 | Red Card | 01~60 : Player Name |
