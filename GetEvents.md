@@ -46,6 +46,7 @@ Authorization: Bearer {JWT token}
 	"countryCode": string,
 	"gameSession": int,
 	"parentId": int,
+        "childMatchType": int,
 	"isTest": bool,
 	"isLive": bool,
 	"isParlay": bool,
@@ -92,6 +93,7 @@ Authorization: Bearer {JWT token}
 |countryCode|string|Specifies the identifier of the country.|No|—|
 |gameSession|int|Specifies the total games of the event.|No|—|
 |parentId|int|Specifies the identifier of the parent event.|No|—|
+|childMatchType|int|Specifies the type of the child match.|No|—|
 |isTest|bool|Specifies whether the event is test.|No|—|
 |isLive|bool|Specifies whether the event is live.|Yes|$filter=islive eq true|
 |isParlay|bool|Specifies whether the event is parlay.|Yes|$filter=isparlay eq true|
