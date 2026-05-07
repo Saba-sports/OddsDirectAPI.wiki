@@ -14,7 +14,7 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
-### v1.27
+### v1.28
 * `GetEventsResults` add new output `baseballHits`
 
 ### v1.27
