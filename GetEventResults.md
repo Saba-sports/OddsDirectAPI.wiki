@@ -124,6 +124,11 @@ Authorization: Bearer {JWT token}
                             "playerName": "Player A (Aces)",
                             "teamName": "Las Vegas Aces (W)"
                         }
+                    },
+                    "baseballHits": {
+                        "homeScore": string, 
+                        "awayScore": string,
+                        "isRefund": bool
                     }
                 } 
             ] 
@@ -177,8 +182,9 @@ Authorization: Bearer {JWT token}
 |soccerDetail| SoccerDetail Array|Specifies the soccer detail information. |No| — |
 |eSportMapDetail| eSportMapDetail Array|Specifies the E-Sport detail information. |No| — |
 |playerDetails| playerDetail Dict|Specifies the basketball player statistics information. |No| - |
+|baseballHits|Object|Specifies the baseball hits information. |No| - |
 
-### SessionScores / OverTimeScores 
+### SessionScores / OverTimeScores / BaseballHits
 | Parameter | Format | Description | Queryable |  Query Example |
 | ------ | ------ | ------ | ------ | ------ |  
 |homeScore|string| Specifies the score of the session of the home team.|No| — |
