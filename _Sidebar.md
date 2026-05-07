@@ -152,3 +152,4 @@
 - [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
 - [Main Bet Type](/Saba-sports/OddsDirectAPI/wiki/MainBetType)
+- [Child Match Type](/Saba-sports/OddsDirectAPI/wiki/Child-Match-Type)
