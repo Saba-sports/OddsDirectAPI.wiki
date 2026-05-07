@@ -46,7 +46,7 @@ Authorization: Bearer {JWT token}
 	"countryCode": string,
 	"gameSession": int,
 	"parentId": int,
-        "childMatchType": int,
+    "childMatchType": int,
 	"isTest": bool,
 	"isLive": bool,
 	"isParlay": bool,
