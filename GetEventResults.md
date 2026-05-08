@@ -148,11 +148,20 @@ Authorization: Bearer {JWT token}
 |leagueId |int|Specifies the identifier of the league.|Yes|$filter=leagueid eq 1|
 |leagueName |string|Specifies the name of the league.|Yes|$filter=leaguename eq '*UEFA CHAMPIONS LEAGUE' or $filter=contains(leaguename,'NBA')|
 |countryCode|string|Specifies the identifier of the country.|No| — |
-|eSportGroup|int?|Specifies the information of league.<br/>1 → Dota2 ; 2 → LOL ; 3 → CS2 ; 4 → KOG ; 99 → Others|No| — |
+|eSportGroup|int?|Specifies the information of league.<br/>|No| — |
 |gameSession|int|Specifies the total games of the event.|No| — |
 |isTest|bool|Specifies whether the event is test.|No| — |
 |leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
 |events|Object Array|Specifies the event information.|No| — |
+
+#### eSportGroup
+| ID | Name | 
+| ------ | ------ | 
+| 1 | Dota2 | 
+| 2 | LOL | 
+| 3 | CS2 | 
+| 4 | KOG | 
+| 99 | Others | 
 
 #### Events Object
 | Parameter | Format | Description | Queryable |  Query Example |
