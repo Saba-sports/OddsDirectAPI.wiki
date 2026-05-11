@@ -155,13 +155,34 @@ Authorization: Bearer {JWT token}
 |events|Object Array|Specifies the event information.|No| — |
 
 #### eSportGroup
-| ID | Name | 
-| ------ | ------ | 
-| 1 | Dota2 | 
-| 2 | LOL | 
-| 3 | CS2 | 
-| 4 | KOG | 
-| 99 | Others | 
+| ID | Name |
+| ------ | ------ |
+| 1 | Dota2 |
+| 2 | LOL |
+| 3 | CS2  |
+| 4 | KOG |
+| 5 | LOL:Wild Rift |
+| 6 | Valorant |
+| 7 | Arena of Valor |
+| 8 | PUBG |
+| 9 | Mobile Legends |
+| 10 | Overwatch |
+| 11 | Rainbow Six   |
+| 12 | StarCraft 2 |
+| 13 | Warcraft 3 |
+| 14 | CrossFire |
+| 15 | Crossfire Mobile |
+| 16 | Call of Duty |
+| 17 | PUBG Mobile |
+| 18 | Apex Legends |
+| 19 | Rocket League |
+| 20 | Age of Empires |
+| 21 | Call of Duty: Mobile  |
+| 22 | BrawlStars |
+| 23 | Freefire |
+| 24 | E-Sports Virtual |
+| 25 | Others |
+
 
 #### Events Object
 | Parameter | Format | Description | Queryable |  Query Example |
