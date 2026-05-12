@@ -250,7 +250,7 @@ Authorization: Bearer {JWT token}
 |moveBO3Down|bool| Specifies to display a flag in web page.                                                                                |No|—|
 |overTimeSession|int| <p>Specifies the information of games.<br></p> [overTimeSession](#overTimeSession) |Yes|$filter=overTimeSession eq 1|
 |leagueGroup|string| Specifies the name of the league group.                                                                                 |No|—|
-|leagueGroupId|int| Specifies the identifier of the league group.                                                                           |Yes|$filter=leagueGroupId eq 208 <br>[please refer to E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI_CN/wiki/E-Sports-Group-Enumeration)|
+|leagueGroupId|int| Specifies the identifier of the league group.                                                                           |Yes|$filter=leagueGroupId eq 208 <br>[please refer to E-Sports Group](https://github.com/Saba-sports/OddsDirectAPI/wiki/E%E2%80%90Sports%E2%80%90Group%E2%80%90Enumeration)|
 
 #### **overTimeSession**
 | ID | Name |
