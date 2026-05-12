@@ -148,7 +148,7 @@
 - [Currency Table](/Saba-sports/OddsDirectAPI/wiki/Currency-Table)
 - [Parlay Combo Enumeration](/Saba-sports/OddsDirectAPI/wiki/Parlay-Combo-Enumeration)
 - [BetType Selection Information](/Saba-sports/OddsDirectAPI/wiki/BetType-Selection-Information)
-- [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E-Sports-Group-Enumeration)
+- [E-Sports Group Enumeration](/Saba-sports/OddsDirectAPI/wiki/E%E2%80%90Sports%E2%80%90Group%E2%80%90Enumeration)
 - [Event Time Parameter Enumeration](/Saba-sports/OddsDirectAPI/wiki/Event-Time-Parameter-Enumeration)
 - [Event and Market Status Information](/Saba-sports/OddsDirectAPI/wiki/Event-Market-Status-Description)
 - [Main Bet Type](/Saba-sports/OddsDirectAPI/wiki/MainBetType)
