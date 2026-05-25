@@ -13,6 +13,7 @@ More specifically, we will focus on:
 The Odds Direct API is currently with the **v1** version. 
 
 <details open><summary>Version v1</summary>
+
 ### v1.29
 * `GetEvents` property gameStatus add new status HPEN (Home tema penalty) and APEN (Away team penalty)
 
