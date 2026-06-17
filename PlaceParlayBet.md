@@ -101,7 +101,7 @@ Authorization: Bearer {JWT token}
     "parlayTicketStatus": string,
     "singleTickets": SingleTicketInfo[],
     "currentCombos": CurrentComboInfo[],
-    "priceInfos": PriceInfo[],
+    "priceInfo": PriceInfo[],
 }
 ```
 | Parameter | Format | Description |
@@ -117,7 +117,7 @@ Authorization: Bearer {JWT token}
 |parlayTicketStatus|string|Specifies the status of parlay ticket.<br>running / waiting|
 |singleTickets|SingleTicketInfo Array|**Lucky Parlay** only.<br>Specifies an array of single ticket information.|
 |currentCombos|CurrentComboInfo Array|Specifies an array of current parlay bet combos.|
-|priceInfos|PriceInfo Array|Specifies an array of current price information.|
+|priceInfo|PriceInfo Array|Specifies an array of current price information.|
 
 #### **SingleTicketInfo**
 ```
