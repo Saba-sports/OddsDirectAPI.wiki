@@ -253,10 +253,10 @@ Authorization: Bearer {JWT token}
 |homeName|string|Specifies the name of the home team.|No| — |
 |awayId|int|Specifies the identifier of the away team.|No| — |
 |awayName|string|Specifies the name of the away team.|No| — |
-|htHomeScore|string|Specifies the 1st half score of the home team. |No| — |
-|htAwayScore|string|Specifies the 1st half score of the away team. |No| — |
-|homeScore|string|Specifies the score of the home team. |No| — |
-|awayScore|string|Specifies the score of the away team. |No| — |
+|htHomeScore|string|Specifies the 1st half score of the home team. null if no data |No| — |
+|htAwayScore|string|Specifies the 1st half score of the away team. null if no data |No| — |
+|homeScore|string|Specifies the score of the home team. null if no data|No| — |
+|awayScore|string|Specifies the score of the away team. null if no data|No| — |
 |sort|int|Specifies the order of the special data.|No| — |
 |status|string|Specifies the status of the special data. <br>Running,Completed,Refund FT,Refund HT,Refund,Pending,Abandoned 1H,Abandoned 2H,Under Settlement,Result Pending |No| — |
 
