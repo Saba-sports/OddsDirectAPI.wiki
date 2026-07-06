@@ -74,7 +74,8 @@ Authorization: Bearer {JWT token}
         "cricketInfo": CricketInfo | null,
         "leagueGroupingSort": string | null,
         "leagueGroupingName": string | null,
-        "leagueGroupingId": string | null
+        "leagueGroupingId": string | null,
+        "hasPlayerProps": bool
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -122,6 +123,7 @@ Authorization: Bearer {JWT token}
 |leagueGroupingSort|string|Specifies the sort of the league grouping.|No|-|
 |leagueGroupingName|string|Specifies the name of the league grouping.|No|-|
 |leagueGroupingId|string|Specifies the id of the league grouping.|No|-|
+|hasPlayerProps|string|Specifies whether the event has player props.|No|-|
 #### **TeamInfo**
 ```
 {
