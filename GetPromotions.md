@@ -14,7 +14,7 @@ Authorization: Bearer {JWT token}
 | query | Specific the query parameters for using odata query format |
 | language | Specific the language of the response context |
 | includeMarkets | Specify whether it is necessary to return the market information. <br /> **If the parameter of includeMarkets does not include in the query parameters, market information will be responded by default.** <br /> **includeMarkets = $filter=bettype eq 128;** Market information is returned with conditions specified by parameters. <br /> **includeMarkets = none;** Market information is not returned. |
-| currency | Currency Id used to query promotion events. Defaults to 51 if omitted. Pass currency via this parameter only. Do not put currency in the OData $filter of query. |
+| currency | Currency Id used to query promotion events. Pass currency via this parameter only. Do not put currency in the OData $filter of query.(Not Required fields) |
 
 ## **Response**
 ```
