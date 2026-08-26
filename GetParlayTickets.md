@@ -116,18 +116,22 @@ Authorization: Bearer {JWT token}
             "eventId": int
         }
     ],
-    "greyOutRules": {
-        "{eventId}": [
-            {
-                "eventId": int,
-                "betType": int,
-                "key": string,
-                "pointRangeType": string,
-                "pointRangeValue": decimal?,
-                "ruleType": string
-            }
-        ]
-    }
+    "greyOutRules": {},
+    "compatibleSelections": {
+    "{eventId}": [
+        {
+            "eventId": int,
+            "sportType": int,
+            "betType": int,
+            "key": string,
+            "point": decimal,
+            "resourceId": string,
+            "subType": int,
+            "homeScore": int,
+            "awayScore": int
+        }
+    ]
+  }
 }
 ```
 | Parameter | Format | Description |
