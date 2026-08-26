@@ -182,14 +182,22 @@ Authorization: Bearer {JWT token}
 #### **GreyOutRules**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|GreyOutRule Array|Specifies an array of grey out rules under the event.|
+|eventId|GreyOutRule Array|Specifies an array of grey out rules under the event.(Deprecated)|
 
-#### **GreyOutRule**
+#### **CompatibleSelections**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|int|Specifies the identifier of the event.|
-|betType|int|Specifies the type of the betting.|
-|key|int|Specifies the key of the selection.|
-|pointRangeType|string|Specifies the point range type for the rule e.g. greater than, greater than or equal|
-|pointRangeValue|decimal?|Specifies the point range value for the rule. null when pointRangeType is None.|
-|ruleType|string|Specifies the rule type/description for grey out.|
+|eventId| CompatibleMarket Array|Specifies the array of compatible selections that can still be added under this event. When SubType > 0, this key is the Parent EventId.|
+
+#### **CompatibleMarket**
+| Parameter | Format | Description |
+| ------ | ------ | ------ |
+|eventId|int|Specifies the event identifier.|
+|betType|int|Specifies the bet type.|
+|sportType|int|Specifies the sport type.|
+|key|string|Specifies the selection key.|
+|point|string|Specifies the market point.|
+|resourceId|string|Specifies the period/quarter market identifier. "" or "0" means full-time; "01".|
+|subType|int|Specifies the market sub type. 0 means a normal market; other values are used for Corners / Bookings / Packaged Match, etc.|
+|homeScore|int|Specifies the home team live score when this compatible market was created.|
+|awayScore|int|Specifies the home team live score when this compatible market was created.|
