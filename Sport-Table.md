@@ -46,6 +46,7 @@
 | 45 | BeachVolleyball |
 | 48 | Sepak Rakraw |
 | 50 | Cricket |
+| 51 | BeachSoccer |
 | 53 | Chess |
 | 55 | Finance |
 | 56 | Lotto |
