@@ -47,8 +47,12 @@
 | 48 | Sepak Rakraw |
 | 50 | Cricket |
 | 51 | BeachSoccer |
+| 52 | Poker |
 | 53 | Chess |
+| 54 | Olympics |
 | 55 | Finance |
 | 56 | Lotto |
 | 134 | betby virtual basketball |
+| 161 | Number Game |
+| 164 | Happy 5 |
 | 99 | Other Sports |
