@@ -52,7 +52,5 @@
 | 54 | Olympics |
 | 55 | Finance |
 | 56 | Lotto |
-| 134 | betby virtual basketball |
-| 161 | Number Game |
-| 164 | Happy 5 |
+| 134 | Basketball 2K |
 | 99 | Other Sports |
