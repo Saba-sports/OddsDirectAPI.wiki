@@ -16,7 +16,7 @@ Authorization: Bearer {JWT token}
 | until | Specific the end date of the data. It can be inputted separately.<br>The date time string format should be like: "2021-01-01T00:00:00", encodable |
 | language | Specific the language of the response context |
 | isVirtual | Whether to query virtual events. true = query only virtual events, false = exclude virtual events, omitted = query all events. |
-
+| parentId | Specify the parent id used to filter events. Example: parentId=0 returns only parent events so game counts exclude child events. If omitted, no parent-id filter is applied. |
 ## Response
 ```
 {    
