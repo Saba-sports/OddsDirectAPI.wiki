@@ -126,7 +126,6 @@ Authorization: Bearer {JWT token}
             "key": string,
             "point": decimal,
             "resourceId": string,
-            "subType": int,
             "homeScore": int,
             "awayScore": int
         }
@@ -198,6 +197,5 @@ Authorization: Bearer {JWT token}
 |key|string|Specifies the selection key.|
 |point|string|Specifies the market point.|
 |resourceId|string|Specifies the period/quarter market identifier. "" or "0" means full-time; "01".|
-|subType|int|Specifies the market sub type. 0 means a normal market; other values are used for Corners / Bookings / Packaged Match, etc.|
 |homeScore|int|Specifies the home team live score when this compatible market was created.|
 |awayScore|int|Specifies the home team live score when this compatible market was created.|
