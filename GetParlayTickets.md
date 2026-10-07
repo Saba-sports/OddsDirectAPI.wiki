@@ -191,11 +191,11 @@ Authorization: Bearer {JWT token}
 #### **CompatibleMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|int|Event ID the user is allowed to bet on.|
-|betType|int|Bet type the user is allowed to bet on.|
-|sportType|int|Sport ID the user is allowed to bet on|
-|key|string|Selection the user is allowed to bet on.|
+|eventId|int|Specifies the identifier of the event.|
+|betType|int|Bet Type ID to be greyed out.|
+|sportType|int||
+|key|string|Bet Selection to be greyed out: "h" (Home / Over), "a" (Away / Under), null (All).|
 |point| decimal |Point spread.|
-|resourceId|string|string|Resource ID that identifies which quarter the market belongs to.<br>• Empty string "" or "0": full-game market (no quarter)<br>• "01" "02" "03" "04": 1st, 2nd, 3rd, and 4th quarters.|
-|homeScore|int|Home team score by quarte.|
-|awayScore|int|Away team score by quarter.|
+|resourceId|string|Used to identify which quarter market belongs to.<br>• Empty string "" or "0": Full Time market (no quarter)<br>• "01", "02", "03", "04": First Quarter, Second Quarter, Third Quarter, Fourth Quarter.|
+|homeScore|int|homeScore.|
+|awayScore|int|awayScore.|
