@@ -186,16 +186,16 @@ Authorization: Bearer {JWT token}
 #### **CompatibleSelections**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId| CompatibleMarket Array|Specifies the array of compatible selections that can still be added under this event. When SubType > 0, this key is the Parent EventId.|
+|eventId| CompatibleMarket Array|Specifies the array of compatible selections that can still be added under this event.|
 
 #### **CompatibleMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|eventId|int|Specifies the event identifier.|
-|betType|int|Specifies the bet type.|
-|sportType|int|Specifies the sport type.|
-|key|string|Specifies the selection key.|
-|point|string|Specifies the market point.|
-|resourceId|string|Specifies the period/quarter market identifier. "" or "0" means full-time; "01".|
-|homeScore|int|Specifies the home team live score when this compatible market was created.|
-|awayScore|int|Specifies the home team live score when this compatible market was created.|
+|eventId|int|Event ID the user is allowed to bet on.|
+|betType|int|Bet type the user is allowed to bet on.|
+|sportType|int|Sport ID the user is allowed to bet on|
+|key|string|Selection the user is allowed to bet on.|
+|point| decimal |Point spread.|
+|resourceId|string|string|Resource ID that identifies which quarter the market belongs to.<br>• Empty string "" or "0": full-game market (no quarter)<br>• "01" "02" "03" "04": 1st, 2nd, 3rd, and 4th quarters.|
+|homeScore|int|Home team score by quarte.|
+|awayScore|int|Away team score by quarter.|
