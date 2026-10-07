@@ -14,7 +14,7 @@ Authorization: Bearer {JWT token}
 |marketId|int| |Yes|Specifies the identifier of the market.|
 |key|string|10|Yes|Specifies the key of the selection.|
 |oddsType|int| |--|Specifies the type of the odds.<br>0 : by member setting (default) ; 1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
-|betType|int| |No|Check if the key is valid, if provided.|
+|betType|int| |Yes|Check if the key is valid, if provided.|
 
 
 ## **Response**
