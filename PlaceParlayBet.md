@@ -72,7 +72,7 @@ Authorization: Bearer {JWT token}
 |point2|decimal|8.2|Yes|Specifies the secondary point spread.(if applicable).default is null.|
 |key|string|10|Yes|Specifies the key of the selection.|
 |price|decimal|8.2|Yes|Specifies the price.|
-|betType|int| |Yes|Check if the key is valid, if provided.|
+|betType|int| |Yes|Specifies the identifier of the betType.|
 
 ##### **Combos**
 | Parameter | Format | Length |Mandatory | Description |
