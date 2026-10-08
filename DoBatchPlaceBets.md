@@ -54,7 +54,8 @@ Authorization: Bearer {JWT token}
 |point|decimal|8.2|Yes|Specifies the point spread.<br>default is 0.|
 |point2|decimal?|8.2|No|Specifies the point2 spread, if needed. |
 |key|string|10|Yes|Specifies the key of the selection.|
-|stake|int| |Yes| Specifies the stake amount of the bet.
+|stake|int| |Yes| Specifies the stake amount of the bet.|
+|betType|int| |Yes|Specifies the identifier of the betType.|
 
 ## **Response**
 ```
