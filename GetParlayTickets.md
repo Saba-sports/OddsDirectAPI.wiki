@@ -192,10 +192,10 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
 |eventId|int|Specifies the identifier of the event.|
-|betType|int|Bet Type ID to be greyed out.|
-|sportType|int||
-|key|string|Bet Selection to be greyed out: "h" (Home / Over), "a" (Away / Under), null (All).|
-|point| decimal |Point spread.|
+|betType|int|Specifies the identifier of the sport.|
+|sportType|int|Specifies the type of the betting.|
+|key|string|Specifies Bet type selections key.|
+|point| decimal |Specifies the point spread.|
 |resourceId|string|Used to identify which quarter market belongs to.<br>• Empty string "" or "0": Full Time market (no quarter)<br>• "01", "02", "03", "04": First Quarter, Second Quarter, Third Quarter, Fourth Quarter.|
 |homeScore|int|homeScore.|
 |awayScore|int|awayScore.|
