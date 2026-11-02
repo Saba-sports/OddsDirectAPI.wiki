@@ -78,7 +78,9 @@
 	   awayCurrentPoint,
 	   playerInjury,
            lastestLivePeriod
-       }
+       },
+       hideLiveScore,
+       hideTimer
    }
 ]
 ```
@@ -99,6 +101,8 @@
 |basketballInfo|BasketballInfo|Specifies the information of the Basketball.|
 |baseballInfo|BaseballInfo|Specifies the information of the Baseball.|
 |volleyballInfo|VolleyballInfo|Specifies the information of the Volleyball.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: all of the following score fields are returned as 0:<br>- gameInfo.liveHomeScore, gameInfo.liveAwayScore<br>- basketballInfo (sportType 2): every value in homeGameScore and awayGameScore, homeOverTimeScore, awayOverTimeScore<br>- footballInfo (sportType 3): every value in homeGameScore and awayGameScore, homeCurrentPoint, awayCurrentPoint, homeOverTimeScore, awayOverTimeScore<br>false: the fields above return the actual score.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideTimer|bool|Specifies whether the game timer of the event is hidden.<br>true: gameInfo.inPlayTime is returned as "" (an empty string, not null).<br>false: gameInfo.inPlayTime returns the actual game time.|
 #### GameInfo
 
 | Name| Format | Description |

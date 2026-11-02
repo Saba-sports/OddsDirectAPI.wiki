@@ -14,6 +14,10 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
+### v1.30
+* `GetEvents` remove `cricketInfo` & `kabaddiInfo`, add `hideLiveScore` & `hideTimer`
+* `GetEvents Push` EventChange add `hideLiveScore` & `hideTimer`
+
 ### v1.29
 * `GetEvents` property gameStatus add new status HPEN (Home tema penalty) and APEN (Away team penalty)
 

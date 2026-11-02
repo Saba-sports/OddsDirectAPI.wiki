@@ -70,12 +70,14 @@ Authorization: Bearer {JWT token}
         "footballInfo": FootballInfo | null,
         "tableTennisInfo": TableTennisInfo | null,
         "badmintonInfo": BadmintonInfo | null,
-        "kabaddiInfo": KabaddiInfo | null,
-        "cricketInfo": CricketInfo | null,
+        "kabaddiInfo": KabaddiInfo | null,  // Removed
+        "cricketInfo": CricketInfo | null,  // Removed
         "leagueGroupingSort": string | null,
         "leagueGroupingName": string | null,
         "leagueGroupingId": string | null,
-        "hasPlayerProps": bool
+        "hasPlayerProps": bool,
+        "hideLiveScore": bool,
+        "hideTimer": bool
 }
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -118,12 +120,14 @@ Authorization: Bearer {JWT token}
 |footballInfo|FootballInfo|Specifies the information of the Football.|No|—|
 |tableTennisInfo|TableTennisInfo|Specifies the information of the TableTennisInfo.|No|—|
 |badmintonInfo|BadmintonInfo|Specifies the information of the BadmintonInfo.|No|—|
-|kabaddiInfo|KabaddiInfo|Specifies the information of the KabaddiInfo.|No|—|
-|cricketInfo|CricketInfo|Specifies the information of the CricketInfo.|No|—|
+|~~kabaddiInfo~~ (Removed)|~~KabaddiInfo~~|~~Specifies the information of the KabaddiInfo.~~|~~No~~|—|
+|~~cricketInfo~~ (Removed)|~~CricketInfo~~|~~Specifies the information of the CricketInfo.~~|~~No~~|—|
 |leagueGroupingSort|string|Specifies the sort of the league grouping.|No|-|
 |leagueGroupingName|string|Specifies the name of the league grouping.|No|-|
 |leagueGroupingId|string|Specifies the id of the league grouping.|No|-|
 |hasPlayerProps|bool|Specifies whether the event has player props.|No|-|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: all of the following score fields are returned as 0:<br>- gameInfo.liveHomeScore, gameInfo.liveAwayScore<br>- basketballInfo (sportType 2): every value in homeGameScore and awayGameScore, homeOverTimeScore, awayOverTimeScore<br>- footballInfo (sportType 3): every value in homeGameScore and awayGameScore, homeCurrentPoint, awayCurrentPoint, homeOverTimeScore, awayOverTimeScore<br>false: the fields above return the actual score.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|No|-|
+|hideTimer|bool|Specifies whether the game timer of the event is hidden.<br>true: gameInfo.inPlayTime is returned as "" (an empty string, not null).<br>false: gameInfo.inPlayTime returns the actual game time.|No|-|
 #### **TeamInfo**
 ```
 {
@@ -420,7 +424,8 @@ Authorization: Bearer {JWT token}
 |playerInjury|int|Specifies which team is injury.<br>0=no one, 1=home, 2=away, 3=both |No|—|
 |CurrentSet|int|Specifies the current set. |No|—|
 |currentServe|int|Specifies which team is current server.<br/>0=No Current Serve, 1=home, 2=away |No|—|
-#### **KabaddiInfo**
+#### ~~**KabaddiInfo**~~ (Removed)
+This object has been removed.
 ```
 {
 	"homePoint": int,
@@ -443,23 +448,24 @@ Authorization: Bearer {JWT token}
 ```
 | Name| Format | Description | Queryable | Query Example |
 | ------ | ------ | ------ | ------ | ------ |
-|homePoint|int|Specifies home team points in current period.|No|—|
-|awayPoint|int|Specifies away team points in current period.|No|—|
-|homeFirstHalfPoint|int|Specifies the first half points of home team.|No|—|
-|homeSecondHalfPoint|int|Specifies the second half points of home team.|No|—|
-|homeFirstHalfOverTimePoint|int|Specifies the first half overtime points of home team.|No|—|
-|homeSecondHalfOverTimePoint|int|Specifies the second half overtime points of home team.|No|—|
-|homeGoldenRaidPoint|int|Specifies the golden raid points of home team.|No|—|
-|awayFirstHalfPoint|int|Specifies the first half points of away team.|No|—|
-|awaySecondHalfPoint|int|Specifies the second half points of away team.|No|—|
-|awayFirstHalfOverTimePoint|int|Specifies the first half overtime points of away team.|No|—|
-|awaySecondHalfOverTimePoint|int|Specifies the second half overtime points of away team.|No|—|
-|awayGoldenRaidPoint|int|Specifies the golden raid points of away team.|No|—|
-|turn|int|Turn.<br/>0=default, 1=home, 2=away|No|—|
-|interrupted|int|Interrupted|No|—|
-|latestLivePeriod|int|Specifies current period.|No|—|
-|hideLiveScore|int|Hide live score.<br/>0=show, 1=hide|No|—|
-#### **CricketInfo**
+|~~homePoint~~|~~int~~|~~Specifies home team points in current period.~~|~~No~~|—|
+|~~awayPoint~~|~~int~~|~~Specifies away team points in current period.~~|~~No~~|—|
+|~~homeFirstHalfPoint~~|~~int~~|~~Specifies the first half points of home team.~~|~~No~~|—|
+|~~homeSecondHalfPoint~~|~~int~~|~~Specifies the second half points of home team.~~|~~No~~|—|
+|~~homeFirstHalfOverTimePoint~~|~~int~~|~~Specifies the first half overtime points of home team.~~|~~No~~|—|
+|~~homeSecondHalfOverTimePoint~~|~~int~~|~~Specifies the second half overtime points of home team.~~|~~No~~|—|
+|~~homeGoldenRaidPoint~~|~~int~~|~~Specifies the golden raid points of home team.~~|~~No~~|—|
+|~~awayFirstHalfPoint~~|~~int~~|~~Specifies the first half points of away team.~~|~~No~~|—|
+|~~awaySecondHalfPoint~~|~~int~~|~~Specifies the second half points of away team.~~|~~No~~|—|
+|~~awayFirstHalfOverTimePoint~~|~~int~~|~~Specifies the first half overtime points of away team.~~|~~No~~|—|
+|~~awaySecondHalfOverTimePoint~~|~~int~~|~~Specifies the second half overtime points of away team.~~|~~No~~|—|
+|~~awayGoldenRaidPoint~~|~~int~~|~~Specifies the golden raid points of away team.~~|~~No~~|—|
+|~~turn~~|~~int~~|~~Turn.<br/>0=default, 1=home, 2=away~~|~~No~~|—|
+|~~interrupted~~|~~int~~|~~Interrupted~~|~~No~~|—|
+|~~latestLivePeriod~~|~~int~~|~~Specifies current period.~~|~~No~~|—|
+|~~hideLiveScore~~|~~int~~|~~Hide live score.<br/>0=show, 1=hide~~|~~No~~|—|
+#### ~~**CricketInfo**~~ (Removed)
+This object has been removed.
 ```
 {
   "latestLivePeriod": int,
@@ -524,59 +530,59 @@ Authorization: Bearer {JWT token}
 ```
 | Name | Format | Description | Queryable | Query Example | Notes |
 |------|--------|-------------|-----------|----------------|-------|
-| latestliveperiod | int | Specifies current period. | No | — | — |
-| hidelivescore | int | Hide live score.<br/>0=show, 1=hide<br/>2=hide over/ball，only show runs/wicket<br/>3=hide ball，only show runs/wicket/over | No | — | 0=show<br>1=hide (cricketInfo = null, no fields returned)<br>2=hide over/ball, show only runs/wicket (fields hidden: currentOver, currentBall, lastBall1, lastBall2, lastBall3, lastBall4, lastBall5, lastBall6, batsman1Balls, batsman2Balls, bowlerOver)<br>3=hide ball, show only runs/wicket/over (fields hidden: currentBall, lastBall1, lastBall2, lastBall3, lastBall4, lastBall5, lastBall6, batsman1Balls, batsman2Balls) |
-| battinggroupnumber | int | Who bats first.<br/>1=home, 2=away | No | — | 1=home; 2=away |
-| turn | int | Turn.<br/>0=default, 1=home, 2=away | No | — | 0=no bowler; 1=home; 2=away |
-| firstinnshomeruns | int | Home team 1st innings runs | No | — | — |
-| secondinnshomeruns | int | Home team 2nd innings runs | No | — | — |
-| firstinnshomewicket | int | Home team 1st innings wickets | No | — | — |
-| secondinnshomewicket | int | Home team 2nd innings wickets | No | — | — |
-| superoverhomeruns | int | Home team super over runs | No | — | — |
-| superoverhomewicket | int | Home team super over wickets | No | — | — |
-| firstinnsawayruns | int | Away team 1st innings runs | No | — | — |
-| secondinnsawayruns | int | Away team 2nd innings runs | No | — | — |
-| firstinnsawaywicket | int | Away team 1st innings wickets | No | — | — |
-| secondinnsawaywicket | int | Away team 2nd innings wickets | No | — | — |
-| superoverawayruns | int | Away team super over runs | No | — | — |
-| superoverawaywicket | int | Away team super over wickets | No | — | — |
-| currentover | int? | Current over number | No | — | — |
-| currentball | int? | Current ball number | No | — | — |
-| lastball1~6 | string? | Last N ball score or state | No | — | — |
-| lastwicketruns | int | Runs before last wicket | No | — | — |
-| firstinnshome4s | int | Home team 1st innings fours | No | — | — |
-| firstinnsaway4s | int | Away team 1st innings fours | No | — | — |
-| firstinnshome6s | int | Home team 1st innings sixes | No | — | — |
-| firstinnsaway6s | int | Away team 1st innings sixes | No | — | — |
-| secondinnshome4s | int | Home team 2nd innings fours | No | — | — |
-| secondinnsaway4s | int | Away team 2nd innings fours | No | — | — |
-| secondinnshome6s | int | Home team 2nd innings sixes | No | — | — |
-| secondinnsaway6s | int | Away team 2nd innings sixes | No | — | — |
-| match4s | int | Total match fours | No | — | — |
-| match6s | int | Total match sixes | No | — | — |
-| batsman1runs | int? | Batsman 1 runs | No | — | — |
-| batsman2runs | int? | Batsman 2 runs | No | — | — |
-| batsmanturn | int? | Current batsman<br/>0=hide 1=batsman1 2=batsman2 | No | — | 0=hide (fields not shown: batsman1Runs, batsman2Runs, batsmanturn, batsman1Balls, batsman1StrikeRate, batsman1Fours, batsman1Sixes, batsman2Balls, batsman2StrikeRate, batsman2Fours, batsman2Sixes); 1=batsman1; 2=batsman2 |
-| batsman1balls | int? | Batsman 1 balls | No | — | — |
-| batsman1strikerate | int? | Batsman 1 strike rate | No | — | — |
-| batsman1fours | int? | Batsman 1 fours | No | — | — |
-| batsman1sixes | int? | Batsman 1 sixes | No | — | — |
-| batsman2balls | int? | Batsman 2 balls | No | — | — |
-| batsman2strikerate | int? | Batsman 2 strike rate | No | — | — |
-| batsman2fours | int? | Batsman 2 fours | No | — | — |
-| batsman2sixes | int? | Batsman 2 sixes | No | — | — |
-| firstinnshomeextra | int | Home team 1st innings extras | No | — | — |
-| firstinnsawayextra | int | Away team 1st innings extras | No | — | — |
-| secondinnshomeextra | int | Home team 2nd innings extras | No | — | — |
-| secondinnsawayextra | int | Away team 2nd innings extras | No | — | — |
-| bowlerteamid | int? | Current bowling team ID | No | — | — |
-| bowlerover | int? | Bowler overs | No | — | — |
-| bowlermaidens | int? | Bowler maidens | No | — | — |
-| bowlerruns | int? | Bowler runs conceded | No | — | — |
-| bowlerwickets | int? | Bowler wickets taken | No | — | — |
-| bowlereconomyrate | int? | Bowler economy rate | No | — | — |
-| hidebowlerinfo | int | Hide bowler info<br/>1=hide 0=show | No | — | 0=show; 1=hide (fields hidden: bowlerTeamId, bowlerOver, bowlerMaidens, bowlerRuns, bowlerWickets, bowlerEconomyRate) |
-| hidephase2info | int | Hide phase 2 info<br/>1=hide 0=show<br/>currently unused | No | — | Currently not in use |
+| ~~latestliveperiod~~ | ~~int~~ | ~~Specifies current period.~~ | ~~No~~ | — | — |
+| ~~hidelivescore~~ | ~~int~~ | ~~Hide live score.<br/>0=show, 1=hide<br/>2=hide over/ball，only show runs/wicket<br/>3=hide ball，only show runs/wicket/over~~ | ~~No~~ | — | ~~0=show<br>1=hide (cricketInfo = null, no fields returned)<br>2=hide over/ball, show only runs/wicket (fields hidden: currentOver, currentBall, lastBall1, lastBall2, lastBall3, lastBall4, lastBall5, lastBall6, batsman1Balls, batsman2Balls, bowlerOver)<br>3=hide ball, show only runs/wicket/over (fields hidden: currentBall, lastBall1, lastBall2, lastBall3, lastBall4, lastBall5, lastBall6, batsman1Balls, batsman2Balls)~~ |
+| ~~battinggroupnumber~~ | ~~int~~ | ~~Who bats first.<br/>1=home, 2=away~~ | ~~No~~ | — | ~~1=home; 2=away~~ |
+| ~~turn~~ | ~~int~~ | ~~Turn.<br/>0=default, 1=home, 2=away~~ | ~~No~~ | — | ~~0=no bowler; 1=home; 2=away~~ |
+| ~~firstinnshomeruns~~ | ~~int~~ | ~~Home team 1st innings runs~~ | ~~No~~ | — | — |
+| ~~secondinnshomeruns~~ | ~~int~~ | ~~Home team 2nd innings runs~~ | ~~No~~ | — | — |
+| ~~firstinnshomewicket~~ | ~~int~~ | ~~Home team 1st innings wickets~~ | ~~No~~ | — | — |
+| ~~secondinnshomewicket~~ | ~~int~~ | ~~Home team 2nd innings wickets~~ | ~~No~~ | — | — |
+| ~~superoverhomeruns~~ | ~~int~~ | ~~Home team super over runs~~ | ~~No~~ | — | — |
+| ~~superoverhomewicket~~ | ~~int~~ | ~~Home team super over wickets~~ | ~~No~~ | — | — |
+| ~~firstinnsawayruns~~ | ~~int~~ | ~~Away team 1st innings runs~~ | ~~No~~ | — | — |
+| ~~secondinnsawayruns~~ | ~~int~~ | ~~Away team 2nd innings runs~~ | ~~No~~ | — | — |
+| ~~firstinnsawaywicket~~ | ~~int~~ | ~~Away team 1st innings wickets~~ | ~~No~~ | — | — |
+| ~~secondinnsawaywicket~~ | ~~int~~ | ~~Away team 2nd innings wickets~~ | ~~No~~ | — | — |
+| ~~superoverawayruns~~ | ~~int~~ | ~~Away team super over runs~~ | ~~No~~ | — | — |
+| ~~superoverawaywicket~~ | ~~int~~ | ~~Away team super over wickets~~ | ~~No~~ | — | — |
+| ~~currentover~~ | ~~int?~~ | ~~Current over number~~ | ~~No~~ | — | — |
+| ~~currentball~~ | ~~int?~~ | ~~Current ball number~~ | ~~No~~ | — | — |
+| ~~lastball1\~6~~ | ~~string?~~ | ~~Last N ball score or state~~ | ~~No~~ | — | — |
+| ~~lastwicketruns~~ | ~~int~~ | ~~Runs before last wicket~~ | ~~No~~ | — | — |
+| ~~firstinnshome4s~~ | ~~int~~ | ~~Home team 1st innings fours~~ | ~~No~~ | — | — |
+| ~~firstinnsaway4s~~ | ~~int~~ | ~~Away team 1st innings fours~~ | ~~No~~ | — | — |
+| ~~firstinnshome6s~~ | ~~int~~ | ~~Home team 1st innings sixes~~ | ~~No~~ | — | — |
+| ~~firstinnsaway6s~~ | ~~int~~ | ~~Away team 1st innings sixes~~ | ~~No~~ | — | — |
+| ~~secondinnshome4s~~ | ~~int~~ | ~~Home team 2nd innings fours~~ | ~~No~~ | — | — |
+| ~~secondinnsaway4s~~ | ~~int~~ | ~~Away team 2nd innings fours~~ | ~~No~~ | — | — |
+| ~~secondinnshome6s~~ | ~~int~~ | ~~Home team 2nd innings sixes~~ | ~~No~~ | — | — |
+| ~~secondinnsaway6s~~ | ~~int~~ | ~~Away team 2nd innings sixes~~ | ~~No~~ | — | — |
+| ~~match4s~~ | ~~int~~ | ~~Total match fours~~ | ~~No~~ | — | — |
+| ~~match6s~~ | ~~int~~ | ~~Total match sixes~~ | ~~No~~ | — | — |
+| ~~batsman1runs~~ | ~~int?~~ | ~~Batsman 1 runs~~ | ~~No~~ | — | — |
+| ~~batsman2runs~~ | ~~int?~~ | ~~Batsman 2 runs~~ | ~~No~~ | — | — |
+| ~~batsmanturn~~ | ~~int?~~ | ~~Current batsman<br/>0=hide 1=batsman1 2=batsman2~~ | ~~No~~ | — | ~~0=hide (fields not shown: batsman1Runs, batsman2Runs, batsmanturn, batsman1Balls, batsman1StrikeRate, batsman1Fours, batsman1Sixes, batsman2Balls, batsman2StrikeRate, batsman2Fours, batsman2Sixes); 1=batsman1; 2=batsman2~~ |
+| ~~batsman1balls~~ | ~~int?~~ | ~~Batsman 1 balls~~ | ~~No~~ | — | — |
+| ~~batsman1strikerate~~ | ~~int?~~ | ~~Batsman 1 strike rate~~ | ~~No~~ | — | — |
+| ~~batsman1fours~~ | ~~int?~~ | ~~Batsman 1 fours~~ | ~~No~~ | — | — |
+| ~~batsman1sixes~~ | ~~int?~~ | ~~Batsman 1 sixes~~ | ~~No~~ | — | — |
+| ~~batsman2balls~~ | ~~int?~~ | ~~Batsman 2 balls~~ | ~~No~~ | — | — |
+| ~~batsman2strikerate~~ | ~~int?~~ | ~~Batsman 2 strike rate~~ | ~~No~~ | — | — |
+| ~~batsman2fours~~ | ~~int?~~ | ~~Batsman 2 fours~~ | ~~No~~ | — | — |
+| ~~batsman2sixes~~ | ~~int?~~ | ~~Batsman 2 sixes~~ | ~~No~~ | — | — |
+| ~~firstinnshomeextra~~ | ~~int~~ | ~~Home team 1st innings extras~~ | ~~No~~ | — | — |
+| ~~firstinnsawayextra~~ | ~~int~~ | ~~Away team 1st innings extras~~ | ~~No~~ | — | — |
+| ~~secondinnshomeextra~~ | ~~int~~ | ~~Home team 2nd innings extras~~ | ~~No~~ | — | — |
+| ~~secondinnsawayextra~~ | ~~int~~ | ~~Away team 2nd innings extras~~ | ~~No~~ | — | — |
+| ~~bowlerteamid~~ | ~~int?~~ | ~~Current bowling team ID~~ | ~~No~~ | — | — |
+| ~~bowlerover~~ | ~~int?~~ | ~~Bowler overs~~ | ~~No~~ | — | — |
+| ~~bowlermaidens~~ | ~~int?~~ | ~~Bowler maidens~~ | ~~No~~ | — | — |
+| ~~bowlerruns~~ | ~~int?~~ | ~~Bowler runs conceded~~ | ~~No~~ | — | — |
+| ~~bowlerwickets~~ | ~~int?~~ | ~~Bowler wickets taken~~ | ~~No~~ | — | — |
+| ~~bowlereconomyrate~~ | ~~int?~~ | ~~Bowler economy rate~~ | ~~No~~ | — | — |
+| ~~hidebowlerinfo~~ | ~~int~~ | ~~Hide bowler info<br/>1=hide 0=show~~ | ~~No~~ | — | ~~0=show; 1=hide (fields hidden: bowlerTeamId, bowlerOver, bowlerMaidens, bowlerRuns, bowlerWickets, bowlerEconomyRate)~~ |
+| ~~hidephase2info~~ | ~~int~~ | ~~Hide phase 2 info<br/>1=hide 0=show<br/>currently unused~~ | ~~No~~ | — | ~~Currently not in use~~ |
 
 ### **Market**
 please reference GetMarkets response
