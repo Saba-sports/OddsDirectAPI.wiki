@@ -84,7 +84,7 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length |Mandatory | Description |
 | ------ | ------ | ------ | ------ | ------ |
 |marketIds|int[]| |Yes|Specifies the market ids included in this bet builder plus group.|
-|price|decimal| |Yes|Specifies the stake amount of the bet.|
+|price|decimal| |Yes|Specifies the price of the bet.|
 |eventId|decimal| |Yes|Specifies the identifier of the event.|
 
 ## **Response**
