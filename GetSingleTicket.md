@@ -53,4 +53,4 @@ Authorization: Bearer {JWT token}
 |LiveHomeScore|int|Specifies the current score of the home team.|
 |LiveAwayScore|int|Specifies the current score of the away team.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
-|aosExcluding|string|bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
+|aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
