@@ -57,4 +57,4 @@ Authorization: Bearer {JWT token}
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 |isPackagedMatches|bool|Specifies the event is a packaged match |
-|eventId|int?|Specifies the identifier of the event. Only has a value when the isPackagedMatches field is true. |
+|eventId|int?|Specifies the identifier of the event. |
