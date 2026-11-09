@@ -81,7 +81,6 @@ Authorization: Bearer {JWT token}
     ],
     "priceInfo": [
         {
-            "isPackagedMatches": bool,
             "stateCode": int,
             "stateMessage": string,
             "currentPrice": decimal,
@@ -94,10 +93,11 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
-            "aosExcluding": string
+            "aosExcluding": string,
+            "isPackagedMatches": bool,
+            "eventId": int?
         },
         {
-            "isPackagedMatches": bool,
             "stateCode": int,
             "stateMessage": string,
             "currentPrice": decimal,
@@ -110,7 +110,9 @@ Authorization: Bearer {JWT token}
             "status": string,
             "liveHomeScore": int,
             "liveAwayScore": int,
-            "aosExcluding" string
+            "aosExcluding" string,
+            "isPackagedMatches": bool,
+            "eventId": int?
         }
     ],
     "betBuilderPlusInfos": [
@@ -171,6 +173,9 @@ Authorization: Bearer {JWT token}
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
+| isPackagedMatches | bool |Specifies the event is a packaged match.|
+| eventId |int? |Specifies the identifier of the event.|
+
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
