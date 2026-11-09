@@ -25,6 +25,16 @@ Authorization: Bearer {JWT token}
             "<matchId_1>": string,
             "<matchId_2>": string
         },
+        "packagedMatches": [
+          {
+            "matchId": int,
+            "homeId": int,
+            "awayId": int,
+            "homeTeamName": string,
+            "awayTeamName": string,
+            "gameDate": datetime
+          }
+        ],
         "transId": long,
         "memberId": string,
         "operatorId": string,
@@ -132,6 +142,9 @@ Authorization: Bearer {JWT token}
 | resourceId      |string| X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|
 | settlementTime  |datetime?| The date&time this ticket was settled.|
 | maxPayOut       |decimal| The maximum amount you can win.|
+| packagedMatches | array | Packaged matches info. |
+
+
 #### **parlayInfo**
 ```
 [
@@ -229,3 +242,14 @@ Authorization: Bearer {JWT token}
 |draw| The match is finished and the player do not win or lose the ticket|
 |half won|The match is finished and the player win half of the stake.|
 |half lose|The match is finished and the player lose half of the stake|
+
+
+## PackagedMatches
+| Packaged Matches | Description | 
+| ------ | ------ |
+| matchId | Match ID |
+| homeId | Home team ID |
+| awayId | Away team ID |
+| gameDate | Match time |
+| homeTeamName | Home team name |
+| awayTeamName | Away team name |
