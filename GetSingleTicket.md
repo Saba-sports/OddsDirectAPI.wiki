@@ -33,7 +33,8 @@ Authorization: Bearer {JWT token}
     "minBet": decimal,
     "liveHomeScore": int,
     "liveAwayScore": int,
-    "payoutRate": decimal
+    "payoutRate": decimal,
+    "aosExcluding": string
 }
 ```
 | Parameter | Format | Description |
@@ -52,3 +53,4 @@ Authorization: Bearer {JWT token}
 |LiveHomeScore|int|Specifies the current score of the home team.|
 |LiveAwayScore|int|Specifies the current score of the away team.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
+|aosExcluding|string|Specifies the excluding score bet choice  |
