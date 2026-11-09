@@ -34,7 +34,9 @@ Authorization: Bearer {JWT token}
     "liveHomeScore": int,
     "liveAwayScore": int,
     "payoutRate": decimal,
-    "aosExcluding": string
+    "aosExcluding": string,
+    "isPackagedMatches": bool,
+    "eventId": int?
 }
 ```
 | Parameter | Format | Description |
@@ -54,3 +56,5 @@ Authorization: Bearer {JWT token}
 |LiveAwayScore|int|Specifies the current score of the away team.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
+|isPackagedMatches|bool|Specifies the event is a packaged match |
+|PayoutRate|decimal|Specifies the identifier of the event. Only has a value when the isPackagedMatches field is true. |
