@@ -37,6 +37,7 @@ Authorization: Bearer {JWT token}
                 { 
                     "eventId": int, 
                     "childMatchType": int,
+                    "isPackagedMatches": bool,
                     "homeId": int, 
                     "homeName": string, 
                     "homeIconUrl": string,
@@ -86,6 +87,7 @@ Authorization: Bearer {JWT token}
                                 "leagueName": string, 
                                 "eventId": int,
                                 "childMatchType": int,
+                                "isPackagedMatches": bool,
                                 "homeId": int, 
                                 "homeName": string, 
                                 "awayId": int, 
@@ -191,6 +193,7 @@ Authorization: Bearer {JWT token}
 | ------ | ------ | ------ | ------ | ------ |
 |eventId|int|Specifies the identifier of the event.	|Yes| $filter=eventid eq 38255274 |
 |childMatchType|int|Specifies the type of the child match.[[child match type](https://github.com/Saba-sports/OddsDirectAPI/wiki/Child-Match-Type)]|No|—|
+|isPackagedMatches|bool|Specifies the event is a packaged match.|No|—|
 |homeId|int|Specifies the identifier of the home team.|Yes| $filter=homeId eq 17892 |
 |homeName|string|Specifies the name of the home team. |Yes| $filter=contains(homename,'Field') |
 |homeIconUrl|string|Specifies the URL of the home team image.<br>If the image not found, please change to use default url.<br>{domain}/TeamImg/team_flag_home.png <br>Please replace domain with the domain returned by homeIconUrl |No|-|
@@ -249,6 +252,7 @@ Authorization: Bearer {JWT token}
 |leagueName|string|Specifies the name of the league. |No| — |
 |eventId|int|Specifies the identifier of the event. |No| — |
 |childMatchType|int|Specifies the type of the child match.[[child match type](https://github.com/Saba-sports/OddsDirectAPI/wiki/Child-Match-Type)](available : Penalty HDP 202/ Penalty OU 203)|No|—|
+|isPackagedMatches|bool|Specifies the event is a packaged match.|No|—|
 |homeId|int|Specifies the identifier of the home team.|No| — |
 |homeName|string|Specifies the name of the home team.|No| — |
 |awayId|int|Specifies the identifier of the away team.|No| — |
