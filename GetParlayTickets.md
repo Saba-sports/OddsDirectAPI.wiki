@@ -92,7 +92,8 @@ Authorization: Bearer {JWT token}
             "oddsType": int,
             "status": string,
             "liveHomeScore": int,
-            "liveAwayScore": int
+            "liveAwayScore": int,
+            "aosExcluding": string
         },
         {
             "stateCode": int,
@@ -106,7 +107,8 @@ Authorization: Bearer {JWT token}
             "oddsType": int,
             "status": string,
             "liveHomeScore": int,
-            "liveAwayScore": int
+            "liveAwayScore": int,
+            "aosExcluding" string
         }
     ],
     "betBuilderPlusInfos": [
@@ -165,6 +167,7 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
+|aosExcluding|string|Specifies the Excluding Score Bet Choice  |
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
