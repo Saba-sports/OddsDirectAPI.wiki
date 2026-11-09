@@ -53,4 +53,4 @@ Authorization: Bearer {JWT token}
 |LiveHomeScore|int|Specifies the current score of the home team.|
 |LiveAwayScore|int|Specifies the current score of the away team.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
-|aosExcluding|string|Specifies the excluding score bet choice  |
+|aosExcluding|string|Specifies the Excluding Score Bet Choice  |
