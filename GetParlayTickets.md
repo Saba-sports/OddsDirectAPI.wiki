@@ -167,7 +167,7 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
-|aosExcluding|string|Specifies the Excluding Score Bet Choice  |
+|aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
