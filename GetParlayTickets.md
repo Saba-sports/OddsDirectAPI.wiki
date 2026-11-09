@@ -157,7 +157,7 @@ Authorization: Bearer {JWT token}
 #### **PriceInfo**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
-|isPackagedMatches|bool|Used to view the list of combined events.|
+|isPackagedMatches|bool|Specifies the event is a packaged match.|
 |stateCode|int|Specifies the stake code of parlay selection.<br>0：OK<br>6：Point is expired<br>12：Odds suspend<br>18：In play changed<br>22：Score change<br>23：Point change|
 |stateMessage|string|Specifies the stake code of parlay selection. |
 |currentPrice|decimal|Specifies the current price of betting.|
