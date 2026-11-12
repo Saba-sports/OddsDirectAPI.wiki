@@ -20,3 +20,4 @@
 | 17 | Goliath |
 | 18 | Lucky255 |
 | 19 ~ 110 | Fold9 ~ Fold100|
+| -1 | SMP |
