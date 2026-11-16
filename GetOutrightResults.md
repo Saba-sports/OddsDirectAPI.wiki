@@ -59,4 +59,4 @@ Authorization: Bearer {JWT token}
 |teamId|int|Specifies the identifier of the team.|No| — |
 |teamName|string|Specifies the name of the team.|No| — |
 |status|string|Specifies the status of the game.<br>Won, Lost, Refund|No| — |
-|status|string|Specifies the status of the game.<br>Won, Lost, Refund|No| — |
+|leagueSort|int|Specifies the sort of the league.|No| — |
