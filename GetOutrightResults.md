@@ -27,6 +27,7 @@ Authorization: Bearer {JWT token}
             "leagueId": int,  
             "leagueName": string, 
             "isTest": string,
+            "leagueSort": int,
             "outrights": [
                 {
                    "eventTime": DateTime,
@@ -57,4 +58,5 @@ Authorization: Bearer {JWT token}
 |eventTime|DateTime|Specifies the date and time of the beginning of the event. (time zone GMT+0)|No| — |
 |teamId|int|Specifies the identifier of the team.|No| — |
 |teamName|string|Specifies the name of the team.|No| — |
+|status|string|Specifies the status of the game.<br>Won, Lost, Refund|No| — |
 |status|string|Specifies the status of the game.<br>Won, Lost, Refund|No| — |
