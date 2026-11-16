@@ -55,6 +55,7 @@ Authorization: Bearer {JWT token}
 |isTest|bool|Specifies whether the event is test.|No|—|
 |leagueGroup|string|Specifies the group of the league. (EN)|No|—|
 |teams|Teams|Specifies the information of outright teams.|No|—|
+|leagueSort|int|Specifies the sort of the league. (EN)|No|—|
 
 #### **Teams**
 ```
