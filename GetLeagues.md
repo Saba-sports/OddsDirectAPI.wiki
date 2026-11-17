@@ -37,7 +37,8 @@ Authorization: Bearer {JWT token}
     "liveGameCount": int,
     "gameCount": int,
     "isParlay": bool,
-    "leagueIconUrl": string
+    "leagueIconUrl": string,
+    "leagueSort": int | null
 } 
 ```
 | Name| Format | Description | Queryable | Query Example |
@@ -50,3 +51,4 @@ Authorization: Bearer {JWT token}
 |gameCount|int|Specifies the number of the non-live events.|No|—|
 |isParlay|bool|Specifies whether the event is a parlay.|Yes|$filter=isparlay eq true|
 |leagueIconUrl| string |Specifies the URL of the league icon. | Yes | $filter=leagueIconUrl eq 'https://cmbi.licimg.com/LeagueImg/league_flag.png'|
+|leagueSort|int?|Specifies the sort of the league.|No|-|
