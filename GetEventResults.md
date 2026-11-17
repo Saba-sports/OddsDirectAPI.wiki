@@ -33,7 +33,7 @@ Authorization: Bearer {JWT token}
             "gameSession": int, 
             "isTest": bool, 
             "leagueIconUrl": string,
-            "leagueSort": int,
+            "leagueSort": int | null,
             "events": [ 
                 { 
                     "eventId": int, 
@@ -157,7 +157,7 @@ Authorization: Bearer {JWT token}
 |gameSession|int|Specifies the total games of the event.|No| — |
 |isTest|bool|Specifies whether the event is test.|No| — |
 |leagueIconUrl|string|Specifies the URL of the league image.<br>If the image not found, please change to use default url.<br>{domain}/LeagueImg/league_flag.png <br>Please replace domain with the domain returned by leagueIconUrl |No|-|
-|leagueSort|int|Specifies the sort of the league. |No|-|
+|leagueSort|int?|Specifies the sort of the league. |No|-|
 |events|Object Array|Specifies the event information.|No| — |
 
 #### eSportGroup
