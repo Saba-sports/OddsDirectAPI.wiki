@@ -15,6 +15,9 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.30
+* Add new api GetHotComboRecommendTickets & GetSoldOutTickets, PlaceParlayBet & GetParlayTickets support HotCombo
+
+### v1.30
 * `GetEvents` remove `cricketInfo` & `kabaddiInfo`, add `hideLiveScore` & `hideTimer`
 * `GetEvents Push` EventChange add `hideLiveScore` & `hideTimer`
 
