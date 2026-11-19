@@ -7,15 +7,6 @@ POST /sports/{version}/GetSoldOutTickets
 Accept: application/json
 Authorization: Bearer {JWT token}
 ```
-
-### **Request Body**
-```json
-{
-    "cardIds": "1102722765-1102737961-1103286932",
-    "hotCombosType": 0
-}
-```
-
 | Name | Format | Description |
 | ------ | ------ | ------ |
 |cardIds|string|Specifies the card IDs to check for sold-out tickets. Cannot be null, empty, or whitespace.|
