@@ -4,12 +4,7 @@ This API is to get sold-out ticket information based on the specified card IDs a
 ## Request
 ```http request
 POST /sports/{version}/GetSoldOutTickets
-Content-Type: application/json
 Accept: application/json
-Accept-Encoding: br, gzip, deflate
-X-SiteName: {siteName}
-X-MemberId: {memberId}
-X-SiteBrand: {siteBrand}
 Authorization: Bearer {JWT token}
 ```
 
