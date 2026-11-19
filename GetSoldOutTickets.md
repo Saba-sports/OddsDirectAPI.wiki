@@ -21,7 +21,7 @@ Authorization: Bearer {JWT token}
 }
 ```
 
-| Name | Format | Description | Queryable | Query Example |
-| ------ | ------ | ------ | ------ | ------ |
-|soldOutTickets|string[]|Specifies the list of sold-out ticket card IDs.<br>Returns an empty array when no sold-out tickets are found.|No|—|
+| Name | Format | Description | 
+| ------ | ------ | ------ |
+|soldOutTickets|string[]|Specifies the list of sold-out ticket card IDs.<br>Returns an empty array when no sold-out tickets are found.|
   
