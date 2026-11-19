@@ -73,6 +73,8 @@
 - [DoBatchPlaceBets](/Saba-sports/OddsDirectAPI/wiki/DoBatchPlaceBets) 
 - [CheckParlayBet](/Saba-sports/OddsDirectAPI/wiki/CheckParlayBet) 
 - [GetParlayBetWaitingStatus](/Saba-sports/OddsDirectAPI/wiki/GetParlayBetWaitingStatus)
+- [GetHotComboRecommendTickets](/Saba-sports/OddsDirectAPI/wiki/GetHotComboRecommendTickets)
+- [GetSoldOutTickets](/Saba-sports/OddsDirectAPI/wiki/GetSoldOutTickets)
 </details>
 
 <details><summary>beta</summary>
