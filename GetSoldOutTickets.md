@@ -13,12 +13,6 @@ X-SiteBrand: {siteBrand}
 Authorization: Bearer {JWT token}
 ```
 
-| Parameter | Description |
-| ------ | ------ |
-| X-SiteName | Specifies the name of the site. |
-| X-MemberId | Specifies the identifier of the member. |
-| X-SiteBrand | Specifies the brand of the site. |
-
 ### **Request Body**
 ```json
 {
