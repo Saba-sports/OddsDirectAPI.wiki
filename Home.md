@@ -14,7 +14,7 @@ The Odds Direct API is currently with the **v1** version.
 
 <details open><summary>Version v1</summary>
 
-### v1.30
+### v1.31
 * Add new api GetHotComboRecommendTickets & GetSoldOutTickets, PlaceParlayBet & GetParlayTickets support HotCombo
 
 ### v1.30
