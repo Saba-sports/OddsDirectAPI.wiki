@@ -10,7 +10,7 @@ Authorization: Bearer {JWT token}
 | Name | Format | Description |
 | ------ | ------ | ------ |
 |cardIds|string|Specifies the card IDs to check for sold-out tickets. Cannot be null, empty, or whitespace.|
-|hotCombosType|HotCombosTypeEnum|Specifies the type of hot combos.<br>0: MixParlay<br>1: BetBuilderPlus<br>Accepts the enum name (case-insensitive) or its numeric value.|
+|hotCombosType|HotCombosTypeEnum|Specifies the type of hot combos.<br>0: HotCombo<br>1: BetBuilderPlus<br>Accepts the enum name (case-insensitive) or its numeric value.|
 
 ## Response
 ```
