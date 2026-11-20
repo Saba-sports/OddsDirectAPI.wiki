@@ -11,14 +11,14 @@ Authorization: Bearer {JWT token}
 
 | Parameter | Description |
 | ------ | ------ |
-| matchid | The specified match ID |
+| eventid | The specified event ID |
 | language | The language of the response data. Please refer to the [Language Table](/Saba-sports/OddsDirectAPI_CN/wiki/Language-Table) |
 
 ## Response
 ```
 [
     {
-        "matchId": 133008834,
+        "eventId": 133008834,
         "homeId": 15228,
         "awayId": 43911,
         "gameDate": "2026-08-31T22:00:00",
@@ -33,7 +33,7 @@ Authorization: Bearer {JWT token}
 
 | Name | Format | Description |
 | ------ | ------ | ------ |
-| matchId | int | Match ID |
+| eventId | int | Event ID |
 | homeId | int | Home team ID |
 | awayId | int | Away team ID |
 | gameDate | datetime | Match time |
