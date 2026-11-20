@@ -12,6 +12,7 @@ Authorization: Bearer {JWT token}
 {
     "betInfo": 
     {
+        "isHotCombo": bool,
         "vendorTransId": string,
         "priceOption": int,
         "cardId": string,
@@ -60,7 +61,11 @@ Authorization: Bearer {JWT token}
 | Parameter | Format | Length | Mandatory | Description                                                                                                                                                                                                                                  |
 | ------ | ------ | ------ | ------ |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |vendorTransId|string|50|Yes| Specifies the transaction number of the vendor.<br> When connection timeout, please use this ID to use [/CheckPlaceBet](/Saba-sports/OddsDirectAPI/wiki/CheckPlaceBet) to confirm the status of the bet. Recommended to use a unique value . |
-|priceOption|byte|byte|--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept better odds ; 2：accept any odds change                                                                                                                |
+|priceOption|byte|byte|--| Specifies the option of the betting when odds change.<br>0：reject odds change (default) ; 1：accept better odds ; 2：accept any odds change 
+|cardId|string|Yes|Specifies hotCombo card id.|
+|templateId|string|Yes|Specifies whether hotCombo templated id.|
+|isHotCombo|bool|Yes|Specifies whether HotCombo.|                     
+|                                                                                 |
 |tickets|Tickets Array| |Yes| Specifies an array of the ticket information.                                                                                                                                                                                                |
 |combos|Combos Array| |Yes| Specifies an array of combo information.                                                                                                                                                                                                     |
 |language|string| |--| Specific the language of the response context.                                                                                                                                                                                               |
