@@ -206,7 +206,7 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0.<br>false: liveHomeScore and liveAwayScore return the actual score.<br>The market, odds and bet placement are not affected.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value, based on the home/away score of the event at that moment.<br>The market, odds and bet placement are not affected.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
