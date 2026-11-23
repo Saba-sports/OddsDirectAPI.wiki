@@ -211,7 +211,7 @@ Authorization: Bearer {JWT token}
 | status         |string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 | homeScore      |int?|Specifies the score of the home team. |
 | awayScore      |int?|Specifies the score of the away team. |
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value.<br>It follows the current setting of the event at the time of the query, not the setting at the time the bet was placed.<br>More than 4 days after the event date, it is always false and the actual score is returned.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value, based on the home/away score at the time the bet was placed.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 | resourceId       |string|  X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|                                                                                                              
 
 #### **ResettlesInfo**
