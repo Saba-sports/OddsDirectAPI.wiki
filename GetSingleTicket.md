@@ -55,7 +55,7 @@ Authorization: Bearer {JWT token}
 |MinBet|decimal|Specifies the minimum bet amount for the market.|
 |LiveHomeScore|int|Specifies the current score of the home team.|
 |LiveAwayScore|int|Specifies the current score of the away team.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0.<br>false: liveHomeScore and liveAwayScore return the actual score.<br>The market, odds and bet placement are not affected.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value, based on the home/away score of the event at that moment.<br>The market, odds and bet placement are not affected.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 |isPackagedMatches|bool|Specifies the event is a packaged match |
