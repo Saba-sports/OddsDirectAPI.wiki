@@ -1,4 +1,4 @@
-﻿This API is to get the game's final result by event id.
+This API is to get the game's final result by event id.
 
 ## **Request**
 ```http request
@@ -36,6 +36,7 @@ Authorization: Bearer {JWT token}
                 "awayScore": int,
                 "htHomeScore": int,
                 "htAwayScore": int,
+                "hideLiveScore": bool,
                 "gameStatus": string,
                 "winItem": string?,
                 "cornerSequence": string?
@@ -69,6 +70,7 @@ Authorization: Bearer {JWT token}
 |awayScore|int|Specifies the score of the away team.<br>The 'homeScore' and 'awayScore' represent gross for golf event and the value for event winner bet type, if the value is more than the other means the lost one.|
 |htHomeScore|int|Specifies the 1st score of the home team.|
 |htAwayScore|int|Specifies the 1st score of the away team.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore, awayScore, htHomeScore and htAwayScore are returned as 0.<br>false: the fields above return the actual score.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 |gameStatus|string|Specifies the status of the game: <br>**running**: The event hasn't started or is undergoing.<br>**closed**: The event has been closed before starts.<br>**postponed**: The event has postponed.<br>**completed**: The event has been settled.<br>**refund**: The event has refund.|
 |winItem|string?|Specifies the final home score and away score.<br> Only support:Ice Hockey(4) / Tennis(5) / Volleyball(6) / Baseball(8) / Badminton(9) / Muay Thai(44)|
 |cornerSequence|string?|Specifies the corner sequence.|
