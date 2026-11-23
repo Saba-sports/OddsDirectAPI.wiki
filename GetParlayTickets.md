@@ -175,7 +175,7 @@ Authorization: Bearer {JWT token}
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
 |liveHomeScore|int|Specifies the current score of home team.|
 |liveAwayScore|int|Specifies the current score of away team.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value, based on the home/away score of the event at that moment.<br>The market, odds and bet placement are not affected.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value based on the home/away score of the event at that moment.|
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 | isPackagedMatches | bool |Specifies the event is a packaged match.|
 | eventId |int? |Specifies the identifier of the event.|
@@ -214,4 +214,4 @@ Authorization: Bearer {JWT token}
 |resourceId|string|Used to identify which quarter market belongs to.<br>• Empty string "" or "0": Full Time market (no quarter)<br>• "01", "02", "03", "04": First Quarter, Second Quarter, Third Quarter, Fourth Quarter.|
 |homeScore|int|homeScore.|
 |awayScore|int|awayScore.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value, based on the home/away score of the event at that moment.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value based on the home/away score of the event at that moment.|
