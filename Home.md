@@ -18,7 +18,7 @@ The Odds Direct API is currently with the **v1** version.
 * `GetSingleTicket`, `GetParlayTickets`, `PlaceParlayBet`, `GetSystemParlayDetails`, `GetGameDetails`, `GetBetDetails` add `hideLiveScore`; the score fields are returned as 0 when the live score is hidden
 
 ### v1.31
-* Add new api GetHotComboRecommendTickets & GetSoldOutTickets, PlaceParlayBet & GetParlayTickets support HotCombo
+* Add new api GetHotComboRecommendTickets & GetSoldOutTickets, PlaceParlayBet support HotCombo
 
 ### v1.30
 * `GetEvents` remove `cricketInfo` & `kabaddiInfo`, add `hideLiveScore` & `hideTimer`
