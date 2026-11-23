@@ -1,4 +1,4 @@
-﻿To get detailed tickets information in specific date and time include settled and unsettled tickets.
+To get detailed tickets information in specific date and time include settled and unsettled tickets.
 * Only can get past 180 days tickets, but search range should be in 30 days
 
 ## **Request**
@@ -77,6 +77,7 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
+        "hideLiveScore": bool,
         "cashoutEnabled": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
@@ -134,6 +135,7 @@ Authorization: Bearer {JWT token}
 | eSportGameId    |int| Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**. |
 | homeScore       |int?| Specifies the score of the home team.                                                                                                                         |
 | awayScore       |int?| Specifies the score of the away team.                                                                                                                         |
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value.<br>It follows the current setting of the event at the time of the query, not the setting at the time the bet was placed.<br>More than 4 days after the event date, it is always false and the actual score is returned.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 | cashoutEnabled   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
 | alreadyCashout  |bool| Specifies whether the ticket is cashed out or not.                                                                                                            |
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
@@ -175,6 +177,7 @@ Authorization: Bearer {JWT token}
 		"status": string,
 		"homeScore": int?,
 		"awayScore": int?,
+		"hideLiveScore": bool,
                 "resourceId": string
 	}
 ]
@@ -208,6 +211,7 @@ Authorization: Bearer {JWT token}
 | status         |string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
 | homeScore      |int?|Specifies the score of the home team. |
 | awayScore      |int?|Specifies the score of the away team. |
+|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value.<br>It follows the current setting of the event at the time of the query, not the setting at the time the bet was placed.<br>More than 4 days after the event date, it is always false and the actual score is returned.<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|
 | resourceId       |string|  X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|                                                                                                              
 
 #### **ResettlesInfo**
