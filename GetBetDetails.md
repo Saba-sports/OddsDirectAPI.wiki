@@ -57,6 +57,8 @@ Authorization: Bearer {JWT token}
         "betTypeName": string,
         "parlayTicketNo": long,
         "price": decimal,
+        "originalOdds": decimal?,
+        "oddsBoostPercentage": decimal?,
         "stake": decimal,
         "transTime": DateTime,
         "status": string,
