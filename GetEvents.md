@@ -130,7 +130,7 @@ Authorization: Bearer {JWT token}
 |leagueGroupingId|string|Specifies the id of the league grouping.|No|-|
 |leagueSort|int?|Specifies the sort of the league.|No|-|
 |hasPlayerProps|bool|Specifies whether the event has player props.|No|-|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: all of the following score fields are returned as 0; null stays null<br>false: return the actual value based on the home/away score of the event at that moment<br>- gameInfo.liveHomeScore, gameInfo.liveAwayScore<br>- basketballInfo (sportType 2) and footballInfo (sportType 3): homeGameScore, awayGameScore, homeOverTimeScore, awayOverTimeScore; footballInfo also: homeCurrentPoint, awayCurrentPoint<br>Only applies to sportType 2, 3, 4, 24, 26, 28, 32, 47; always false for other sports.|No|-|
+|hideLiveScore|bool|true: all of the following score fields are returned as 0; null stays null<br>false: return the actual value based on the home/away score of the event at that moment<br><br>LiveHomeScore<br>LiveAwayScore<br>HomeGameScore<br>AwayGameScore<br>HomeOverTimeScore<br>AwayOverTimeScore<br>HomeCurrentPoint<br>AwayCurrentPoint|No|-|
 |hideTimer|bool|Specifies whether the game timer of the event is hidden.<br>true: gameInfo.inPlayTime is returned as "" (an empty string, not null).<br>false: gameInfo.inPlayTime returns the actual game time.|No|-|
 #### **TeamInfo**
 ```
