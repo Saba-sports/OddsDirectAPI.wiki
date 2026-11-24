@@ -117,8 +117,8 @@ Authorization: Bearer {JWT token}
 | betTypeName     |string| Specifies the name of the betting.                                                                                                                            |
 | parlayTicketNo  |long| Specifies the number of Parlay.                                                                                                                               |
 | price           |decimal| Specifies the price.                                                                                                                                          |
-| originalOdds    |decimal| Specifies the price before oddsboost.                                                                                                                                          |
-| oddsBoostPercentage |decimal| Specifies the percentage of odds boost.                                                                                                                                          |
+| originalOdds    |decimal| Specifies the price before oddsboost. (Only for HotCombo)                                                                                                                                     |
+| oddsBoostPercentage |decimal| Specifies the percentage of odds boost. (Only for HotCombo)                                                                                                                                         |
 | stake           |decimal| Specifies the stake amount of the bet.                                                                                                                        |
 | transTime       |datetime| Specifies the transaction time.                                                                                                                               |
 | status          |string| Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting                                  |
