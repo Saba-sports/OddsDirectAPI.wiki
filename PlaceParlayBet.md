@@ -186,9 +186,8 @@ Authorization: Bearer {JWT token}
         "betType": int,
         "oddsType": int,
         "status": string,
-        "liveHomeScore": int,
-        "liveAwayScore": int,
-        "hideLiveScore": bool
+        "liveHomeScore": int?,
+        "liveAwayScore": int?
     }
 ]
 ```
@@ -204,9 +203,8 @@ Authorization: Bearer {JWT token}
 |betType|int|Specifies the type of the betting.|
 |oddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
-|liveHomeScore|int|Specifies the current score of home team.|
-|liveAwayScore|int|Specifies the current score of away team.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value based on the home/away score of the event at that moment.|
+|liveHomeScore|int?|Specifies the current score of home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
+|liveAwayScore|int?|Specifies the current score of away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
