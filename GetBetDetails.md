@@ -79,7 +79,6 @@ Authorization: Bearer {JWT token}
         "eSportGameId": int,
         "homeScore": int?,
         "awayScore": int?,
-        "hideLiveScore": bool,
         "cashoutEnabled": bool,
         "alreadyCashout": bool,
         "cashoutPrice": decimal, 
@@ -137,9 +136,8 @@ Authorization: Bearer {JWT token}
 | awayPoint       |decimal| Specifies the point spread of away team.                                                                                                                      |
 | point           |decmial?| Specifies the point spread.                                                                                                                                   |
 | eSportGameId    |int| Specifies the identifier of E-Sport game.<br>Please refer to **[E-Sport Group Enumeration](/nextfortune-evo/SportsbookClientAPI/wiki/E-Sports-Group-Table)**. |
-| homeScore       |int?| Specifies the score of the home team.                                                                                                                         |
-| awayScore       |int?| Specifies the score of the away team.                                                                                                                         |
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value based on the home/away score at the time the bet was placed.|
+|homeScore|int?| Specifies the score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
+|awayScore|int?| Specifies the score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
 | cashoutEnabled   |bool| Specifies whether the ticket can be cashed out or not.                                                                                                        |
 | alreadyCashout  |bool| Specifies whether the ticket is cashed out or not.                                                                                                            |
 | cashoutPrice    |decimal| Specifies the cashed out price. When the alreadyCashout is true.                                                                                              |
@@ -181,7 +179,6 @@ Authorization: Bearer {JWT token}
 		"status": string,
 		"homeScore": int?,
 		"awayScore": int?,
-		"hideLiveScore": bool,
                 "resourceId": string
 	}
 ]
@@ -213,9 +210,8 @@ Authorization: Bearer {JWT token}
 | awayPoint      |decimal|Specifies the point spread of away team.|
 | point          |decimal?|Specifies the point spread.|
 | status         |string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-| homeScore      |int?|Specifies the score of the home team. |
-| awayScore      |int?|Specifies the score of the away team. |
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value based on the home/away score at the time the bet was placed.|
+|homeScore|int?|Specifies the score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
+|awayScore|int?|Specifies the score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
 | resourceId       |string|  X and Y value in Bet Type, Format: XX or XXYY.<br> For Example: Bet Type 9007 - Map 1 First to 5 Kills The value of resourceId is 0105.|                                                                                                              
 
 #### **ResettlesInfo**
