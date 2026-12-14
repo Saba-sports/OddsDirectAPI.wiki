@@ -15,7 +15,7 @@ The Odds Direct API is currently with the **v1** version.
 <details open><summary>Version v1</summary>
 
 ### v1.33
-* `GetSingleTicket`, `GetParlayTickets`, `PlaceParlayBet`, `GetSystemParlayDetails`, `GetBetDetails` and the `B045` error: the score fields return the score only for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer), and null for other sports; `liveHomeScore`, `liveAwayScore`, `homeScore` and `awayScore` change from `int` to `int?`
+* `GetSingleTicket`, `GetParlayTickets`, `PlaceParlayBet`, `GetSystemParlayDetails`, `GetBetDetails` and the `B045` error: the score fields return a value only for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game), and null for other sports (for 44 the value is the round number and for 161 the ball count, not a score); `liveHomeScore`, `liveAwayScore`, `homeScore` and `awayScore` change from `int` to `int?`
 * Remove `hideLiveScore` (added in v1.32) from the APIs above and `GetGameDetails`
 
 ### v1.32
