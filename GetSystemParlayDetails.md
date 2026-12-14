@@ -42,7 +42,6 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
-            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         },
         {
@@ -61,7 +60,6 @@ Authorization: Bearer {JWT token}
             "status": string,
             "homeScore": int?,
             "awayScore": int?,
-            "hideLiveScore": bool,
             "parlaySettlementTime": DateTime
         }]
     }]
@@ -96,7 +94,6 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|Specifies the point spread of away team.|
 |isLive|bool|Specifies whether the event is live.|
 |status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|Specifies the score of the home team. |
-|awayScore|int?|Specifies the score of the away team. |
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: homeScore and awayScore are returned as 0 when they have a value; null stays null.<br>false: homeScore and awayScore return the actual value based on the home/away score at the time the bet was placed.|
+|homeScore|int?|Specifies the score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
+|awayScore|int?|Specifies the score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
 |parlaySettlementTime|DateTime|Specifies the parlay settlement time. |
