@@ -31,9 +31,8 @@ Authorization: Bearer {JWT token}
     "status": string,
     "maxBet": decimal,
     "minBet": decimal,
-    "liveHomeScore": int,
-    "liveAwayScore": int,
-    "hideLiveScore": bool,
+    "liveHomeScore": int?,
+    "liveAwayScore": int?,
     "payoutRate": decimal,
     "aosExcluding": string,
     "isPackagedMatches": bool,
@@ -53,9 +52,8 @@ Authorization: Bearer {JWT token}
 |Status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |MaxBet|decimal|Specifies the maximum bet amount for the market.|
 |MinBet|decimal|Specifies the minimum bet amount for the market.|
-|LiveHomeScore|int|Specifies the current score of the home team.|
-|LiveAwayScore|int|Specifies the current score of the away team.|
-|hideLiveScore|bool|Specifies whether the live score of the event is hidden.<br>true: liveHomeScore and liveAwayScore are returned as 0 when they have a value; null stays null.<br>false: liveHomeScore and liveAwayScore return the actual value based on the home/away score of the event at that moment.|
+|LiveHomeScore|int?|Specifies the current score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
+|LiveAwayScore|int?|Specifies the current score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal) and 51 (BeachSoccer); null for other sports.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 |isPackagedMatches|bool|Specifies the event is a packaged match |
