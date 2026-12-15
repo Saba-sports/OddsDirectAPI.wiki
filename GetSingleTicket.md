@@ -52,8 +52,8 @@ Authorization: Bearer {JWT token}
 |Status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
 |MaxBet|decimal|Specifies the maximum bet amount for the market.|
 |MinBet|decimal|Specifies the minimum bet amount for the market.|
-|LiveHomeScore|int?|Specifies the current score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
-|LiveAwayScore|int?|Specifies the current score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
+|LiveHomeScore|int?|Specifies the current score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
+|LiveAwayScore|int?|Specifies the current score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
 |PayoutRate|decimal|Specifies the Maximum payable rate. |
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 |isPackagedMatches|bool|Specifies the event is a packaged match |
