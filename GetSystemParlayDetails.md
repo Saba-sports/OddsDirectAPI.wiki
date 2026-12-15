@@ -94,6 +94,6 @@ Authorization: Bearer {JWT token}
 |awayPoint|decimal|Specifies the point spread of away team.|
 |isLive|bool|Specifies whether the event is live.|
 |status|string|Specifies the status of the ticket.<br>half won / half lose / won / lose / void / running / draw / reject / refund / waiting |
-|homeScore|int?|Specifies the score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
-|awayScore|int?|Specifies the score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
+|homeScore|int?|Specifies the score of the home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
+|awayScore|int?|Specifies the score of the away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
 |parlaySettlementTime|DateTime|Specifies the parlay settlement time. |
