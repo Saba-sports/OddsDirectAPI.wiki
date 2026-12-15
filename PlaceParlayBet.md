@@ -203,8 +203,8 @@ Authorization: Bearer {JWT token}
 |betType|int|Specifies the type of the betting.|
 |oddsType|int|Specifies the type of the odds.<br>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|Specifies the status of the market.<br>running / suspend / closePrice / closed |
-|liveHomeScore|int?|Specifies the current score of home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
-|liveAwayScore|int?|Specifies the current score of away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
+|liveHomeScore|int?|Specifies the current score of home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
+|liveAwayScore|int?|Specifies the current score of away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
 #### **ParlayAbnormalMarket**
 | Parameter | Format | Description |
 | ------ | ------ | ------ |
