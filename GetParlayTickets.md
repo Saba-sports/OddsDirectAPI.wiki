@@ -170,8 +170,8 @@ Authorization: Bearer {JWT token}
 |betType|int|Specifies the type of the betting.|
 |oddsType|int|Specifies the type of the odds.<br>>1 : Malay Odds ; 2 : Hong Kong Odds ; 3 : Decimal Odds ; 4 : Indo Odds ; 5 : American Odds|
 |status|string|Specifies the status of the market.<br>>running / suspend / closePrice / closed |
-|liveHomeScore|int?|Specifies the current score of home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
-|liveAwayScore|int?|Specifies the current score of away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
+|liveHomeScore|int?|Specifies the current score of home team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
+|liveAwayScore|int?|Specifies the current score of away team.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
 |aosExcluding|string|Specifies bet types 392, 399, 405, 413, 414, 416, 493, 494, 495, and 644 <br/>when using the "AOS" key—display the score outcomes that are *not* included in the "AOS" category. |
 | isPackagedMatches | bool |Specifies the event is a packaged match.|
 | eventId |int? |Specifies the identifier of the event.|
@@ -208,5 +208,5 @@ Authorization: Bearer {JWT token}
 |key|string|Specifies Bet type selections key.|
 |point| decimal |Specifies the point spread.|
 |resourceId|string|Used to identify which quarter market belongs to.<br>• Empty string "" or "0": Full Time market (no quarter)<br>• "01", "02", "03", "04": First Quarter, Second Quarter, Third Quarter, Fourth Quarter.|
-|homeScore|int?|homeScore.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
-|awayScore|int?|awayScore.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer), 44 (Muay Thai) and 161 (Number Game); null for other sports. For 44 the value is the round number and for 161 the ball count, not a score.|
+|homeScore|int?|homeScore.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
+|awayScore|int?|awayScore.<br>Only returned for sportType 1 (Soccer), 49 (Futsal), 51 (BeachSoccer) and 44 (Muay Thai); null for other sports. For 44 the value is the round number, not a score.|
